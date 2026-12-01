@@ -370,7 +370,7 @@ export default function CaseStudyLaPlata() {
                   The most convenient feature was to give clients a tool to get a table and manage their time while waiting
                   to be seated.
                 </p>
-                <figure className="flex w-full flex-col gap-4 md:w-[716px]">
+                <figure className="flex w-full flex-col gap-4 md:ml-auto md:w-[716px]">
                   <div className="flex items-start justify-between gap-2">
                     {queueScreens.map((screen) => (
                       <div className="min-w-0" key={screen.alt} style={{ flex: `${screen.width} 1 0`, maxWidth: screen.width }}>
@@ -384,7 +384,7 @@ export default function CaseStudyLaPlata() {
                       </div>
                     ))}
                   </div>
-                  <figcaption className={captionText}>Online queue mobile screens</figcaption>
+                  <figcaption className={`${captionText} md:text-right`}>Online queue mobile screens</figcaption>
                 </figure>
               </div>
 
