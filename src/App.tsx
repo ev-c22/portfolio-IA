@@ -34,7 +34,7 @@ const projects: Project[] = [
     discipline: "Product Design",
     image: "/assets/04ba0.png",
     imageClass: "project-image--cover",
-    background: "#ffffff",
+    background: "#e6e6e6",
     href: "/la-plata",
   },
   {
