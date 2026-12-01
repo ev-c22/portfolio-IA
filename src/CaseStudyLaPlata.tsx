@@ -299,7 +299,6 @@ export default function CaseStudyLaPlata() {
 
           {/* Animated prototype (still frame from the screen recording) */}
           <figure className="mx-auto mt-10 flex w-[72%] max-w-[367px] flex-col gap-2 md:mt-8 md:w-[367px]">
-            <p className={captionText}>Onboarding (animation)</p>
             <div className="relative aspect-[367/756] overflow-hidden rounded-[48px] md:rounded-[60px]">
               <img
                 alt="La Plata mobile home: The authentic Tapas Bar of Barcelona"
@@ -308,7 +307,7 @@ export default function CaseStudyLaPlata() {
                 src={asset("prototype-frame.png")}
               />
             </div>
-            <figcaption className={`${captionText} md:ms-[3px]`}>Animated prototype</figcaption>
+            <figcaption className={`${captionText} md:ms-[3px]`}>Home page</figcaption>
           </figure>
 
           {/* Research */}
