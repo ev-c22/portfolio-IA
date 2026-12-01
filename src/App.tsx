@@ -84,10 +84,6 @@ function ProjectCard({ project }: { project: Project }) {
           <h2>{project.name}</h2>
           <p>{project.discipline}</p>
         </div>
-        <button aria-label={`More about ${project.name}`} className="more-button" type="button">
-          <span />
-          <span />
-        </button>
       </div>
     </article>
   );
