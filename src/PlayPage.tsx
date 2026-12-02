@@ -25,6 +25,19 @@ const fashionImages = [1, 2, 3, 4, 7, 9, 5, 6, 10].map((look, index) => ({
   alt: `Look ${index + 1} of the AI-generated fashion collection`,
 }));
 
+// Mermay series, in the order the images were made.
+const mermayImages = [
+  "Cartoon seahorse",
+  "Mermaid's hand holding a shell-shaped phone next to a fish",
+  "Mermaid waving through a submarine porthole",
+  "Merman in a white hat holding a sign that reads Salvem os botos",
+  "Green anglerfish-like creature holding a glowing crystal",
+  "Mermaid in sunglasses relaxing on a boat deck",
+  "Pixel-art mermaid and fish on an old computer screen",
+  "Painting of a mermaid on a rock beside a mallard duck",
+  "Merman photo decorated with stickers and washi tape",
+].map((alt, index) => ({ src: `/assets/play/mermay-${index + 1}.jpg`, alt }));
+
 const projects: PlayProject[] = [
   {
     name: "Photoshoot from childhood sketches",
@@ -35,7 +48,7 @@ const projects: PlayProject[] = [
       "With the intention of mastering AI image generation, I created a mini fashion collection from some sketches I did when I was a teenager and very much into fashion design. I wanted to create something realistic in terms of materials but still had the essence of what I wanted to create at the time.",
     images: fashionImages,
   },
-  { name: "Inktober next level", sectionTitle: "RESEARCH", showTeam: true },
+  { name: "Inktober next level", sectionTitle: "RESEARCH", showTeam: true, images: mermayImages },
   { name: "Name 3", sectionTitle: "RESEARCH", showTeam: true },
 ];
 
