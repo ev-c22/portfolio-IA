@@ -9,25 +9,36 @@ type Project = {
   image?: string;
   imageClass?: string;
   background: string;
+  // Which part of the wide hero image the square card shows (CSS object-position).
+  imagePosition?: string;
+  // Extra list-view thumbnails from the case study, shown after the hero image.
+  thumbs?: string[];
   // Page opened when the project is clicked, if it has one.
   href?: string;
 };
 
+// Square thumbnails cut from each case study's images.
+const thumbs = (slug: string) => [1, 2, 3].map((n) => `/assets/thumbs/${slug}-${n}.jpg`);
+
+// Card images are the projects' hero images; each card shows a square crop of it.
 const projects: Project[] = [
   {
     name: "Moonrider",
     discipline: "Product Design",
-    image: "/assets/34200.png",
-    imageClass: "project-image--contain",
+    image: "/assets/cards/moonrider-hero.jpg",
+    imageClass: "project-image--cover",
+    imagePosition: "22% center",
     background: "#9a948c",
+    thumbs: thumbs("moonrider"),
     href: "/moonrider",
   },
   {
     name: "School Jam",
     discipline: "UX/UI Design",
-    image: "/assets/3515f.png",
-    imageClass: "project-image--contain",
+    image: "/assets/cards/school-jam-hero.jpg",
+    imageClass: "project-image--cover",
     background: "#d4ebe5",
+    thumbs: thumbs("school-jam"),
     href: "/school-jam",
   },
   {
@@ -36,22 +47,25 @@ const projects: Project[] = [
     image: "/assets/la-plata/hero-phone.jpg",
     imageClass: "project-image--cover",
     background: "#e6e6e6",
+    thumbs: thumbs("la-plata"),
     href: "/la-plata",
   },
   {
     name: "Pinpoint",
     discipline: "Brand Identity",
-    image: "/assets/1f504.png",
-    imageClass: "project-image--pinpoint",
+    image: "/assets/cards/pinpoint-hero.jpg",
+    imageClass: "project-image--cover",
     background: "#e6e6e6",
+    thumbs: thumbs("pinpoint"),
     href: "/pinpoint",
   },
   {
     name: "Mojubá Capoeira",
     discipline: "Graphic Design",
-    image: "/assets/11414.png",
-    imageClass: "project-image--capoeira",
+    image: "/assets/cards/mojuba-hero.jpg",
+    imageClass: "project-image--cover",
     background: "#aeaeae",
+    thumbs: thumbs("mojuba"),
     href: "/mojuba",
   },
   {
@@ -78,6 +92,7 @@ function ProjectCard({ project }: { project: Project }) {
           alt={`${project.name} project`}
           className={`project-image ${project.imageClass ?? ""}`}
           src={project.image}
+          style={project.imagePosition ? { objectPosition: project.imagePosition } : undefined}
         />
       ) : null}
       <div className="project-caption">
@@ -90,8 +105,8 @@ function ProjectCard({ project }: { project: Project }) {
   );
 }
 
-// Each list row shows 4 thumbnails. Only the first uses the project's image for now;
-// the rest are grey placeholders to swap for real images later.
+// Each list row shows 4 thumbnails: the project's hero image, then its extra thumbs.
+// Any missing ones (e.g. Coming soon) stay as grey placeholders.
 const LIST_THUMBNAILS = 4;
 
 function ProjectRow({ project }: { project: Project }) {
@@ -104,14 +119,21 @@ function ProjectRow({ project }: { project: Project }) {
       </div>
       <div className="project-row-media">
         {Array.from({ length: LIST_THUMBNAILS }, (_, index) => {
-          const image = index === 0 ? project.image : undefined;
+          const image = index === 0 ? project.image : project.thumbs?.[index - 1];
           return (
             <div
               className="project-thumb"
               key={index}
               style={image ? { backgroundColor: project.background } : undefined}
             >
-              {image ? <img alt={`${project.name} project`} src={image} /> : null}
+              {image ? (
+                <img
+                  alt={index === 0 ? `${project.name} project` : ""}
+                  loading="lazy"
+                  src={image}
+                  style={index === 0 && project.imagePosition ? { objectPosition: project.imagePosition } : undefined}
+                />
+              ) : null}
             </div>
           );
         })}
