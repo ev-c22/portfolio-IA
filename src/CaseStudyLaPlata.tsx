@@ -384,7 +384,7 @@ export default function CaseStudyLaPlata() {
                       </div>
                     ))}
                   </div>
-                  <figcaption className={`${captionText} md:text-right`}>Online queue mobile screens</figcaption>
+                  <figcaption className={captionText}>Online queue mobile screens</figcaption>
                 </figure>
               </div>
 
