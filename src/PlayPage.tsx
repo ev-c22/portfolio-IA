@@ -12,6 +12,8 @@ type PlayProject = {
   // First section heading: the first block uses "OBJECTIVES", the rest "RESEARCH".
   sectionTitle: string;
   showTeam: boolean;
+  // Set to false to hide the objectives/research section.
+  showResearch?: boolean;
   // Text beside the project name; falls back to the placeholder intro.
   intro?: string;
   // Optional 3x3 image grid shown under the name and intro.
@@ -32,10 +34,11 @@ const meta = [
 
 const projects: PlayProject[] = [
   {
-    name: "Professional fashion photoshoot from childhood sketches",
+    name: "Photoshoot from childhood sketches",
     meta,
     sectionTitle: "OBJECTIVES",
     showTeam: false,
+    showResearch: false,
     intro:
       "With the intention of mastering AI image generation, I created a mini fashion collection from some sketches I did when I was a teenager and very much into fashion design. I wanted to create something realistic in terms of materials but still had the essence of what I wanted to create at the time.",
     images: fashionImages,
@@ -110,30 +113,32 @@ function ProjectBlock({ project }: { project: PlayProject }) {
         </div>
       ) : null}
 
-      <div className="flex flex-col gap-6 pt-16 md:gap-8 md:pt-[110px]">
-        <SectionTitle>{project.sectionTitle}</SectionTitle>
-        <div className="flex flex-col gap-5 md:max-w-[690px]">
-          <Subtitle>Objectives and team</Subtitle>
-          <ol className="list-decimal ps-6 md:ps-9">
-            {objectives.map((item) => (
-              <li key={item}>{item}</li>
-            ))}
-          </ol>
-          {project.showTeam ? <p>{team}</p> : null}
-        </div>
-        <div className="flex flex-col gap-5">
-          <Subtitle>Methods</Subtitle>
-          <div className="grid gap-4 md:grid-cols-2 md:gap-16 md:pt-10">
-            {methods.map((column, index) => (
-              <ul className="list-disc ps-6 md:ps-[68px] md:pe-8" key={index}>
-                {column.map((item) => (
-                  <li key={item}>{item}</li>
-                ))}
-              </ul>
-            ))}
+      {project.showResearch !== false ? (
+        <div className="flex flex-col gap-6 pt-16 md:gap-8 md:pt-[110px]">
+          <SectionTitle>{project.sectionTitle}</SectionTitle>
+          <div className="flex flex-col gap-5 md:max-w-[690px]">
+            <Subtitle>Objectives and team</Subtitle>
+            <ol className="list-decimal ps-6 md:ps-9">
+              {objectives.map((item) => (
+                <li key={item}>{item}</li>
+              ))}
+            </ol>
+            {project.showTeam ? <p>{team}</p> : null}
+          </div>
+          <div className="flex flex-col gap-5">
+            <Subtitle>Methods</Subtitle>
+            <div className="grid gap-4 md:grid-cols-2 md:gap-16 md:pt-10">
+              {methods.map((column, index) => (
+                <ul className="list-disc ps-6 md:ps-[68px] md:pe-8" key={index}>
+                  {column.map((item) => (
+                    <li key={item}>{item}</li>
+                  ))}
+                </ul>
+              ))}
+            </div>
           </div>
         </div>
-      </div>
+      ) : null}
 
       <div className="flex flex-col gap-16 pb-10 pt-20 md:gap-[150px] md:pb-[60px] md:pt-[180px]">
         <SectionTitle>Process</SectionTitle>
@@ -217,11 +222,11 @@ export default function PlayPage() {
 
           <PhoneScreen />
         </main>
+      </div>
 
-        <footer
-          className="mt-10 flex flex-col gap-10 bg-[#121212] px-4 pb-12 pt-4 text-[17px] text-white md:mt-8 md:grid md:grid-cols-3 md:pb-16 md:text-[21px]"
-          id="contact"
-        >
+      {/* Footer sits outside the 1440px column so its black background spans the full window. */}
+      <footer className="mt-10 bg-[#121212] text-[17px] text-white md:mt-8 md:text-[21px]" id="contact">
+        <div className="mx-auto flex max-w-[1440px] flex-col gap-10 px-4 pb-12 pt-4 md:grid md:grid-cols-3 md:pb-16">
           <p>©2026</p>
           <div className="flex flex-col gap-4 md:col-start-3">
             <div>
@@ -244,8 +249,8 @@ export default function PlayPage() {
               </a>
             </div>
           </div>
-        </footer>
-      </div>
+        </div>
+      </footer>
     </div>
   );
 }
