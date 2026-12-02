@@ -8,7 +8,6 @@ const jaro = "font-['Jaro:Regular'] [font-variation-settings:'opsz'_6]";
 
 type PlayProject = {
   name: string;
-  meta: { label: string; value: string; strong?: boolean }[];
   // First section heading: the first block uses "OBJECTIVES", the rest "RESEARCH".
   sectionTitle: string;
   showTeam: boolean;
@@ -26,16 +25,9 @@ const fashionImages = [1, 2, 3, 4, 7, 9, 5, 6, 10].map((look, index) => ({
   alt: `Look ${index + 1} of the AI-generated fashion collection`,
 }));
 
-const meta = [
-  { label: "Sector", value: "Fashion", strong: true },
-  { label: "Project type", value: "Refs image generation", strong: true },
-  { label: "Tools", value: "Claude, Figr" },
-];
-
 const projects: PlayProject[] = [
   {
     name: "Photoshoot from childhood sketches",
-    meta,
     sectionTitle: "OBJECTIVES",
     showTeam: false,
     showResearch: false,
@@ -43,8 +35,8 @@ const projects: PlayProject[] = [
       "With the intention of mastering AI image generation, I created a mini fashion collection from some sketches I did when I was a teenager and very much into fashion design. I wanted to create something realistic in terms of materials but still had the essence of what I wanted to create at the time.",
     images: fashionImages,
   },
-  { name: "Inktober next level", meta, sectionTitle: "RESEARCH", showTeam: true },
-  { name: "Name 3", meta, sectionTitle: "RESEARCH", showTeam: true },
+  { name: "Inktober next level", sectionTitle: "RESEARCH", showTeam: true },
+  { name: "Name 3", sectionTitle: "RESEARCH", showTeam: true },
 ];
 
 const intro =
@@ -81,18 +73,10 @@ function Subtitle({ children }: { children: ReactNode }) {
 }
 
 function ProjectBlock({ project }: { project: PlayProject }) {
+  // Projects after the first get a generous top margin; the list draws one thin line between them.
   return (
-    <article aria-label={project.name} className="flex flex-col">
-      <dl className="flex flex-col gap-3 border-y border-[#575757] py-3 font-[Arial,sans-serif] text-[16px] md:flex-row md:justify-between md:py-[10px] md:text-[22px] md:leading-[31px]">
-        {project.meta.map(({ label, value, strong }) => (
-          <div className="md:min-w-[160px]" key={label}>
-            <dt>{label}</dt>
-            <dd className={strong ? "font-bold" : undefined}>{value}</dd>
-          </div>
-        ))}
-      </dl>
-
-      <div className="flex flex-col gap-6 pt-8 md:flex-row md:justify-between md:gap-10 md:pt-[56px]">
+    <article aria-label={project.name} className="flex flex-col not-first:pt-16 md:not-first:pt-[120px]">
+      <div className="flex flex-col gap-6 md:flex-row md:justify-between md:gap-10">
         <h2 className={`${jaro} text-[56px] uppercase leading-[0.9] text-black md:text-[96px]`}>{project.name}</h2>
         <p className="indent-10 text-[18px] leading-[1.4] md:w-[454px] md:shrink-0 md:indent-[166px] md:text-justify md:text-[26px] md:leading-[31px]">
           {project.intro ?? intro}
@@ -140,7 +124,7 @@ function ProjectBlock({ project }: { project: PlayProject }) {
         </div>
       ) : null}
 
-      <div className="flex flex-col gap-16 pb-10 pt-20 md:gap-[150px] md:pb-[60px] md:pt-[180px]">
+      <div className="flex flex-col gap-16 pb-16 pt-20 md:gap-[150px] md:pb-[120px] md:pt-[180px]">
         <SectionTitle>Process</SectionTitle>
         <SectionTitle>Conclusions</SectionTitle>
       </div>
@@ -214,7 +198,7 @@ export default function PlayPage() {
             </h1>
           </div>
 
-          <div className="mt-8 flex flex-col md:mt-8">
+          <div className="mt-8 flex flex-col divide-y divide-[#575757] md:mt-[56px]">
             {projects.map((project) => (
               <ProjectBlock key={project.name} project={project} />
             ))}
