@@ -171,16 +171,14 @@ export default function CaseStudyPinpoint() {
               </p>
 
               <div className="mx-auto mt-4 flex w-full max-w-[1082px] flex-col items-center gap-6 md:mt-0 md:gap-8">
-                {/* Teal panel only behind the main logo: its "pinpoint" wordmark is white. */}
-                <div className="flex w-full justify-center rounded bg-[#005d77] px-3 md:px-[23px]">
-                  <Crop
-                    alt="Pinpoint logo"
-                    className="w-full max-w-[900px]"
-                    crop={crop("101.16%", "158.94%", "-0.58%", "-25.42%")}
-                    ratio="900 / 358"
-                    src={asset("ab3ee.png")}
-                  />
-                </div>
+                {/* Copy of the logo with the "pinpoint" letters in black, for the white page. */}
+                <Crop
+                  alt="Pinpoint logo"
+                  className="w-full max-w-[900px]"
+                  crop={crop("101.16%", "158.94%", "-0.58%", "-25.42%")}
+                  ratio="900 / 358"
+                  src={asset("logo-black-wordmark.png")}
+                />
                 <img
                   alt="Pinpoint logo variations for English and Maths"
                   className="aspect-[712/448] w-full max-w-[712px] object-contain"
