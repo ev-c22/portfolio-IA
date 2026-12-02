@@ -48,8 +48,15 @@ const projects: PlayProject[] = [
       "With the intention of mastering AI image generation, I created a mini fashion collection from some sketches I did when I was a teenager and very much into fashion design. I wanted to create something realistic in terms of materials but still had the essence of what I wanted to create at the time.",
     images: fashionImages,
   },
-  { name: "Inktober next level", sectionTitle: "RESEARCH", showTeam: true, images: mermayImages },
-  { name: "Name 3", sectionTitle: "RESEARCH", showTeam: true },
+  { name: "Inktober next level", sectionTitle: "RESEARCH", showTeam: true, showResearch: false, images: mermayImages },
+  {
+    name: "Ideation for ceramics",
+    sectionTitle: "RESEARCH",
+    showTeam: true,
+    showResearch: false,
+    intro:
+      'Used AI to create a ceramics collection on the theme "lactea" so I can easily visualize and communicate what I actually want to create in the workshop and save time while there.',
+  },
 ];
 
 const intro =
