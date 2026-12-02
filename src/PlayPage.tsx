@@ -18,8 +18,8 @@ type PlayProject = {
   images?: { src: string; alt: string }[];
 };
 
-// Fashion collection: looks 1-10 from the Firefly series, without look 8.
-const fashionImages = [1, 2, 3, 4, 5, 6, 7, 9, 10].map((look, index) => ({
+// Fashion collection: looks 1-10 from the Firefly series, without look 8, in grid order.
+const fashionImages = [1, 2, 3, 4, 7, 9, 5, 6, 10].map((look, index) => ({
   src: `/assets/play/fashion-${look}.jpg`,
   alt: `Look ${index + 1} of the AI-generated fashion collection`,
 }));
