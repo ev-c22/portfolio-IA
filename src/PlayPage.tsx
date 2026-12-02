@@ -15,9 +15,16 @@ type PlayProject = {
   showResearch?: boolean;
   // Text beside the project name; falls back to the placeholder intro.
   intro?: string;
+  // Optional single image shown under the name and intro, before the grid.
+  feature?: { src: string; alt: string };
   // Optional 3x3 image grid shown under the name and intro.
   images?: { src: string; alt: string }[];
+  // Grey squares standing in for grid images that are still to come.
+  placeholders?: number;
 };
+
+const processFiller =
+  "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.";
 
 // Fashion collection: looks 1-10 from the Firefly series, without look 8, in grid order.
 const fashionImages = [1, 2, 3, 4, 7, 9, 5, 6, 10].map((look, index) => ({
@@ -56,6 +63,11 @@ const projects: PlayProject[] = [
     showResearch: false,
     intro:
       'Used AI to create a ceramics collection on the theme "lactea" so I can easily visualize and communicate what I actually want to create in the workshop and save time while there.',
+    feature: {
+      src: "/assets/play/ceramic-milk-series.jpg",
+      alt: "Ceramic milk series: cow-themed vases, planters, mugs, a teapot and a butter dish on a workshop table",
+    },
+    placeholders: 9,
   },
 ];
 
@@ -98,7 +110,8 @@ function ProjectBlock({ project }: { project: PlayProject }) {
     <article aria-label={project.name} className="flex flex-col not-first:pt-16 md:not-first:pt-[120px]">
       <div className="flex flex-col gap-6 md:flex-row md:justify-between md:gap-10">
         <h2 className={`${jaro} text-[56px] uppercase leading-[0.9] text-black md:text-[96px]`}>{project.name}</h2>
-        <p className="indent-10 text-[18px] leading-[1.4] md:w-[454px] md:shrink-0 md:indent-[166px] md:text-justify md:text-[26px] md:leading-[31px]">
+        {/* md:mt-[9px] lines the intro's capitals up with the top of the title's letters. */}
+        <p className="indent-10 text-[18px] leading-[1.4] md:mt-[9px] md:w-[454px] md:shrink-0 md:indent-[166px] md:text-justify md:text-[26px] md:leading-[31px]">
           {project.intro ?? intro}
         </p>
       </div>
@@ -113,6 +126,23 @@ function ProjectBlock({ project }: { project: PlayProject }) {
               loading="lazy"
               src={image.src}
             />
+          ))}
+        </div>
+      ) : null}
+
+      {project.feature ? (
+        <img
+          alt={project.feature.alt}
+          className="mt-10 aspect-square w-full rounded object-cover md:mx-auto md:mt-[80px] md:w-1/2"
+          loading="lazy"
+          src={project.feature.src}
+        />
+      ) : null}
+
+      {project.placeholders ? (
+        <div aria-hidden="true" className="grid grid-cols-3 gap-2 pt-10 md:gap-4 md:pt-[80px]">
+          {Array.from({ length: project.placeholders }, (_, index) => (
+            <div className="aspect-square w-full rounded bg-[#e6e6e6]" key={index} />
           ))}
         </div>
       ) : null}
@@ -144,9 +174,10 @@ function ProjectBlock({ project }: { project: PlayProject }) {
         </div>
       ) : null}
 
-      <div className="flex flex-col gap-16 pb-16 pt-20 md:gap-[150px] md:pb-[120px] md:pt-[180px]">
+      <div className="flex flex-col gap-6 pb-16 pt-20 md:gap-8 md:pb-[120px] md:pt-[180px]">
         <SectionTitle>Process</SectionTitle>
-        <SectionTitle>Conclusions</SectionTitle>
+        {/* Filler text, to be replaced with each project's process. */}
+        <p className="md:max-w-[697px]">{processFiller}</p>
       </div>
     </article>
   );
