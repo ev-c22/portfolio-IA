@@ -253,16 +253,13 @@ export default function CaseStudyLaPlata() {
         </header>
 
         <main className="flex flex-col">
-          {/* Hero: blue gradient panel with the phone mock-up. */}
-          <div className="relative mx-4 mt-4 aspect-[1412/634] rounded bg-[linear-gradient(to_bottom,#3030f4_0%,#1c1c8e_41.346%,#040f0f_90.865%)] md:mx-[14px] md:mt-0">
-            <div className="absolute overflow-hidden" style={{ left: "19.8%", top: "7.41%", width: "55.36%", height: "85.17%" }}>
-              <img
-                alt="La Plata website on a phone"
-                className="absolute max-w-none"
-                src={asset("c597c.png")}
-                style={crop("100%", "108.57%", "0%", "-5.61%")}
-              />
-            </div>
+          {/* Hero: phone mock-up on the brand background, widened to the panel's shape. */}
+          <div className="relative mx-4 mt-4 aspect-[1412/634] overflow-hidden rounded bg-[#f6f6fe] md:mx-[14px] md:mt-0">
+            <img
+              alt="La Plata website on a phone"
+              className="absolute inset-0 size-full object-cover"
+              src={asset("hero-phone.jpg")}
+            />
           </div>
 
           {/* Overview */}
