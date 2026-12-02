@@ -56,9 +56,9 @@ const projects: PlayProject[] = [
       "With the intention of mastering AI image generation, I created a mini fashion collection from some sketches I did when I was a teenager and very much into fashion design. I wanted to create something realistic in terms of materials but still had the essence of what I wanted to create at the time.",
     images: fashionImages,
   },
-  { name: "Inktober next level", sectionTitle: "RESEARCH", showTeam: true, showResearch: false, images: mermayImages },
+  { name: "Inktober\nnext level", sectionTitle: "RESEARCH", showTeam: true, showResearch: false, images: mermayImages },
   {
-    name: "Ideation for ceramics",
+    name: "Ideation\nfor ceramics",
     sectionTitle: "RESEARCH",
     showTeam: true,
     showResearch: false,
@@ -108,28 +108,14 @@ function Subtitle({ children }: { children: ReactNode }) {
 function ProjectBlock({ project }: { project: PlayProject }) {
   // Projects after the first get a generous top margin; the list draws one thin line between them.
   return (
-    <article aria-label={project.name} className="flex flex-col not-first:pt-16 md:not-first:pt-[120px]">
+    <article aria-label={project.name.replace("\n", " ")} className="flex flex-col not-first:pt-16 md:not-first:pt-[120px]">
       <div className="flex flex-col gap-6 md:flex-row md:justify-between md:gap-10">
-        <h2 className={`${jaro} text-[56px] uppercase leading-[0.9] text-black md:text-[96px]`}>{project.name}</h2>
+        <h2 className={`${jaro} whitespace-pre-line text-[56px] uppercase leading-[0.9] text-black md:text-[96px]`}>{project.name}</h2>
         {/* md:mt-[9px] lines the intro's capitals up with the top of the title's letters. */}
         <p className="indent-10 text-[18px] leading-[1.4] md:mt-[9px] md:w-[454px] md:shrink-0 md:indent-[166px] md:text-justify md:text-[26px] md:leading-[31px]">
           {project.intro ?? intro}
         </p>
       </div>
-
-      {project.images ? (
-        <div className="grid grid-cols-3 gap-2 pt-10 md:gap-4 md:pt-[80px]">
-          {project.images.map((image) => (
-            <img
-              alt={image.alt}
-              className="aspect-square w-full rounded object-cover object-top"
-              key={image.src}
-              loading="lazy"
-              src={image.src}
-            />
-          ))}
-        </div>
-      ) : null}
 
       {project.feature ? (
         <img
@@ -140,10 +126,20 @@ function ProjectBlock({ project }: { project: PlayProject }) {
         />
       ) : null}
 
-      {project.placeholders ? (
-        <div aria-hidden="true" className="grid grid-cols-3 gap-2 pt-10 md:gap-4 md:pt-[80px]">
-          {Array.from({ length: project.placeholders }, (_, index) => (
-            <div className="aspect-square w-full rounded bg-[#e6e6e6]" key={index} />
+      {/* 3x3 grid: the project's images first, then grey squares for images still to come. */}
+      {project.images || project.placeholders ? (
+        <div className="grid grid-cols-3 gap-2 pt-10 md:gap-4 md:pt-[80px]">
+          {project.images?.map((image) => (
+            <img
+              alt={image.alt}
+              className="aspect-square w-full rounded object-cover object-top"
+              key={image.src}
+              loading="lazy"
+              src={image.src}
+            />
+          ))}
+          {Array.from({ length: project.placeholders ?? 0 }, (_, index) => (
+            <div aria-hidden="true" className="aspect-square w-full rounded bg-[#e6e6e6]" key={`placeholder-${index}`} />
           ))}
         </div>
       ) : null}
@@ -181,29 +177,6 @@ function ProjectBlock({ project }: { project: PlayProject }) {
         <p className="md:max-w-[697px]">{processFiller}</p>
       </div>
     </article>
-  );
-}
-
-// Phone mockup with the Moonrider venue screen, scrollable inside the frame.
-function PhoneScreen() {
-  return (
-    <div className="mx-auto w-[280px] rounded-[48px] bg-[#1a1a1a] p-[10px] shadow-[0_0_0_2px_#3a3a3a] md:w-[345px] md:rounded-[56px] md:p-[12px]">
-      <div className="relative overflow-hidden rounded-[38px] bg-[#232323] md:rounded-[44px]">
-        <div aria-hidden="true" className="absolute left-1/2 top-[8px] z-10 h-[26px] w-[110px] -translate-x-1/2 rounded-full bg-black" />
-        <div
-          aria-label="Moonrider venue screen, scroll to explore"
-          className="h-[560px] overflow-y-auto overscroll-contain [scrollbar-width:none] md:h-[700px]"
-          role="region"
-          tabIndex={0}
-        >
-          <img
-            alt="Moonrider venue detail for Can Pizza: accessibility, reviews, directions and busy times"
-            className="w-full"
-            src="/assets/moonrider/5b59d.png"
-          />
-        </div>
-      </div>
-    </div>
   );
 }
 
@@ -255,8 +228,6 @@ export default function PlayPage() {
               <ProjectBlock key={project.name} project={project} />
             ))}
           </div>
-
-          <PhoneScreen />
         </main>
       </div>
 
