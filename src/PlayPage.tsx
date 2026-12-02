@@ -80,9 +80,9 @@ function ProjectBlock({ project }: { project: PlayProject }) {
         ))}
       </dl>
 
-      <div className="flex flex-col gap-6 pt-8 md:flex-row md:justify-between md:pt-[56px]">
+      <div className="flex flex-col gap-6 pt-8 md:flex-row md:justify-between md:gap-10 md:pt-[56px]">
         <h2 className={`${jaro} text-[56px] uppercase leading-[0.9] text-black md:text-[96px]`}>{project.name}</h2>
-        <p className="indent-10 text-[18px] leading-[1.4] md:w-[454px] md:indent-[166px] md:text-justify md:text-[26px] md:leading-[31px]">
+        <p className="indent-10 text-[18px] leading-[1.4] md:w-[454px] md:shrink-0 md:indent-[166px] md:text-justify md:text-[26px] md:leading-[31px]">
           {project.intro ?? intro}
         </p>
       </div>
