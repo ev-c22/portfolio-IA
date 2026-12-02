@@ -12,6 +12,8 @@ type PlayProject = {
   // First section heading: the first block uses "OBJECTIVES", the rest "RESEARCH".
   sectionTitle: string;
   showTeam: boolean;
+  // Text beside the project name; falls back to the placeholder intro.
+  intro?: string;
 };
 
 const meta = [
@@ -21,7 +23,14 @@ const meta = [
 ];
 
 const projects: PlayProject[] = [
-  { name: "Professional fashion photoshoot from childhood sketches", meta, sectionTitle: "OBJECTIVES", showTeam: false },
+  {
+    name: "Professional fashion photoshoot from childhood sketches",
+    meta,
+    sectionTitle: "OBJECTIVES",
+    showTeam: false,
+    intro:
+      "With the intention of mastering AI image generation, I created a mini fashion collection from some sketches I did when I was a teenager and very much into fashion design. I wanted to create something realistic in terms of materials but still had the essence of what I wanted to create at the time.",
+  },
   { name: "Inktober next level", meta, sectionTitle: "RESEARCH", showTeam: true },
   { name: "Name 3", meta, sectionTitle: "RESEARCH", showTeam: true },
 ];
@@ -74,7 +83,7 @@ function ProjectBlock({ project }: { project: PlayProject }) {
       <div className="flex flex-col gap-6 pt-8 md:flex-row md:justify-between md:pt-[56px]">
         <h2 className={`${jaro} text-[56px] uppercase leading-[0.9] text-black md:text-[96px]`}>{project.name}</h2>
         <p className="indent-10 text-[18px] leading-[1.4] md:w-[454px] md:indent-[166px] md:text-justify md:text-[26px] md:leading-[31px]">
-          {intro}
+          {project.intro ?? intro}
         </p>
       </div>
 
