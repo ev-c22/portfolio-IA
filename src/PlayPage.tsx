@@ -46,6 +46,18 @@ const mermayImages = [
   [8, "Painting of a mermaid on a rock beside a mallard duck"],
 ].map(([file, alt]) => ({ src: `/assets/play/mermay-${file}.jpg`, alt: String(alt) }));
 
+// Ceramics "lactea" pieces, each on its own, in the order of the source files.
+const ceramicsImages = [
+  "Ceramic vase shaped like a cow-print milk carton",
+  "Ceramic bowl with a sleeping cow face",
+  "Cow-spotted ceramic planters in three sizes",
+  "Cow-spotted ceramic mug with a cow face",
+  "Ceramic juice box with a cow face and a metal straw",
+  "Cow-shaped ceramic vase holding a blue rose",
+  "Cow-shaped ceramic butter dish with an angry face",
+  "Cow ceramic teapot wearing blue glasses",
+].map((alt, index) => ({ src: `/assets/play/ceramics-${index + 1}.jpg`, alt }));
+
 const projects: PlayProject[] = [
   {
     name: "Photoshoot from childhood sketches",
@@ -68,7 +80,8 @@ const projects: PlayProject[] = [
       src: "/assets/play/ceramic-milk-series.jpg",
       alt: "Ceramic milk series: cow-themed vases, planters, mugs, a teapot and a butter dish on a workshop table",
     },
-    placeholders: 9,
+    images: ceramicsImages,
+    placeholders: 9 - ceramicsImages.length,
   },
 ];
 
