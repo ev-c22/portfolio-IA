@@ -1,5 +1,6 @@
 import type { CSSProperties, ReactNode } from "react";
 import { PhoneVideo } from "./CaseStudyMoonrider";
+import SiteFooter from "./SiteFooter";
 
 // School Jam case study, built from the Figma frame "Case Study - School Jam" (node 79:272).
 // Desktop matches the 1440px design; below 768px everything stacks into one column.
@@ -402,34 +403,8 @@ export default function CaseStudySchoolJam() {
           </section>
         </main>
 
-        <footer
-          className="flex flex-col gap-10 bg-[#121212] px-4 pb-12 pt-4 text-white md:mt-0 md:grid md:min-h-[245px] md:grid-cols-3 md:gap-[10px] md:pb-16 md:text-[21px] md:leading-[32px]"
-          id="contact"
-        >
-          <p>©2026</p>
-          <div className="flex flex-col gap-6 md:col-start-3">
-            <div>
-              <p>Interested to work with me?</p>
-              <a className="underline" href="mailto:ecaldas22@gmail.com">
-                ecaldas22@gmail.com
-              </a>
-            </div>
-            <div className="flex flex-col">
-              <a className="w-fit underline" href="https://www.behance.net/caldas" rel="noreferrer" target="_blank">
-                Behance
-              </a>
-              <a
-                className="w-fit underline"
-                href="https://www.linkedin.com/in/eva-caldas-58232515/"
-                rel="noreferrer"
-                target="_blank"
-              >
-                LinkedIn
-              </a>
-            </div>
-          </div>
-        </footer>
       </div>
+      <SiteFooter />
     </div>
   );
 }

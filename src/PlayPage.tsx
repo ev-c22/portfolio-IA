@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import SiteFooter from "./SiteFooter";
 
 // "AI Playground" page, opened from Play in the menu. Temporary design copied
 // from the "Mi portafolio con IA" Figma prototype: three placeholder project
@@ -259,35 +260,8 @@ export default function PlayPage() {
         </main>
       </div>
 
-      {/* The black band spans the full window; the footer content stays in the 1440px column. */}
-      <div className="mt-10 bg-[#121212] md:mt-8">
-        <footer
-          className="mx-auto flex max-w-[1440px] flex-col gap-10 bg-[#121212] px-4 pb-12 pt-4 text-[17px] text-white md:grid md:grid-cols-3 md:pb-16 md:text-[21px]"
-          id="contact"
-        >
-          <p>©2026</p>
-          <div className="flex flex-col gap-4 md:col-start-3">
-            <div>
-              <p>Interested to work with me?</p>
-              <a className="underline" href="mailto:ecaldas22@gmail.com">
-                ecaldas22@gmail.com
-              </a>
-            </div>
-            <div className="flex flex-col">
-              <a className="w-fit underline" href="https://www.behance.net/caldas" rel="noreferrer" target="_blank">
-                Behance
-              </a>
-              <a
-                className="w-fit underline"
-                href="https://www.linkedin.com/in/eva-caldas-58232515/"
-                rel="noreferrer"
-                target="_blank"
-              >
-                LinkedIn
-              </a>
-            </div>
-          </div>
-        </footer>
+      <div className="mt-10 md:mt-8">
+        <SiteFooter />
       </div>
     </div>
   );

@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import SiteFooter from "./SiteFooter";
 
 // App screen recordings (1280x720, phone centred on black), cropped to the phone.
 export const videoOnboarding = "/assets/moonrider/onboarding.mp4";
@@ -234,6 +235,7 @@ export default function CaseStudyMoonrider() {
   }, []);
 
   return (
+    <>
     <div
       id="top"
       className="moonrider-page bg-white content-stretch flex min-h-screen w-full flex-col items-start relative"
@@ -1749,128 +1751,11 @@ export default function CaseStudyMoonrider() {
               </div>
             </div>
           </div>
-          <div
-            id="contact"
-            className="bg-[#121212] content-stretch flex flex-col items-start p-[16px] relative shrink-0 w-full"
-            data-node-id="1:435"
-            data-name="Container"
-          >
-            <div
-              className="content-stretch flex gap-[10px] items-start pb-[60px] relative shrink-0 w-full"
-              data-node-id="1:436"
-              data-name="Container"
-            >
-              <div
-                className="content-stretch flex flex-col h-[152px] items-start pb-[120px] pr-[399px] relative shrink-0 w-[467px]"
-                data-node-id="1:437"
-                data-name="Paragraph"
-              >
-                <div
-                  className="[word-break:break-word] flex flex-col font-['Inter:Regular'] font-normal justify-center leading-[0] not-italic relative shrink-0 text-[21px] text-white whitespace-nowrap"
-                  data-node-id="1:438"
-                >
-                  <p className="leading-[32px]">©2026</p>
-                </div>
-              </div>
-              <div
-                className="h-[152px] relative shrink-0 w-[467px]"
-                data-node-id="1:439"
-                data-name="Span"
-              />
-              <div
-                className="content-stretch flex flex-col gap-[24px] h-[153px] items-start relative shrink-0 w-[467px]"
-                data-node-id="1:440"
-                data-name="Container"
-              >
-                <div
-                  className="content-stretch flex flex-col items-start relative shrink-0 w-[467px]"
-                  data-node-id="1:441"
-                  data-name="Container"
-                >
-                  <div
-                    className="content-stretch flex flex-col h-[32px] items-start pr-[202px] relative shrink-0 w-[467px]"
-                    data-node-id="1:442"
-                    data-name="Paragraph"
-                  >
-                    <div
-                      className="[word-break:break-word] flex flex-col font-['Inter:Regular'] font-normal justify-center leading-[0] not-italic relative shrink-0 text-[21px] text-white whitespace-nowrap"
-                      data-node-id="1:443"
-                    >
-                      <p className="leading-[32px]">Interested to work with me?</p>
-                    </div>
-                  </div>
-                  <div
-                    className="content-stretch flex flex-col h-[32px] items-start pr-[245px] relative shrink-0 w-[467px]"
-                    data-node-id="1:444"
-                    data-name="Paragraph"
-                  >
-                    <div
-                      className="content-stretch flex flex-col h-[32px] items-start relative shrink-0 w-[222px]"
-                      data-node-id="1:445"
-                      data-name="Container"
-                    >
-                      <div
-                        className="[word-break:break-word] flex flex-col font-['Inter:Regular'] font-normal justify-center leading-[0] not-italic relative shrink-0 text-[21px] text-white whitespace-nowrap"
-                        data-node-id="1:446"
-                      >
-                        <a href="mailto:ecaldas22@gmail.com" className="block [text-underline-position:from-font] decoration-from-font decoration-solid leading-[32px] underline">
-                          ecaldas22@gmail.com
-                        </a>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <div
-                  className="content-stretch flex flex-col items-start relative shrink-0 w-[467px]"
-                  data-node-id="1:447"
-                  data-name="Container"
-                >
-                  <div
-                    className="content-stretch flex flex-col h-[32px] items-start pr-[381px] relative shrink-0 w-[467px]"
-                    data-node-id="1:448"
-                    data-name="Container"
-                  >
-                    <div
-                      className="content-stretch flex flex-col h-[32px] items-start relative shrink-0 w-[86px]"
-                      data-node-id="1:449"
-                      data-name="Container"
-                    >
-                      <div
-                        className="[word-break:break-word] flex flex-col font-['Inter:Regular'] font-normal justify-center leading-[0] not-italic relative shrink-0 text-[21px] text-white whitespace-nowrap"
-                        data-node-id="1:450"
-                      >
-                        <a href="https://www.behance.net/caldas" target="_blank" rel="noreferrer" className="block [text-underline-position:from-font] decoration-from-font decoration-solid leading-[32px] underline">
-                          Behance
-                        </a>
-                      </div>
-                    </div>
-                  </div>
-                  <div
-                    className="content-stretch flex flex-col h-[32px] items-start pr-[386px] relative shrink-0 w-[467px]"
-                    data-node-id="1:451"
-                    data-name="Container"
-                  >
-                    <div
-                      className="content-stretch flex flex-col h-[32px] items-start relative shrink-0 w-[81px]"
-                      data-node-id="1:452"
-                      data-name="Container"
-                    >
-                      <div
-                        className="[word-break:break-word] flex flex-col font-['Inter:Regular'] font-normal justify-center leading-[0] not-italic relative shrink-0 text-[21px] text-white whitespace-nowrap"
-                        data-node-id="1:453"
-                      >
-                        <a href="https://www.linkedin.com/in/eva-caldas-58232515/" target="_blank" rel="noreferrer" className="block [text-underline-position:from-font] decoration-from-font decoration-solid leading-[32px] underline">
-                          LinkedIn
-                        </a>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
         </div>
       </div>
     </div>
+    {/* Shared footer, outside the scaled 1440px page so it matches the home page. */}
+    <SiteFooter />
+    </>
   );
 }

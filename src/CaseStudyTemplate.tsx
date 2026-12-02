@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import SiteFooter from "./SiteFooter";
 
 // Placeholder case study page with the same structure as Moonrider.
 // Grey boxes stand in for images and videos, lorem ipsum for the text,
@@ -231,34 +232,8 @@ export default function CaseStudyTemplate({ name }: { name: string }) {
           </section>
         </main>
 
-        <footer
-          className="flex flex-col gap-10 bg-[#121212] px-4 pb-12 pt-4 text-white md:grid md:grid-cols-3 md:pb-16 md:text-[21px]"
-          id="contact"
-        >
-          <p>©2026</p>
-          <div className="flex flex-col gap-4 md:col-start-3">
-            <div>
-              <p>Interested to work with me?</p>
-              <a className="underline" href="mailto:ecaldas22@gmail.com">
-                ecaldas22@gmail.com
-              </a>
-            </div>
-            <div className="flex flex-col">
-              <a className="w-fit underline" href="https://www.behance.net/caldas" rel="noreferrer" target="_blank">
-                Behance
-              </a>
-              <a
-                className="w-fit underline"
-                href="https://www.linkedin.com/in/eva-caldas-58232515/"
-                rel="noreferrer"
-                target="_blank"
-              >
-                LinkedIn
-              </a>
-            </div>
-          </div>
-        </footer>
       </div>
+      <SiteFooter />
     </div>
   );
 }

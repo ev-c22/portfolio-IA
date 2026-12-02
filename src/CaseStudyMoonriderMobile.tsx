@@ -7,6 +7,7 @@ import CaseStudyMoonrider, {
   videoAppNavigation,
   videoOnboarding,
 } from "./CaseStudyMoonrider";
+import SiteFooter from "./SiteFooter";
 
 // Mobile version of the Moonrider case study. Same content and images as the
 // desktop page (exported from Figma Make), laid out in a single readable column.
@@ -458,30 +459,7 @@ function CaseStudyMoonriderMobile() {
         </section>
       </main>
 
-      <footer className="flex flex-col gap-10 bg-[#121212] px-4 pb-12 pt-4 text-white" id="contact">
-        <p>©2026</p>
-        <div className="flex flex-col gap-4">
-          <div>
-            <p>Interested to work with me?</p>
-            <a className="underline" href="mailto:ecaldas22@gmail.com">
-              ecaldas22@gmail.com
-            </a>
-          </div>
-          <div className="flex flex-col">
-            <a className="w-fit underline" href="https://www.behance.net/caldas" rel="noreferrer" target="_blank">
-              Behance
-            </a>
-            <a
-              className="w-fit underline"
-              href="https://www.linkedin.com/in/eva-caldas-58232515/"
-              rel="noreferrer"
-              target="_blank"
-            >
-              LinkedIn
-            </a>
-          </div>
-        </div>
-      </footer>
+      <SiteFooter />
     </div>
   );
 }
