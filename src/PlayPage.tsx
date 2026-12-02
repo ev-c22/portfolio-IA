@@ -25,18 +25,18 @@ const fashionImages = [1, 2, 3, 4, 7, 9, 5, 6, 10].map((look, index) => ({
   alt: `Look ${index + 1} of the AI-generated fashion collection`,
 }));
 
-// Mermay series, in the order the images were made.
+// Mermay series, in grid order (file numbers follow the order the images were made).
 const mermayImages = [
-  "Cartoon seahorse",
-  "Mermaid's hand holding a shell-shaped phone next to a fish",
-  "Mermaid waving through a submarine porthole",
-  "Merman in a white hat holding a sign that reads Salvem os botos",
-  "Green anglerfish-like creature holding a glowing crystal",
-  "Mermaid in sunglasses relaxing on a boat deck",
-  "Pixel-art mermaid and fish on an old computer screen",
-  "Painting of a mermaid on a rock beside a mallard duck",
-  "Merman photo decorated with stickers and washi tape",
-].map((alt, index) => ({ src: `/assets/play/mermay-${index + 1}.jpg`, alt }));
+  [3, "Mermaid waving through a submarine porthole"],
+  [1, "Cartoon seahorse"],
+  [2, "Mermaid's hand holding a shell-shaped phone next to a fish"],
+  [4, "Merman in a white hat holding a sign that reads Salvem os botos"],
+  [5, "Green anglerfish-like creature holding a glowing crystal"],
+  [6, "Mermaid in sunglasses relaxing on a boat deck"],
+  [9, "Merman photo decorated with stickers and washi tape"],
+  [7, "Pixel-art mermaid and fish on an old computer screen"],
+  [8, "Painting of a mermaid on a rock beside a mallard duck"],
+].map(([file, alt]) => ({ src: `/assets/play/mermay-${file}.jpg`, alt: String(alt) }));
 
 const projects: PlayProject[] = [
   {
