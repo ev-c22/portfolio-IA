@@ -21,8 +21,8 @@ const meta = [
 ];
 
 const projects: PlayProject[] = [
-  { name: "Name", meta, sectionTitle: "OBJECTIVES", showTeam: false },
-  { name: "Name 2", meta, sectionTitle: "RESEARCH", showTeam: true },
+  { name: "Professional fashion photoshoot from childhood sketches", meta, sectionTitle: "OBJECTIVES", showTeam: false },
+  { name: "Inktober next level", meta, sectionTitle: "RESEARCH", showTeam: true },
   { name: "Name 3", meta, sectionTitle: "RESEARCH", showTeam: true },
 ];
 
