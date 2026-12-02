@@ -179,9 +179,10 @@ export default function CaseStudyPinpoint() {
                   ratio="900 / 358"
                   src={asset("logo-black-wordmark.png")}
                 />
+                {/* Natural aspect ratio so the drop shadow hugs the sheet, like the covers below. */}
                 <img
                   alt="Pinpoint logo variations for English and Maths"
-                  className="aspect-[712/448] w-full max-w-[712px] object-contain"
+                  className="h-auto w-full max-w-[712px] shadow-[2px_4px_10px_rgba(0,0,0,0.3)]"
                   loading="lazy"
                   src={asset("8857c.jpg")}
                 />
@@ -217,23 +218,10 @@ export default function CaseStudyPinpoint() {
           {/* Characters, packaging and app */}
           <section className="mt-6 flex flex-col gap-4 px-4">
             <Subtitle>Characters</Subtitle>
-            <div className="flex justify-center rounded-[25px] bg-[#005d77] px-4 py-10 md:py-[90px]">
-              <div className="flex w-full max-w-[1082px] flex-col items-center">
-                <Crop
-                  alt="Pinpoint English characters"
-                  className="w-full"
-                  crop={crop("108.88%", "100.8%", "0%", "-1.42%")}
-                  ratio="1082 / 246"
-                  src={asset("c9ae0.png")}
-                />
-                <Crop
-                  alt="Pinpoint Maths characters"
-                  className="w-[81.24%]"
-                  crop={crop("99.63%", "106.13%", "0.93%", "0%")}
-                  ratio="879 / 245"
-                  src={asset("a97db.png")}
-                />
-              </div>
+            {/* Both images shown whole at the same scale (Maths is 1776px wide vs 2612px), so the circles stay round and match. */}
+            <div className="flex flex-col items-center gap-2 md:gap-4">
+              <img alt="Pinpoint English characters" className="h-auto w-full" loading="lazy" src={asset("c9ae0.png")} />
+              <img alt="Pinpoint Maths characters" className="h-auto w-[68%]" loading="lazy" src={asset("a97db.png")} />
             </div>
 
             <div className="mt-6 md:mt-0">
@@ -255,8 +243,9 @@ export default function CaseStudyPinpoint() {
             <div className="mt-6 md:mt-0">
               <Subtitle>App</Subtitle>
             </div>
-            <div className="flex flex-col gap-6 md:flex-row md:items-start md:gap-[58px]">
-              <p className={`${bodyText} md:w-[428px]`}>
+            {/* Three columns on desktop so the phone sits in the centre of the page. */}
+            <div className="flex flex-col gap-6 md:grid md:grid-cols-[1fr_358px_1fr] md:items-start md:gap-0">
+              <p className={`${bodyText} md:max-w-[428px] md:pr-6`}>
                 Because of a company internal competition, we designed a prototype for a Pinpoint digital product, a gamified
                 learning experience for kids and their classmates.
               </p>
@@ -269,7 +258,7 @@ export default function CaseStudyPinpoint() {
                     src={asset("prototype-frame.png")}
                   />
                 </div>
-                <figcaption className={`${captionText} text-center`}>Animated prototype</figcaption>
+                <figcaption className={captionText}>Animated prototype</figcaption>
               </figure>
             </div>
           </section>
