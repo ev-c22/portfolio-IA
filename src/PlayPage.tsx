@@ -224,9 +224,12 @@ export default function PlayPage() {
         </main>
       </div>
 
-      {/* Footer sits outside the 1440px column so its black background spans the full window. */}
-      <footer className="mt-10 bg-[#121212] text-[17px] text-white md:mt-8 md:text-[21px]" id="contact">
-        <div className="mx-auto flex max-w-[1440px] flex-col gap-10 px-4 pb-12 pt-4 md:grid md:grid-cols-3 md:pb-16">
+      {/* The black band spans the full window; the footer content stays in the 1440px column. */}
+      <div className="mt-10 bg-[#121212] md:mt-8">
+        <footer
+          className="mx-auto flex max-w-[1440px] flex-col gap-10 bg-[#121212] px-4 pb-12 pt-4 text-[17px] text-white md:grid md:grid-cols-3 md:pb-16 md:text-[21px]"
+          id="contact"
+        >
           <p>©2026</p>
           <div className="flex flex-col gap-4 md:col-start-3">
             <div>
@@ -249,8 +252,8 @@ export default function PlayPage() {
               </a>
             </div>
           </div>
-        </div>
-      </footer>
+        </footer>
+      </div>
     </div>
   );
 }
