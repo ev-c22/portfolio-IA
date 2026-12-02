@@ -351,6 +351,10 @@ export default function CaseStudyLaPlata() {
               family-run tapas bar into an engaging online presence that showcases its history, iconic six-tapa menu, and
               house-made vermouth. A queuing feature enhances the experience by reducing visitors waiting time uncertainty.
             </p>
+            <p className={`${bodyText} mt-4 md:mt-8 md:w-[697px]`}>
+              As part of our user research, we developed two user personas and their corresponding user flows to better
+              understand and communicate their needs, behaviours and interactions with the interface.
+            </p>
             <Crop
               alt="Persona 1: Turista, John, with motivations, frustrations and user flow"
               className="w-full border border-[#b1b1b3] bg-[#f6f5fe] md:w-[896px]"
