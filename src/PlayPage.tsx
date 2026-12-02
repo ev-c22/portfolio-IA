@@ -14,7 +14,15 @@ type PlayProject = {
   showTeam: boolean;
   // Text beside the project name; falls back to the placeholder intro.
   intro?: string;
+  // Optional 3x3 image grid shown under the name and intro.
+  images?: { src: string; alt: string }[];
 };
+
+// Fashion collection: looks 1-10 from the Firefly series, without look 8.
+const fashionImages = [1, 2, 3, 4, 5, 6, 7, 9, 10].map((look, index) => ({
+  src: `/assets/play/fashion-${look}.jpg`,
+  alt: `Look ${index + 1} of the AI-generated fashion collection`,
+}));
 
 const meta = [
   { label: "Sector", value: "Fashion", strong: true },
@@ -30,6 +38,7 @@ const projects: PlayProject[] = [
     showTeam: false,
     intro:
       "With the intention of mastering AI image generation, I created a mini fashion collection from some sketches I did when I was a teenager and very much into fashion design. I wanted to create something realistic in terms of materials but still had the essence of what I wanted to create at the time.",
+    images: fashionImages,
   },
   { name: "Inktober next level", meta, sectionTitle: "RESEARCH", showTeam: true },
   { name: "Name 3", meta, sectionTitle: "RESEARCH", showTeam: true },
@@ -86,6 +95,20 @@ function ProjectBlock({ project }: { project: PlayProject }) {
           {project.intro ?? intro}
         </p>
       </div>
+
+      {project.images ? (
+        <div className="grid grid-cols-3 gap-2 pt-10 md:gap-4 md:pt-[80px]">
+          {project.images.map((image) => (
+            <img
+              alt={image.alt}
+              className="aspect-square w-full rounded object-cover object-top"
+              key={image.src}
+              loading="lazy"
+              src={image.src}
+            />
+          ))}
+        </div>
+      ) : null}
 
       <div className="flex flex-col gap-6 pt-16 md:gap-8 md:pt-[110px]">
         <SectionTitle>{project.sectionTitle}</SectionTitle>
