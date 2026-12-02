@@ -393,7 +393,7 @@ export default function CaseStudyLaPlata() {
               </div>
 
               <p className="md:w-[697px]">
-                A navigation tree was created to the whole content of the website and how can the user move around it.
+                A navigation tree was created to map the whole content of the website and how the user can move around it.
               </p>
               <SiteMap />
 
