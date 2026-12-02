@@ -392,6 +392,9 @@ export default function CaseStudyLaPlata() {
                 </figure>
               </div>
 
+              <p className="md:w-[697px]">
+                A navigation tree was created to the whole content of the website and how can the user move around it.
+              </p>
               <SiteMap />
 
               <Subtitle>Strategy</Subtitle>
