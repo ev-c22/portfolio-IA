@@ -437,9 +437,24 @@ export default function CaseStudyLaPlata() {
           {/* Outcomes */}
           <section className="flex flex-col pb-16 md:pb-8">
             <SectionTitle>OUTCOMES &amp; LEARNINGS</SectionTitle>
-            <div className={`${bodyText} flex flex-col gap-6 px-4 md:flex-row md:gap-[100px]`}>
-              <p className="md:w-[604px]">Outcome and impact</p>
-              <p className="md:w-[531px]">Learning</p>
+            <div className={`${bodyText} flex flex-col gap-[31px] px-4 md:w-[728px]`}>
+              <p>
+                The queue functionality received the most positive feedback from our teachers, as it directly addressed a
+                real pain point identified during our research.
+              </p>
+              <p>
+                This project challenged us to balance customer needs with those of the staff, combining essential
+                functionalities for a small hospitality business with additional features designed to encourage sales and
+                support business growth.
+              </p>
+              <p>
+                Beyond functionality, we placed particular emphasis on communicating La Plata's history and authenticity — a
+                heritage that the staff take pride in, tourists seek out and locals cherish.
+              </p>
+              <p>
+                One of our biggest takeaways was understanding how digital design can address operational challenges,
+                support business objectives and enhance the customer experience without losing the identity of a place.
+              </p>
             </div>
           </section>
         </main>
