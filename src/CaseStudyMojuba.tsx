@@ -39,11 +39,11 @@ function Crop({
 }
 
 const meta = [
-  ["Industry", "Hospitality"],
+  ["Industry", "Leisure"],
   ["Project type", "Marketing materials"],
-  ["Role", "UX/UI Designer"],
-  ["Organisation", "ELISAVA"],
-  ["Location", "Barcelona"],
+  ["Role", "Graphic Designer"],
+  ["Organisation", "Mojubá Capoeira"],
+  ["Location", "London"],
 ];
 
 function SectionTitle({ children }: { children: ReactNode }) {
