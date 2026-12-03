@@ -125,7 +125,7 @@ export default function CaseStudyMojuba() {
 
           {/* Intro */}
           <section className="mt-10 flex flex-col gap-4 px-4 md:mt-[53px] md:px-[19.5px]">
-            <h1 className={`${jaro} text-[56px] uppercase leading-[0.9] md:text-[96px] md:leading-[84px]`}>Mojubá</h1>
+            <h1 className={`${jaro} text-[56px] uppercase leading-[0.9] md:text-[96px] md:leading-[84px]`}>Mojubá Capoeira</h1>
             <p className={`${condensed} text-[30px] leading-[1.2] md:text-[44px] md:leading-[60px]`}>Promotional materials</p>
           </section>
 
@@ -157,9 +157,9 @@ export default function CaseStudyMojuba() {
             </div>
           </section>
 
-          {/* Celebrating 20 years */}
+          {/* Celebrating 20 years of Capoeira */}
           <section className="flex flex-col">
-            <SectionTitle>CELEBRATING 20 YEARS</SectionTitle>
+            <SectionTitle>CELEBRATING 20 YEARS OF CAPOEIRA</SectionTitle>
             <p className={`${bodyText} px-4 text-[#333] md:w-[621px] md:box-content`}>
               Set of promotional materials for the groups 20-year anniversary.
             </p>
@@ -189,7 +189,7 @@ export default function CaseStudyMojuba() {
 
           {/* Social media */}
           <section className="flex flex-col">
-            <SectionTitle>SOCIAL MEDIA</SectionTitle>
+            <SectionTitle>SOCIAL MEDIA ASSETS</SectionTitle>
             <div className="flex flex-col gap-10 px-4 md:grid md:grid-cols-2 md:gap-[90px]">
               <div className="flex w-full max-w-[446px] flex-col gap-4 md:gap-8">
                 <EventTitle>Coração Cantador</EventTitle>
@@ -240,7 +240,7 @@ export default function CaseStudyMojuba() {
           <section className="mt-8 flex flex-col gap-6 px-4 pb-16 md:gap-8 md:pb-[72px]">
             <h2 className={`${condensed} text-[30px] leading-[1.2] md:text-[44px] md:leading-[60px]`}>T-shirts</h2>
             <p className={`${avenir} text-[17px] md:text-[24px]`}>A selection of different t-shirts created through time.</p>
-            <div className="grid grid-cols-1 gap-6 sm:grid-cols-3 md:w-[1264px] md:max-w-full md:gap-10">
+            <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 md:w-[1264px] md:grid-cols-4 md:max-w-full md:gap-10">
               <img
                 alt="Mojubá t-shirt with capoeira illustration"
                 className="aspect-[741/762] w-full object-cover"
@@ -259,6 +259,13 @@ export default function CaseStudyMojuba() {
                 className="aspect-[740/761] w-full object-cover"
                 loading="lazy"
                 src={asset("27972.png")}
+              />
+              {/* Blank cobalt blue mockup; the illustration will be added later. */}
+              <img
+                alt="Cobalt blue Mojubá t-shirt"
+                className="aspect-[740/761] w-full object-cover"
+                loading="lazy"
+                src={asset("tshirt-cobalt.png")}
               />
             </div>
           </section>
