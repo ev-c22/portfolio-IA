@@ -72,7 +72,15 @@ const projects: PlayProject[] = [
       "With the intention of mastering AI image generation, I created a mini fashion collection from some sketches I did when I was a teenager and very much into fashion design. I wanted to create something realistic in terms of materials but still had the essence of what I wanted to create at the time.",
     images: fashionImages,
   },
-  { name: "Inktober\nnext level", sectionTitle: "RESEARCH", showTeam: true, showResearch: false, images: mermayImages },
+  {
+    name: "Mermay\nnext level",
+    sectionTitle: "RESEARCH",
+    showTeam: true,
+    showResearch: false,
+    intro:
+      'Series of colour images generated from my own line sketches created for the Instagram challenge "Mermay" where participants draw mermaids according to the prompts given.',
+    images: mermayImages,
+  },
   {
     name: "Ideation\nfor ceramics",
     sectionTitle: "RESEARCH",
