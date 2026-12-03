@@ -40,7 +40,7 @@ function Crop({
 
 const meta = [
   ["Industry", "Leisure"],
-  ["Project type", "Marketing materials"],
+  ["Project type", "Marketing"],
   ["Role", "Graphic Designer"],
   ["Organisation", "Mojubá Capoeira"],
   ["Location", "London"],
