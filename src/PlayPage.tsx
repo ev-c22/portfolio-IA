@@ -1,4 +1,4 @@
-import type { ReactNode } from "react";
+import { useState, type ReactNode } from "react";
 import SiteFooter from "./SiteFooter";
 
 // "AI Playground" page, opened from Play in the menu. Temporary design copied
@@ -6,6 +6,9 @@ import SiteFooter from "./SiteFooter";
 // blocks that reuse the Moonrider copy, to be replaced with the real projects.
 
 const jaro = "font-['Jaro:Regular'] [font-variation-settings:'opsz'_6]";
+
+// A grid image; "sketch" is a second image shown when the first is clicked or tapped.
+type GridImage = { src: string; alt: string; sketch?: string };
 
 type PlayProject = {
   name: string;
@@ -19,7 +22,7 @@ type PlayProject = {
   // Optional single image shown under the name and intro, before the grid.
   feature?: { src: string; alt: string };
   // Optional 3x3 image grid shown under the name and intro.
-  images?: { src: string; alt: string }[];
+  images?: GridImage[];
   // Grey squares standing in for grid images that are still to come.
   placeholders?: number;
   // Number of grid columns; defaults to 3 (a 3x3 grid).
@@ -30,9 +33,11 @@ const processFiller =
   "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.";
 
 // Fashion collection: looks 1-10 from the Firefly series, without look 8, in grid order.
+// Each look also has its original teenage sketch, as black and white line art.
 const fashionImages = [1, 2, 3, 4, 7, 9, 5, 6, 10].map((look, index) => ({
   src: `/assets/play/fashion-${look}.jpg`,
   alt: `Look ${index + 1} of the AI-generated fashion collection`,
+  sketch: `/assets/play/fashion-${look}-sketch.jpg`,
 }));
 
 // Mermay series, in grid order (file numbers follow the order the images were made).
@@ -120,6 +125,37 @@ function Subtitle({ children }: { children: ReactNode }) {
   return <h4 className={`${jaro} text-[30px] leading-[1.1] text-black md:text-[52px]`}>{children}</h4>;
 }
 
+// A grid image with a second view: clicking or tapping switches between the photo
+// and its sketch, and two dots at the bottom show which of the two is on screen.
+function SwitchImage({ image }: { image: GridImage & { sketch: string } }) {
+  const [showSketch, setShowSketch] = useState(false);
+  return (
+    <button
+      aria-label={showSketch ? `Show the photo of ${image.alt.toLowerCase()}` : `Show the original sketch of ${image.alt.toLowerCase()}`}
+      className="relative block aspect-square w-full overflow-hidden rounded bg-white"
+      onClick={() => setShowSketch((value) => !value)}
+      type="button"
+    >
+      <img
+        alt={image.alt}
+        className={`absolute inset-0 size-full object-cover object-top transition-opacity duration-300 ${showSketch ? "opacity-0" : "opacity-100"}`}
+        loading="lazy"
+        src={image.src}
+      />
+      <img
+        alt={`Original sketch of ${image.alt.toLowerCase()}`}
+        className={`absolute inset-0 size-full object-contain transition-opacity duration-300 ${showSketch ? "opacity-100" : "opacity-0"}`}
+        loading="lazy"
+        src={image.sketch}
+      />
+      <span aria-hidden="true" className="absolute bottom-2 left-1/2 flex -translate-x-1/2 gap-1.5 rounded-full bg-black/35 px-2 py-1.5 md:bottom-3">
+        <span className={`size-1.5 rounded-full md:size-2 ${showSketch ? "bg-white/45" : "bg-white"}`} />
+        <span className={`size-1.5 rounded-full md:size-2 ${showSketch ? "bg-white" : "bg-white/45"}`} />
+      </span>
+    </button>
+  );
+}
+
 function ProjectBlock({ project }: { project: PlayProject }) {
   // Projects after the first get a generous top margin; the list draws one thin line between them.
   return (
@@ -144,15 +180,19 @@ function ProjectBlock({ project }: { project: PlayProject }) {
       {/* Image grid (3 or 4 columns): the project's images first, then any grey squares for images still to come. */}
       {project.images || project.placeholders ? (
         <div className={`grid ${project.gridColumns === 4 ? "grid-cols-4" : "grid-cols-3"} gap-2 pt-10 md:gap-4 md:pt-[80px]`}>
-          {project.images?.map((image) => (
-            <img
-              alt={image.alt}
-              className="aspect-square w-full rounded object-cover object-top"
-              key={image.src}
-              loading="lazy"
-              src={image.src}
-            />
-          ))}
+          {project.images?.map((image) =>
+            image.sketch ? (
+              <SwitchImage image={{ ...image, sketch: image.sketch }} key={image.src} />
+            ) : (
+              <img
+                alt={image.alt}
+                className="aspect-square w-full rounded object-cover object-top"
+                key={image.src}
+                loading="lazy"
+                src={image.src}
+              />
+            ),
+          )}
           {Array.from({ length: project.placeholders ?? 0 }, (_, index) => (
             <div aria-hidden="true" className="aspect-square w-full rounded bg-[#e6e6e6]" key={`placeholder-${index}`} />
           ))}
