@@ -190,50 +190,53 @@ export default function CaseStudyMojuba() {
           {/* Social media */}
           <section className="flex flex-col">
             <SectionTitle>SOCIAL MEDIA ASSETS</SectionTitle>
-            <div className="flex flex-col gap-10 px-4 md:grid md:grid-cols-2 md:gap-[90px]">
-              <div className="flex w-full max-w-[446px] flex-col gap-4 md:gap-8">
-                <EventTitle>Coração Cantador</EventTitle>
-                <div className="flex flex-col gap-4">
-                  <img
-                    alt="Coração Cantador Instagram post"
-                    className="aspect-[436/435] w-full max-w-[436px] object-contain"
-                    loading="lazy"
-                    src={asset("2748a.jpg")}
-                  />
-                  <Crop
-                    alt="Coração Cantador Instagram stories"
-                    className="w-full max-w-[436px]"
-                    crop={crop("262.92%", "344.22%", "-16.15%", "-174.83%")}
-                    ratio="436 / 294"
-                    src={asset("8e446.png")}
-                  />
+            {/* Text on the left, the two events' images aligned to the right. */}
+            <div className="flex flex-col gap-10 px-4 lg:flex-row lg:items-start lg:justify-between">
+              <p className={`${bodyText} lg:w-[370px] lg:shrink-0`}>
+                Here there is a selection of digital marketing assets, for Instagram particularly, of two of their events.
+                All the information were presented as small chunks and released in a timely manner, so to improve audience
+                engagement. The look and feel allowed to recognize the different posts as part of the same event, at the
+                same time they vary a bit so they are not repetitive.
+              </p>
+              <div className="flex flex-col gap-10 md:ml-auto md:grid md:w-full md:max-w-[982px] md:grid-cols-2 md:justify-items-end md:gap-[60px] xl:gap-[90px]">
+                <div className="flex w-full max-w-[446px] flex-col gap-4 md:gap-8">
+                  <EventTitle>Coração Cantador</EventTitle>
+                  <div className="flex flex-col gap-4">
+                    <img
+                      alt="Coração Cantador Instagram post"
+                      className="aspect-[436/435] w-full max-w-[436px] object-contain"
+                      loading="lazy"
+                      src={asset("2748a.jpg")}
+                    />
+                    <Crop
+                      alt="Coração Cantador Instagram stories"
+                      className="w-full max-w-[436px]"
+                      crop={crop("262.92%", "344.22%", "-16.15%", "-174.83%")}
+                      ratio="436 / 294"
+                      src={asset("8e446.png")}
+                    />
+                  </div>
                 </div>
-              </div>
-              <div className="flex w-full max-w-[446px] flex-col gap-4 md:gap-8">
-                <EventTitle>Winter Event</EventTitle>
-                <div className="flex flex-col gap-4">
-                  <img
-                    alt="Winter Event Instagram post"
-                    className="aspect-square w-full max-w-[442px] object-cover"
-                    loading="lazy"
-                    src={asset("27848.jpg")}
-                  />
-                  <Crop
-                    alt="Winter Event Instagram posts"
-                    className="w-full max-w-[432px]"
-                    crop={crop("265.35%", "674.67%", "-16.41%", "-43.33%")}
-                    ratio="432 / 150"
-                    src={asset("8e446.png")}
-                  />
+                <div className="flex w-full max-w-[446px] flex-col gap-4 md:gap-8">
+                  <EventTitle>Winter Event</EventTitle>
+                  <div className="flex flex-col gap-4">
+                    <img
+                      alt="Winter Event Instagram post"
+                      className="aspect-square w-full max-w-[442px] object-cover"
+                      loading="lazy"
+                      src={asset("27848.jpg")}
+                    />
+                    <Crop
+                      alt="Winter Event Instagram posts"
+                      className="w-full max-w-[432px]"
+                      crop={crop("265.35%", "674.67%", "-16.41%", "-43.33%")}
+                      ratio="432 / 150"
+                      src={asset("8e446.png")}
+                    />
+                  </div>
                 </div>
               </div>
             </div>
-            <p className={`${bodyText} mt-10 px-4 md:mt-16 md:w-[1082px] md:box-content`}>
-              Here there is a selection of digital marketing assets, for Instagram particularly, of two of their events. All
-              the information were presented as small chunks and released in a timely manner, so to improve audience
-              engagement. The look and feel allowed to recognize the different posts as part of the same event, at the same
-              time they vary a bit so they are not repetitive.
-            </p>
           </section>
 
           {/* T-shirts */}
