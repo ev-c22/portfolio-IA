@@ -240,7 +240,7 @@ export default function CaseStudyMojuba() {
           <section className="mt-8 flex flex-col gap-6 px-4 pb-16 md:gap-8 md:pb-[72px]">
             <h2 className={`${condensed} text-[30px] leading-[1.2] md:text-[44px] md:leading-[60px]`}>T-shirts</h2>
             <p className={`${avenir} text-[17px] md:text-[24px]`}>A selection of different t-shirts created through time.</p>
-            <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 md:w-[1264px] md:grid-cols-4 md:max-w-full md:gap-10">
+            <div className="grid w-full grid-cols-1 gap-6 sm:grid-cols-2 md:grid-cols-4 md:gap-10">
               <img
                 alt="Mojubá t-shirt with capoeira illustration"
                 className="aspect-[741/762] w-full object-cover"
@@ -260,9 +260,9 @@ export default function CaseStudyMojuba() {
                 loading="lazy"
                 src={asset("27972.png")}
               />
-              {/* Blank cobalt blue mockup; the illustration will be added later. */}
+              {/* Cobalt blue tee with the capoeira roda illustration. */}
               <img
-                alt="Cobalt blue Mojubá t-shirt"
+                alt="Cobalt blue Mojubá t-shirt with a white capoeira roda illustration"
                 className="aspect-[740/761] w-full object-cover"
                 loading="lazy"
                 src={asset("tshirt-cobalt.png")}
