@@ -198,7 +198,7 @@ export default function CaseStudyMojuba() {
                 engagement. The look and feel allowed to recognize the different posts as part of the same event, at the
                 same time they vary a bit so they are not repetitive.
               </p>
-              <div className="flex flex-col gap-10 md:ml-auto md:grid md:w-full md:max-w-[982px] md:grid-cols-2 md:justify-items-end md:gap-[60px] xl:gap-[90px]">
+              <div className="flex flex-col gap-10 md:ml-auto md:grid md:w-full md:max-w-[924px] md:grid-cols-2 md:justify-items-end md:gap-8">
                 <div className="flex w-full max-w-[446px] flex-col gap-4 md:gap-8">
                   <EventTitle>Coração Cantador</EventTitle>
                   <div className="flex flex-col gap-4">
