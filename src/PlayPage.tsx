@@ -22,6 +22,8 @@ type PlayProject = {
   images?: { src: string; alt: string }[];
   // Grey squares standing in for grid images that are still to come.
   placeholders?: number;
+  // Number of grid columns; defaults to 3 (a 3x3 grid).
+  gridColumns?: 3 | 4;
 };
 
 const processFiller =
@@ -81,7 +83,7 @@ const projects: PlayProject[] = [
       alt: "Ceramic milk series: cow-themed vases, planters, mugs, a teapot and a butter dish on a workshop table",
     },
     images: ceramicsImages,
-    placeholders: 9 - ceramicsImages.length,
+    gridColumns: 4,
   },
 ];
 
@@ -139,9 +141,9 @@ function ProjectBlock({ project }: { project: PlayProject }) {
         />
       ) : null}
 
-      {/* 3x3 grid: the project's images first, then grey squares for images still to come. */}
+      {/* Image grid (3 or 4 columns): the project's images first, then any grey squares for images still to come. */}
       {project.images || project.placeholders ? (
-        <div className="grid grid-cols-3 gap-2 pt-10 md:gap-4 md:pt-[80px]">
+        <div className={`grid ${project.gridColumns === 4 ? "grid-cols-4" : "grid-cols-3"} gap-2 pt-10 md:gap-4 md:pt-[80px]`}>
           {project.images?.map((image) => (
             <img
               alt={image.alt}
