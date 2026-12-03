@@ -160,8 +160,8 @@ export default function CaseStudyMojuba() {
           {/* Celebrating 20 years of Capoeira */}
           <section className="flex flex-col">
             <SectionTitle>CELEBRATING 20 YEARS OF CAPOEIRA</SectionTitle>
-            <p className={`${bodyText} px-4 text-[#333] md:w-[621px] md:box-content`}>
-              Set of promotional materials for the groups 20-year anniversary.
+            <p className={`${bodyText} px-4 text-[#333]`}>
+              Set of promotional materials for the group's 20-year anniversary.
             </p>
             <Crop
               alt="20-year anniversary poster, flyers and website"
