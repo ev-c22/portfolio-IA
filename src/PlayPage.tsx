@@ -29,9 +29,6 @@ type PlayProject = {
   gridColumns?: 3 | 4;
 };
 
-const processFiller =
-  "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.";
-
 // Fashion collection: looks 1-10 from the Firefly series, without look 8, in grid order.
 // Each look also has its original teenage sketch, as black and white line art.
 const fashionImages = [1, 2, 3, 4, 7, 9, 5, 6, 10].map((look, index) => ({
@@ -157,9 +154,9 @@ function SwitchImage({ image }: { image: GridImage & { sketch: string } }) {
 }
 
 function ProjectBlock({ project }: { project: PlayProject }) {
-  // Projects after the first get a generous top margin; the list draws one thin line between them.
+  // Generous space above and below each project; the list draws one thin line between them.
   return (
-    <article aria-label={project.name.replace("\n", " ")} className="flex flex-col not-first:pt-16 md:not-first:pt-[120px]">
+    <article aria-label={project.name.replace("\n", " ")} className="flex flex-col pb-16 not-first:pt-16 md:pb-[120px] md:not-first:pt-[120px]">
       <div className="flex flex-col gap-6 md:flex-row md:justify-between md:gap-10">
         <h2 className={`${jaro} whitespace-pre-line text-[56px] uppercase leading-[0.9] text-black md:text-[96px]`}>{project.name}</h2>
         {/* md:mt-[9px] lines the intro's capitals up with the top of the title's letters. */}
@@ -225,12 +222,6 @@ function ProjectBlock({ project }: { project: PlayProject }) {
           </div>
         </div>
       ) : null}
-
-      <div className="flex flex-col gap-6 pb-16 pt-20 md:gap-8 md:pb-[120px] md:pt-[180px]">
-        <SectionTitle>Process</SectionTitle>
-        {/* Filler text, to be replaced with each project's process. */}
-        <p className="md:max-w-[697px]">{processFiller}</p>
-      </div>
     </article>
   );
 }
