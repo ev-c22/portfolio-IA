@@ -48,7 +48,11 @@ const mermayImages = [
   [9, "Merman photo decorated with stickers and washi tape"],
   [7, "Pixel-art mermaid and fish on an old computer screen"],
   [8, "Painting of a mermaid on a rock beside a mallard duck"],
-].map(([file, alt]) => ({ src: `/assets/play/mermay-${file}.jpg`, alt: String(alt) }));
+].map(([file, alt]) => ({
+  src: `/assets/play/mermay-${file}.jpg`,
+  alt: String(alt),
+  sketch: `/assets/play/mermay-${file}-sketch.jpg`,
+}));
 
 // Ceramics "lactea" pieces, each on its own, in the order of the source files.
 const ceramicsImages = [
