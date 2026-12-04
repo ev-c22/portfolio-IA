@@ -164,7 +164,7 @@ export default function CaseStudyPinpoint() {
             <div className="flex flex-col gap-4 px-4">
               <Subtitle>Logos</Subtitle>
               {/* Text on the left, the logo on its blue background to the right. */}
-              <div className="flex flex-col gap-6 md:flex-row md:items-start md:gap-10">
+              <div className="flex flex-col gap-6 pb-6 md:flex-row md:items-start md:gap-10 md:pb-16">
                 <p className={`${bodyText} md:w-[560px] md:shrink-0 lg:w-[697px]`}>
                   This series were in need of a base logo that could be adapted to each subcategory. The shape comes from
                   the “p” of pinpoint and the shape of a pin on a map. It can be used on its own as an icon. However it’s
@@ -173,7 +173,7 @@ export default function CaseStudyPinpoint() {
                 </p>
                 <img
                   alt="Pinpoint logo: a yellow map pin shaped like a p above the word pinpoint, on dark blue"
-                  className="aspect-[1702/982] w-full min-w-0 object-cover md:flex-1"
+                  className="aspect-[1702/982] w-full min-w-0 max-w-[480px] object-cover md:ml-auto md:flex-1"
                   loading="lazy"
                   src={asset("logo-on-blue.jpg")}
                 />
