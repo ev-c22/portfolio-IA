@@ -44,8 +44,8 @@ function Crop({
 
 const meta = [
   ["Industry", "Education"],
-  ["Project type", "App"],
-  ["Role", "UI Designer"],
+  ["Project type", "App & Branding"],
+  ["Role", "UX/UI Designer"],
   ["Organisation", "Pearson"],
   ["Location", "London"],
 ];
