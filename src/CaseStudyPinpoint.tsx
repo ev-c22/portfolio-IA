@@ -1,4 +1,4 @@
-import type { CSSProperties, ReactNode } from "react";
+import { useEffect, useRef, type CSSProperties, type ReactNode } from "react";
 import SiteFooter from "./SiteFooter";
 
 // Pinpoint case study, built from the Figma frame "Pinpoint" (node 91:1601).
@@ -49,6 +49,49 @@ const meta = [
   ["Organisation", "Pearson"],
   ["Location", "London"],
 ];
+
+// App screen recordings: muted, looping, and only playing while on screen so they don't all download at once.
+const appVideos = [
+  ["app-onboarding.mp4", "Onboarding"],
+  ["app-dashboard.mp4", "Menu and dashboard"],
+  ["app-how-to-play.mp4", "How to play"],
+  ["app-game.mp4", "Game"],
+  ["app-leaderboard.mp4", "Leaderboard"],
+];
+
+function AppVideo({ src, label }: { src: string; label: string }) {
+  const ref = useRef<HTMLVideoElement>(null);
+  useEffect(() => {
+    const video = ref.current;
+    if (!video) return;
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) video.play().catch(() => {});
+        else video.pause();
+      },
+      { threshold: 0.25 },
+    );
+    observer.observe(video);
+    return () => observer.disconnect();
+  }, []);
+  return (
+    <figure className="flex flex-col gap-3">
+      <div className="overflow-hidden rounded-[20px] border border-black">
+        <video
+          aria-label={`Pinpoint Play app: ${label.toLowerCase()}`}
+          className="block aspect-[360/640] w-full bg-[#00566b] object-cover"
+          loop
+          muted
+          playsInline
+          preload="metadata"
+          ref={ref}
+          src={asset(`video/${src}`)}
+        />
+      </div>
+      <figcaption className={captionText}>{label}</figcaption>
+    </figure>
+  );
+}
 
 function SectionTitle({ children }: { children: ReactNode }) {
   return (
@@ -244,23 +287,15 @@ export default function CaseStudyPinpoint() {
             <div className="mt-6 md:mt-0">
               <Subtitle>App</Subtitle>
             </div>
-            {/* Three columns on desktop so the phone sits in the centre of the page. */}
-            <div className="flex flex-col gap-6 md:grid md:grid-cols-[1fr_358px_1fr] md:items-start md:gap-0">
-              <p className={`${bodyText} md:max-w-[428px] md:pr-6`}>
-                Because of a company internal competition, we designed a prototype for a Pinpoint digital product, a gamified
-                learning experience for kids and their classmates.
-              </p>
-              <figure className="mx-auto flex w-[72%] max-w-[358px] flex-col gap-4 md:mx-0 md:w-[358px]">
-                <div className="relative aspect-[358/621] overflow-hidden rounded-[25px] border border-black">
-                  <img
-                    alt="Pinpoint Play welcome screen"
-                    className="absolute inset-0 size-full object-cover"
-                    loading="lazy"
-                    src={asset("prototype-frame.png")}
-                  />
-                </div>
-                <figcaption className={captionText}>Animated prototype</figcaption>
-              </figure>
+            <p className={`${bodyText} md:max-w-[697px]`}>
+              Because of a company internal competition, we designed a prototype for a Pinpoint digital product, a gamified
+              learning experience for kids and their classmates.
+            </p>
+            {/* Five screen recordings of the prototype, cut from one walkthrough video. */}
+            <div className="mt-2 grid grid-cols-2 gap-x-4 gap-y-6 sm:grid-cols-3 md:mt-4 md:grid-cols-5 md:gap-6">
+              {appVideos.map(([src, label]) => (
+                <AppVideo key={src} label={label} src={src} />
+              ))}
             </div>
           </section>
 
