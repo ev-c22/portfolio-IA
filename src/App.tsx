@@ -64,7 +64,7 @@ const projects: Project[] = [
     discipline: "Graphic Design",
     image: "/assets/cards/mojuba-hero.jpg",
     imageClass: "project-image--cover",
-    background: "#aeaeae",
+    background: "#d6d6d8",
     thumbs: thumbs("mojuba"),
     href: "/mojuba",
   },
