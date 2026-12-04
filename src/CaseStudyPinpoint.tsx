@@ -173,7 +173,7 @@ export default function CaseStudyPinpoint() {
                 </p>
                 <img
                   alt="Pinpoint logo: a yellow map pin shaped like a p above the word pinpoint, on dark blue"
-                  className="aspect-[1920/1200] w-full min-w-0 object-cover md:flex-1"
+                  className="aspect-[1702/982] w-full min-w-0 object-cover md:flex-1"
                   loading="lazy"
                   src={asset("logo-on-blue.jpg")}
                 />
