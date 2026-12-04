@@ -164,7 +164,7 @@ export default function CaseStudyPinpoint() {
             <div className="flex flex-col gap-4 px-4">
               <Subtitle>Logos</Subtitle>
               {/* Text on the left, the logo on its blue background to the right. */}
-              <div className="flex flex-col gap-6 pb-6 md:flex-row md:items-start md:gap-10 md:pb-16">
+              <div className="flex flex-col gap-6 pb-6 md:flex-row md:items-start md:gap-10 md:pb-[44px]">
                 <p className={`${bodyText} md:w-[560px] md:shrink-0 lg:w-[697px]`}>
                   This series were in need of a base logo that could be adapted to each subcategory. The shape comes from
                   the “p” of pinpoint and the shape of a pin on a map. It can be used on its own as an icon. However it’s
@@ -199,7 +199,7 @@ export default function CaseStudyPinpoint() {
               <div className="mt-6 md:mt-0">
                 <Subtitle>Style Guidelines</Subtitle>
               </div>
-              <div className="flex flex-col gap-6 md:flex-row md:items-start md:justify-center md:gap-[102px]">
+              <div className="flex flex-col gap-6 md:flex-row md:items-start md:justify-between md:gap-10">
                 <p className={`${bodyText} md:w-[438px] md:shrink-0`}>
                   I put together a style guide for the Pinpoint marketing materials and another for the teacher resources. I
                   also provided a library of characters and cover templates so any other designer could create them in the
