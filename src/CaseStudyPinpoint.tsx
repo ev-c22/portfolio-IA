@@ -219,10 +219,10 @@ export default function CaseStudyPinpoint() {
           {/* Characters, packaging and app */}
           <section className="mt-6 flex flex-col gap-4 px-4">
             <Subtitle>Characters</Subtitle>
-            {/* Both images shown whole at the same scale (Maths is 1776px wide vs 2612px), so the circles stay round and match. */}
+            {/* Same scale for both rows (Maths 1759px wide vs English 2796px), so the circles match. The English image has room on the left equal to the mice tails on the right, so both blocks of circles sit centred. */}
             <div className="flex flex-col items-center gap-2 md:gap-4">
               <img alt="Pinpoint English characters" className="h-auto w-full" loading="lazy" src={asset("c9ae0.png")} />
-              <img alt="Pinpoint Maths characters" className="h-auto w-[68%]" loading="lazy" src={asset("a97db.png")} />
+              <img alt="Pinpoint Maths characters" className="h-auto w-[62.91%]" loading="lazy" src={asset("a97db.png")} />
             </div>
 
             <div className="mt-6 md:mt-0">
