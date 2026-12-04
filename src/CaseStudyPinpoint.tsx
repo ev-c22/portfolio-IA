@@ -163,22 +163,23 @@ export default function CaseStudyPinpoint() {
             <SectionTitle>BRANDING</SectionTitle>
             <div className="flex flex-col gap-4 px-4">
               <Subtitle>Logos</Subtitle>
-              <p className={`${bodyText} md:w-[697px]`}>
-                This series were in need of a base logo that could be adapted to each subcategory. The shape comes from the
-                “p” of pinpoint and the shape of a pin on a map. It can be used on its own as an icon. However it’s most
-                commonly seen with the word “pinpoint” next to it. Below it can be seen how it works in the covers of the
-                different resources.
-              </p>
+              {/* Text on the left, the logo on its blue background to the right. */}
+              <div className="flex flex-col gap-6 md:flex-row md:items-start md:gap-10">
+                <p className={`${bodyText} md:w-[560px] md:shrink-0 lg:w-[697px]`}>
+                  This series were in need of a base logo that could be adapted to each subcategory. The shape comes from
+                  the “p” of pinpoint and the shape of a pin on a map. It can be used on its own as an icon. However it’s
+                  most commonly seen with the word “pinpoint” next to it. Below it can be seen how it works in the covers of
+                  the different resources.
+                </p>
+                <img
+                  alt="Pinpoint logo: a yellow map pin shaped like a p above the word pinpoint, on dark blue"
+                  className="aspect-[1920/1200] w-full min-w-0 object-cover md:flex-1"
+                  loading="lazy"
+                  src={asset("logo-on-blue.jpg")}
+                />
+              </div>
 
               <div className="mx-auto mt-4 flex w-full max-w-[1082px] flex-col items-center gap-6 md:mt-0 md:gap-8">
-                {/* Copy of the logo with the "pinpoint" letters in black, for the white page. */}
-                <Crop
-                  alt="Pinpoint logo"
-                  className="w-full max-w-[900px]"
-                  crop={crop("101.16%", "158.94%", "-0.58%", "-25.42%")}
-                  ratio="900 / 358"
-                  src={asset("logo-black-wordmark.png")}
-                />
                 {/* Natural aspect ratio so the drop shadow hugs the sheet, like the covers below. */}
                 <img
                   alt="Pinpoint logo variations for English and Maths"
