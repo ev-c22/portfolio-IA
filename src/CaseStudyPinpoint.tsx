@@ -54,9 +54,9 @@ const meta = [
 const appVideos = [
   ["app-onboarding.mp4", "Onboarding"],
   ["app-dashboard.mp4", "Menu and dashboard"],
+  ["app-leaderboard.mp4", "Leaderboard"],
   ["app-how-to-play.mp4", "How to play"],
   ["app-game.mp4", "Game"],
-  ["app-leaderboard.mp4", "Leaderboard"],
 ];
 
 function AppVideos() {
