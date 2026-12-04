@@ -315,9 +315,9 @@ export default function CaseStudyPinpoint() {
             <AppVideos />
           </section>
 
-          {/* Outcomes */}
+          {/* Final reflections */}
           <section className="flex flex-col pb-16 md:pb-8">
-            <SectionTitle>OUTCOMES &amp; LEARNINGS</SectionTitle>
+            <SectionTitle>FINAL REFLECTIONS</SectionTitle>
             <div className={`${bodyText} flex flex-col gap-6 px-4 md:flex-row md:gap-[100px]`}>
               <p className="md:w-[602px]">
                 School Jam launched on iOS in 2019. Seven years on, it is still part of Pearson’s primary maths offer, sold to
