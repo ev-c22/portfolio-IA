@@ -1,4 +1,4 @@
-import { useEffect, useRef, type CSSProperties, type ReactNode } from "react";
+import { useEffect, useRef, useState, type CSSProperties, type ReactNode } from "react";
 import SiteFooter from "./SiteFooter";
 
 // Pinpoint case study, built from the Figma frame "Pinpoint" (node 91:1601).
@@ -50,7 +50,7 @@ const meta = [
   ["Location", "London"],
 ];
 
-// App screen recordings: muted, looping, and only playing while on screen so they don't all download at once.
+// App screen recordings, played one after the other (then back to the first) while the row is on screen.
 const appVideos = [
   ["app-onboarding.mp4", "Onboarding"],
   ["app-dashboard.mp4", "Menu and dashboard"],
@@ -59,37 +59,57 @@ const appVideos = [
   ["app-leaderboard.mp4", "Leaderboard"],
 ];
 
-function AppVideo({ src, label }: { src: string; label: string }) {
-  const ref = useRef<HTMLVideoElement>(null);
+function AppVideos() {
+  const rowRef = useRef<HTMLDivElement>(null);
+  const videoRefs = useRef<(HTMLVideoElement | null)[]>([]);
+  const [current, setCurrent] = useState(0);
+  const [onScreen, setOnScreen] = useState(false);
+
   useEffect(() => {
-    const video = ref.current;
-    if (!video) return;
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (entry.isIntersecting) video.play().catch(() => {});
-        else video.pause();
-      },
-      { threshold: 0.25 },
-    );
-    observer.observe(video);
+    const row = rowRef.current;
+    if (!row) return;
+    const observer = new IntersectionObserver(([entry]) => setOnScreen(entry.isIntersecting), { threshold: 0.25 });
+    observer.observe(row);
     return () => observer.disconnect();
   }, []);
+
+  // Only the current video plays; the others wait on their first frame.
+  useEffect(() => {
+    videoRefs.current.forEach((video, index) => {
+      if (!video) return;
+      if (index === current && onScreen) video.play().catch(() => {});
+      else video.pause();
+    });
+  }, [current, onScreen]);
+
+  const playNext = (index: number) => {
+    const video = videoRefs.current[index];
+    if (video) video.currentTime = 0;
+    setCurrent((index + 1) % appVideos.length);
+  };
+
   return (
-    <figure className="flex flex-col gap-3">
-      <div className="overflow-hidden rounded-[20px] border border-black">
-        <video
-          aria-label={`Pinpoint Play app: ${label.toLowerCase()}`}
-          className="block aspect-[360/640] w-full bg-[#00566b] object-cover"
-          loop
-          muted
-          playsInline
-          preload="metadata"
-          ref={ref}
-          src={asset(`video/${src}`)}
-        />
-      </div>
-      <figcaption className={captionText}>{label}</figcaption>
-    </figure>
+    <div className="mt-2 grid grid-cols-2 gap-x-4 gap-y-6 sm:grid-cols-3 md:mt-4 md:grid-cols-5 md:gap-6" ref={rowRef}>
+      {appVideos.map(([src, label], index) => (
+        <figure className="flex flex-col gap-3" key={src}>
+          <div className="overflow-hidden rounded-[20px] border border-black">
+            <video
+              aria-label={`Pinpoint Play app: ${label.toLowerCase()}`}
+              className="block aspect-[360/640] w-full bg-[#00566b] object-cover"
+              muted
+              onEnded={() => playNext(index)}
+              playsInline
+              preload="metadata"
+              ref={(video) => {
+                videoRefs.current[index] = video;
+              }}
+              src={asset(`video/${src}`)}
+            />
+          </div>
+          <figcaption className={captionText}>{label}</figcaption>
+        </figure>
+      ))}
+    </div>
   );
 }
 
@@ -292,11 +312,7 @@ export default function CaseStudyPinpoint() {
               learning experience for kids and their classmates.
             </p>
             {/* Five screen recordings of the prototype, cut from one walkthrough video. */}
-            <div className="mt-2 grid grid-cols-2 gap-x-4 gap-y-6 sm:grid-cols-3 md:mt-4 md:grid-cols-5 md:gap-6">
-              {appVideos.map(([src, label]) => (
-                <AppVideo key={src} label={label} src={src} />
-              ))}
-            </div>
+            <AppVideos />
           </section>
 
           {/* Outcomes */}
