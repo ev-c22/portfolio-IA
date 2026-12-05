@@ -320,19 +320,17 @@ export default function CaseStudyPinpoint() {
             <SectionTitle>FINAL REFLECTIONS</SectionTitle>
             <div className={`${bodyText} flex flex-col gap-6 px-4 md:flex-row md:gap-[100px]`}>
               <p className="md:w-[602px]">
-                School Jam launched on iOS in 2019. Seven years on, it is still part of Pearson’s primary maths offer, sold to
-                schools through ActiveLearn Primary alongside Power Maths and aligned with White Rose Maths.
+                Pinpoint brings together branding and digital product design to create a cohesive experience where the visual
+                identity and the app complement and reinforce one another. The result is a flexible brand that adapts across
+                marketing materials, learning resources, and online and offline assets, with a distinct personality and playful
+                characters that extend naturally into an intuitive digital experience.
               </p>
-              <div className="flex flex-col md:w-[531px]">
-                <p>
-                  I would turn the style guide into a true design system. At the time we worked in Sketch and Zeplin, and what
-                  I delivered was a set of visual rules, not reusable components or tokens.
-                </p>
-                <p>
-                  Today I would build a shared component library between design and development from day one, so new
-                  activities could be added without redrawing each screen.
-                </p>
-              </div>
+              <p className="md:w-[531px]">
+                This project strengthened my ability to balance visual playfulness with accessibility and usability, ensuring
+                that design decisions reflect the brand’s identity while supporting children in learning through play. It also
+                encouraged me to think in systems, creating a flexible visual framework that allows other designers to develop
+                new characters and materials independently while maintaining brand consistency.
+              </p>
             </div>
           </section>
         </main>
