@@ -77,6 +77,10 @@ const tiles: Tile[] = [
       alt: "Painting of a woman with an octopus by the sea",
       style: { objectPosition: "50% 50%", transform: "scale(2.8)", transformOrigin: "62% 39%" },
     },
+    hoverImages: [
+      { file: "painting-2.jpg", style: { objectPosition: "40% 50%" } },
+      { file: "painting-3.jpg", style: { objectPosition: "50% 80%" } },
+    ],
   },
   {
     desktop: "md:col-span-2",
