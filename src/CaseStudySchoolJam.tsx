@@ -67,7 +67,7 @@ const homeScreen: Screen = {
 const meta = [
   ["Industry", "Education"],
   ["Project type", "App"],
-  ["Role", "UI Designer"],
+  ["Role", "UX/UI Designer"],
   ["Organisation", "Pearson"],
   ["Location", "London"],
 ];
