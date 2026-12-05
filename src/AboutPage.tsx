@@ -36,6 +36,10 @@ const tiles: Tile[] = [
       alt: "Detail of the Rabo de Peixe series poster",
       style: { objectPosition: "50% 30%", transform: "scale(1.55)", transformOrigin: "50% 25%" },
     },
+    hoverImages: [
+      { file: "rabo-de-peixe-2.jpg", style: { objectPosition: "42% 50%" } },
+      { file: "rabo-de-peixe-3.jpg", style: { objectPosition: "37% 50%" } },
+    ],
   },
   { desktop: "" },
   {
@@ -59,6 +63,10 @@ const tiles: Tile[] = [
       alt: "Ipanema beach in Rio de Janeiro",
       style: { objectPosition: "40% 50%", transform: "scale(1.35)", transformOrigin: "7% 30%" },
     },
+    hoverImages: [
+      { file: "rio-de-janeiro-2.jpg", style: { objectPosition: "64% 50%" } },
+      { file: "rio-de-janeiro-3.jpg", style: { objectPosition: "43% 50%" } },
+    ],
   },
   { desktop: "", color: "#121212" },
   {
@@ -78,6 +86,10 @@ const tiles: Tile[] = [
       alt: "Temple and red bridge in Kyoto in autumn",
       style: { objectPosition: "50% 50%", transform: "scale(1.28)", transformOrigin: "38% 80%" },
     },
+    hoverImages: [
+      { file: "kyoto-2.jpg", style: { objectPosition: "50% 40%" } },
+      { file: "kyoto-3.jpg", style: { objectPosition: "50% 50%" } },
+    ],
   },
   {
     desktop: "",
