@@ -319,13 +319,13 @@ export default function CaseStudyPinpoint() {
           <section className="flex flex-col pb-16 md:pb-8">
             <SectionTitle>FINAL REFLECTIONS</SectionTitle>
             <div className={`${bodyText} flex flex-col gap-6 px-4 md:flex-row md:gap-[100px]`}>
-              <p className="md:w-[602px]">
+              <p className="text-pretty md:w-[602px]">
                 Pinpoint brings together branding and digital product design to create a cohesive experience where the visual
                 identity and the app complement and reinforce one another. The result is a flexible brand that adapts across
                 marketing materials, learning resources, and online and offline assets, with a distinct personality and playful
                 characters that extend naturally into an intuitive digital experience.
               </p>
-              <p className="md:w-[531px]">
+              <p className="text-pretty md:w-[531px]">
                 This project strengthened my ability to balance visual playfulness with accessibility and usability, ensuring
                 that design decisions reflect the brand’s identity while supporting children in learning through play. It also
                 encouraged me to think in systems, creating a flexible visual framework that allows other designers to develop
