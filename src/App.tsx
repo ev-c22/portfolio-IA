@@ -27,7 +27,6 @@ const projects: Project[] = [
     discipline: "Product Design",
     image: "/assets/cards/moonrider-hero.jpg",
     imageClass: "project-image--cover",
-    imagePosition: "22% center",
     background: "#9a948c",
     thumbs: thumbs("moonrider"),
     href: "/moonrider",
