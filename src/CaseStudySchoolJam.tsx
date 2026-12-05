@@ -282,13 +282,13 @@ export default function CaseStudySchoolJam() {
           </section>
 
           {/* Decisions intro */}
-          <section className="mt-6 flex flex-col gap-4 px-4 py-6 md:mt-4 md:gap-6 md:px-[90px] md:py-8">
+          <section className="mt-6 flex flex-col gap-4 px-4 py-6 md:mt-4 md:gap-6 md:px-[90px] md:py-8 md:mx-auto md:w-fit">
             <p className="font-['Inter'] text-[24px] font-bold leading-[1.25] md:max-w-[1085px] md:text-[36px] md:leading-[46px]">
               Bringing the product decisions to life in the interface
             </p>
             <p className="text-[17px] leading-[1.45] md:max-w-[1085px] md:text-[22px] md:leading-[32px]">
-              The product and UX decisions below were made by the team. My job was to make them work visually, screen by
-              screen.
+              The product and UX decisions below were made by the team. My job was to make them
+              <br className="hidden md:inline" /> work visually, screen by screen.
             </p>
           </section>
 
