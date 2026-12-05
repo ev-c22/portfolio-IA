@@ -1,4 +1,4 @@
-import type { CSSProperties } from "react";
+import { useEffect, useState, type CSSProperties } from "react";
 import SiteFooter from "./SiteFooter";
 
 // About page, built from the "Mi portafolio con IA" Figma prototype:
@@ -15,6 +15,8 @@ type Tile = {
   // Grid placement on mobile (2 columns); omitted tiles are hidden there.
   mobile?: string;
   image?: { file: string; alt: string; style: CSSProperties };
+  // Extra photos shown one after another while the tile is hovered.
+  hoverImages?: { file: string; style: CSSProperties }[];
   // Fill colour for the plain tiles without a photo.
   color?: string;
 };
@@ -44,6 +46,10 @@ const tiles: Tile[] = [
       alt: "Wednesday Addams",
       style: { objectPosition: "50% 30%", transform: "scale(1.12)", transformOrigin: "50% 100%" },
     },
+    hoverImages: [
+      { file: "wednesday-2.jpg", style: { objectPosition: "50% 22%" } },
+      { file: "wednesday-3.jpg", style: { objectPosition: "47% 45%" } },
+    ],
   },
   {
     desktop: "",
@@ -90,7 +96,50 @@ const paragraphs = [
   "I believe putting products, services and experiences into the world comes with responsibility. Accessibility and privacy are important parts of how I think about design. I’m especially drawn to areas with social impact, such as education, healthcare, environmental initiatives and public services. And when I’m not designing? I’m probably still making something—drawing, painting, ceramics, jewellery or crochet… or just chilling with Netflix.",
 ];
 
-const navLink = "rounded border px-2 py-0.5 md:px-[11px] md:py-1";
+// A tile's photo. Tiles with hoverImages step through them while hovered
+// (second state at once, third shortly after) and go back on leave.
+function TilePhotos({ tile }: { tile: Tile }) {
+  const [state, setState] = useState(0);
+  const [hovered, setHovered] = useState(false);
+  const extra = tile.hoverImages ?? [];
+
+  useEffect(() => {
+    if (!hovered || extra.length === 0) {
+      setState(0);
+      return;
+    }
+    setState(1);
+    if (extra.length < 2) return;
+    const timer = window.setInterval(() => {
+      setState((current) => (current < extra.length ? current + 1 : current));
+    }, 650);
+    return () => window.clearInterval(timer);
+  }, [hovered, extra.length]);
+
+  if (!tile.image) return null;
+  const layers = [{ file: tile.image.file, style: tile.image.style }, ...extra];
+
+  return (
+    <div
+      className="absolute inset-0"
+      onMouseEnter={() => setHovered(true)}
+      onMouseLeave={() => setHovered(false)}
+    >
+      {layers.map((layer, index) => (
+        <img
+          alt={index === 0 ? tile.image!.alt : ""}
+          aria-hidden={index === 0 ? undefined : true}
+          className="absolute inset-0 size-full object-cover"
+          key={layer.file}
+          src={asset(layer.file)}
+          style={{ ...layer.style, opacity: index === state ? 1 : 0 }}
+        />
+      ))}
+    </div>
+  );
+}
+
+const navLink ="rounded border px-2 py-0.5 md:px-[11px] md:py-1";
 
 export default function AboutPage() {
   return (
@@ -132,14 +181,7 @@ export default function AboutPage() {
                 style={{ backgroundColor: tile.color ?? "#000" }}
                 aria-hidden={tile.image ? undefined : true}
               >
-                {tile.image ? (
-                  <img
-                    alt={tile.image.alt}
-                    className="absolute inset-0 size-full object-cover"
-                    src={asset(tile.image.file)}
-                    style={tile.image.style}
-                  />
-                ) : null}
+                {tile.image ? <TilePhotos tile={tile} /> : null}
               </div>
             ))}
           </div>
