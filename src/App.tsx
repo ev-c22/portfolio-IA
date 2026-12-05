@@ -44,7 +44,7 @@ const projects: Project[] = [
   {
     name: "La Plata",
     discipline: "Product Design",
-    image: "/assets/la-plata/hero-phone.jpg",
+    image: "/assets/cards/la-plata-hero.jpg",
     imageClass: "project-image--cover",
     background: "#e6e6e6",
     thumbs: thumbs("la-plata"),
