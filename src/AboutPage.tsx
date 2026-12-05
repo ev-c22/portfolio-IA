@@ -87,6 +87,10 @@ const tiles: Tile[] = [
       alt: "Graphic designer Paula Scher in front of one of her map paintings",
       style: { objectPosition: "20% 50%", transform: "scale(1.15)", transformOrigin: "50% 35%" },
     },
+    hoverImages: [
+      { file: "paula-scher-2.jpg", style: { objectPosition: "29% 50%" } },
+      { file: "paula-scher-3.jpg", style: { objectPosition: "47% 50%" } },
+    ],
   },
 ];
 
