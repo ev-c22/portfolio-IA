@@ -17,6 +17,8 @@ type Tile = {
   image?: { file: string; alt: string; style: CSSProperties };
   // Extra photos shown one after another while the tile is hovered.
   hoverImages?: { file: string; style: CSSProperties }[];
+  // Text for the black frame that ends the hover sequence (to be written).
+  hoverText?: string;
   // Fill colour for the plain tiles without a photo.
   color?: string;
 };
@@ -118,7 +120,8 @@ const paragraphs = [
 ];
 
 // A tile's photo. Tiles with hoverImages step through them while hovered
-// (second state at once, third shortly after) and go back on leave.
+// (second state at once, then one every 650ms), end on a black frame for
+// hoverText, and go back on leave.
 function TilePhotos({ tile }: { tile: Tile }) {
   const [state, setState] = useState(0);
   const [hovered, setHovered] = useState(false);
@@ -130,9 +133,9 @@ function TilePhotos({ tile }: { tile: Tile }) {
       return;
     }
     setState(1);
-    if (extra.length < 2) return;
     const timer = window.setInterval(() => {
-      setState((current) => (current < extra.length ? current + 1 : current));
+      // The last state, extra.length + 1, is the black frame.
+      setState((current) => (current <= extra.length ? current + 1 : current));
     }, 650);
     return () => window.clearInterval(timer);
   }, [hovered, extra.length]);
@@ -156,6 +159,15 @@ function TilePhotos({ tile }: { tile: Tile }) {
           style={{ ...layer.style, opacity: index === state ? 1 : 0 }}
         />
       ))}
+      {extra.length > 0 ? (
+        <div
+          aria-hidden={tile.hoverText ? undefined : true}
+          className="absolute inset-0 flex items-center justify-center bg-black p-4 text-center text-[16px] leading-[1.3] text-white md:p-6 md:text-[20px]"
+          style={{ opacity: state === layers.length ? 1 : 0 }}
+        >
+          {tile.hoverText}
+        </div>
+      ) : null}
     </div>
   );
 }
