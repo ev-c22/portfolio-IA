@@ -81,10 +81,10 @@ export default function CaseStudyTemplate({ name }: { name: string }) {
   return (
     <div className="min-h-screen bg-white font-['Inter:Regular'] text-[17px] leading-[1.45] text-[#0e0d0d] md:text-[24px] md:leading-[1.3]">
       <div className="mx-auto max-w-[1440px]">
-        <header className="flex flex-col gap-3 border-b border-[#e6e6e6] px-4 py-3 md:flex-row md:items-baseline md:justify-between">
+        <header className="flex flex-col gap-3 border-b border-[#e6e6e6] px-4 py-3 md:flex-row md:items-end md:justify-between">
           <a
             aria-label="Eva Caldas, back to home"
-            className={`${jaro} text-[44px] leading-[1] md:leading-[0.8] text-black md:text-[52px]`}
+            className={`${jaro} text-[44px] leading-[1] md:leading-[0.8] md:mb-[-0.0306em] text-black md:text-[52px]`}
             href="/"
           >
             EVA&nbsp;&nbsp;CALDAS
