@@ -267,7 +267,7 @@ export default function CaseStudyMoonrider() {
               <p className="leading-[0.8] whitespace-pre-wrap">{`EVA  CALDAS`}</p>
             </a>
             <div
-              className="content-stretch flex gap-[6px] h-[40px] items-start relative shrink-0"
+              className="content-stretch flex gap-[6px] items-start relative shrink-0"
               data-node-id="1:210"
               data-name="Container"
             >
