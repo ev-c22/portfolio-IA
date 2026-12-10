@@ -179,7 +179,7 @@ function BrandingLabel({ children }: { children: ReactNode }) {
 function CaseStudyMoonriderMobile() {
   return (
     <div className="moonrider-page min-h-screen bg-white font-['Inter:Regular'] text-[17px] leading-[1.45] text-[#0e0d0d]">
-      <header className="flex flex-col gap-3 border-b border-[#e6e6e6] px-4 pb-3 pt-3">
+      <header className="flex flex-col gap-3 border-b border-black mx-4 pb-3 pt-3">
         <a
           aria-label="Eva Caldas, back to home"
           className={`${jaro} text-[44px] leading-[1] text-black`}
@@ -223,7 +223,7 @@ function CaseStudyMoonriderMobile() {
 
         {/* Overview */}
         <section className="flex flex-col gap-6">
-          <dl className="grid grid-cols-2 gap-x-4 gap-y-3 border-y border-[#e6e6e6] py-4 text-[15px]">
+          <dl className="grid grid-cols-2 gap-x-4 gap-y-3 border-y border-black py-4 text-[15px]">
             {meta.map(([label, value]) => (
               <div key={label}>
                 <dt className="text-black/50">{label}</dt>
