@@ -184,10 +184,10 @@ export default function AboutPage() {
   return (
     <div className="min-h-screen bg-white font-['Inter:Regular'] text-[#121212]">
       <div className="mx-auto max-w-[1440px]">
-        <header className="flex flex-col gap-3 border-b border-black mx-4 py-3 md:flex-row md:items-center md:justify-between md:mx-[14px]">
+        <header className="flex flex-col gap-3 border-b border-black mx-4 py-3 md:flex-row md:items-baseline md:justify-between md:mx-[14px]">
           <a
             aria-label="Eva Caldas, back to home"
-            className={`${jaro} text-[44px] leading-[1] text-black md:text-[52px]`}
+            className={`${jaro} text-[44px] leading-[1] md:leading-[0.8] text-black md:text-[52px]`}
             href="/"
           >
             EVA&nbsp;&nbsp;CALDAS
