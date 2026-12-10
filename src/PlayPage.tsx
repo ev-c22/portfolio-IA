@@ -280,6 +280,8 @@ export default function PlayPage() {
               AI PLAYGROUND
             </h1>
           </div>
+          {/* Line under the hero, the same gap from it as the header line above. */}
+          <div aria-hidden="true" className="mt-2.5 border-b border-black md:mt-[14px]" />
 
           <div className="mt-8 flex flex-col divide-y divide-[#575757] md:mt-[56px]">
             {projects.map((project) => (
