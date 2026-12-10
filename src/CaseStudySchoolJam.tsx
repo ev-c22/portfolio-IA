@@ -126,10 +126,10 @@ export default function CaseStudySchoolJam() {
   return (
     <div className="min-h-screen bg-white font-['Inter:Regular'] text-black">
       <div className="mx-auto max-w-[1440px] overflow-x-clip">
-        <header className="flex flex-col gap-3 border-b border-[#e6e6e6] px-4 py-3 md:h-[66px] md:flex-row md:items-center md:justify-between md:px-[14px] md:pb-[14px] md:pt-3">
+        <header className="flex flex-col gap-3 border-b border-[#e6e6e6] px-4 py-3 md:flex-row md:items-baseline md:justify-between md:px-[14px]">
           <a
             aria-label="Eva Caldas, back to home"
-            className={`${jaro} text-[44px] leading-[1] text-black md:text-[52px]`}
+            className={`${jaro} text-[44px] leading-[1] md:leading-[0.8] text-black md:text-[52px]`}
             href="/"
           >
             EVA&nbsp;&nbsp;CALDAS
