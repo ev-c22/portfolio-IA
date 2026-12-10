@@ -164,7 +164,9 @@ function ProjectList() {
 
 const TITLE_MAX_SIZE = 298;
 
-// Scales the header name so "EVA CALDAS" always fits the available width.
+// Scales the header name so "EVA CALDAS" always fits the available width, then
+// spreads the two words so their letters line up with the nav buttons on the
+// left and "Barcelona" on the right.
 function FitTitle({ children }: { children: string }) {
   const titleRef = useRef<HTMLHeadingElement>(null);
   const textRef = useRef<HTMLSpanElement>(null);
@@ -175,19 +177,25 @@ function FitTitle({ children }: { children: string }) {
     if (!title || !text) return;
 
     const fit = () => {
+      // Measure the name at its natural width, without the spreading.
+      text.classList.add("is-measuring");
       const styles = getComputedStyle(title);
       const available =
         title.clientWidth - parseFloat(styles.paddingLeft) - parseFloat(styles.paddingRight);
       // Measure at a reference size, then scale so the full name fits.
       title.style.setProperty("--title-size", "100px");
       const measured = text.getBoundingClientRect().width;
-      if (!measured || available <= 0) return;
+      if (!measured || available <= 0) {
+        text.classList.remove("is-measuring");
+        return;
+      }
       let size = Math.min(TITLE_MAX_SIZE, (100 * available) / measured);
       title.style.setProperty("--title-size", `${size}px`);
       // Second pass: letter-spacing is in px, so it does not scale with font-size.
       const remeasured = text.getBoundingClientRect().width;
       size = Math.min(TITLE_MAX_SIZE, (size * available) / remeasured);
       title.style.setProperty("--title-size", `${Math.floor(size) - 1}px`);
+      text.classList.remove("is-measuring");
     };
 
     fit();
@@ -197,10 +205,13 @@ function FitTitle({ children }: { children: string }) {
     return () => observer.disconnect();
   }, []);
 
+  const [first, last] = children.split("\u00a0\u00a0");
   return (
     <h1 ref={titleRef}>
-      <span ref={textRef} style={{ display: "inline-block" }}>
-        {children}
+      <span className="title-text" ref={textRef}>
+        <span className="title-word">{first}</span>
+        {"\u00a0\u00a0"}
+        <span className="title-word">{last}</span>
       </span>
     </h1>
   );
