@@ -113,10 +113,37 @@ html {
   font-weight: 400;
   font-variation-settings: "opsz" 6;
   line-height: 238px;
-  letter-spacing: 10px;
+  --title-ls: 10px;
+  letter-spacing: var(--title-ls);
   text-align: center;
   text-transform: uppercase;
   white-space: nowrap;
+}
+
+/* The name spans the full width: "EVA" starts where the Work button starts and
+   "CALDAS" ends where "Barcelona" ends. The negative margins cancel the empty
+   space Jaro keeps beside E and S (and the letter-spacing after the last S). */
+.title-text {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.title-text.is-measuring {
+  display: inline-flex;
+  width: auto;
+}
+
+.title-word:first-child {
+  margin-left: -0.06em;
+}
+
+.title-word:last-child {
+  margin-right: calc(-0.0425em - var(--title-ls));
+}
+
+.title-text.is-measuring .title-word {
+  margin: 0;
 }
 
 .nav-row {
@@ -125,7 +152,7 @@ html {
   justify-content: space-between;
   height: 66px;
   padding: 12px 14px 14px;
-  border-bottom: 1px solid #e6e6e6;
+  border-bottom: 1px solid #121212;
   font-size: 21px;
   line-height: 32px;
 }
@@ -138,7 +165,7 @@ html {
 .nav-row a {
   display: block;
   padding: 3px 10px;
-  border: 1px solid #e6e6e6;
+  border: 1px solid #121212;
   border-radius: 4px;
   text-decoration: none;
   transition:
@@ -199,7 +226,7 @@ html {
   justify-content: space-between;
   height: 38px;
   padding: 1px 15px;
-  border: 1px solid #e6e6e6;
+  border: 1px solid #121212;
   border-radius: 4px;
   background: #ffffff;
   font-family: "Inter:Regular", Arial, sans-serif;
@@ -456,7 +483,7 @@ footer {
     padding-top: 0;
     font-size: var(--title-size, clamp(54px, 15vw, 180px));
     line-height: 0.8;
-    letter-spacing: 4px;
+    --title-ls: 4px;
   }
 
   .intro {
@@ -494,9 +521,9 @@ footer {
 @media (max-width: 560px) {
   .site-header h1 {
     height: clamp(92px, 28vw, 150px);
-    padding-inline: 8px;
+    padding-inline: 10px;
     font-size: var(--title-size, clamp(40px, 15vw, 104px));
-    letter-spacing: 1px;
+    --title-ls: 1px;
   }
 
   .nav-row {
