@@ -229,7 +229,7 @@ export default function CaseStudyLaPlata() {
   return (
     <div className="min-h-screen bg-white font-['Inter:Regular'] text-black">
       <div className="mx-auto max-w-[1440px] overflow-x-clip">
-        <header className="flex flex-col gap-3 border-b border-[#e6e6e6] px-4 py-3 md:flex-row md:items-end md:justify-between md:px-[14px]">
+        <header className="flex flex-col gap-3 border-b border-black mx-4 py-3 md:flex-row md:items-end md:justify-between md:mx-[14px]">
           <a
             aria-label="Eva Caldas, back to home"
             className={`${jaro} text-[44px] leading-[1] md:leading-[0.8] md:mb-[-0.0306em] text-black md:text-[52px]`}
@@ -255,7 +255,7 @@ export default function CaseStudyLaPlata() {
 
         <main className="flex flex-col">
           {/* Hero: phone mock-up on the brand background, widened to the panel's shape. */}
-          <div className="relative mx-4 mt-4 aspect-[1412/634] overflow-hidden rounded bg-[#f6f6fe] md:mx-[14px] md:mt-0">
+          <div className="relative mx-4 mt-4 aspect-[1412/634] overflow-hidden rounded bg-[#f6f6fe] md:mx-[14px] md:mt-[14px]">
             <img
               alt="La Plata website on a phone"
               className="absolute inset-0 size-full object-cover"
@@ -265,7 +265,7 @@ export default function CaseStudyLaPlata() {
 
           {/* Overview */}
           <dl
-            className={`${avenir} mx-4 mt-8 grid grid-cols-2 gap-x-4 gap-y-3 py-3 text-[15px] leading-[1.35] md:mx-[19px] md:flex md:justify-between md:py-[6px] md:text-[24px] md:leading-[32px]`}
+            className={`${avenir} mx-4 mt-4 border-y border-black grid grid-cols-2 gap-x-4 gap-y-3 py-3 text-[15px] leading-[1.35] md:mx-[14px] md:mt-[14px] md:px-[5px] md:flex md:justify-between md:py-[6px] md:text-[24px] md:leading-[32px]`}
             style={{
               backgroundImage: `url(${asset("695f4.svg")}), url(${asset("695f4.svg")})`,
               backgroundPosition: "top, bottom",
