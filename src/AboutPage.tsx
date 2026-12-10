@@ -111,6 +111,7 @@ const tiles: Tile[] = [
       { file: "paula-scher-2.jpg", style: { objectPosition: "29% 50%" } },
       { file: "paula-scher-3.jpg", style: { objectPosition: "47% 50%" } },
     ],
+    hoverText: "People that inspire me",
   },
 ];
 
@@ -180,7 +181,7 @@ export default function AboutPage() {
   return (
     <div className="min-h-screen bg-white font-['Inter:Regular'] text-[#121212]">
       <div className="mx-auto max-w-[1440px]">
-        <header className="flex flex-col gap-3 border-b border-[#e6e6e6] px-4 py-3 md:flex-row md:items-center md:justify-between md:px-[14px]">
+        <header className="flex flex-col gap-3 px-4 py-3 md:flex-row md:items-center md:justify-between md:px-[14px]">
           <a
             aria-label="Eva Caldas, back to home"
             className={`${jaro} text-[44px] leading-[1] text-black md:text-[52px]`}
