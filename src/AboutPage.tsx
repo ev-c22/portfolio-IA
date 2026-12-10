@@ -17,7 +17,7 @@ type Tile = {
   image?: { file: string; alt: string; style: CSSProperties };
   // Extra photos shown one after another while the tile is hovered.
   hoverImages?: { file: string; style: CSSProperties }[];
-  // Text for the black frame that ends the hover sequence (to be written).
+  // Text for the black frame that ends the hover sequence; \n starts a new line.
   hoverText?: string;
   // Fill colour for the plain tiles without a photo.
   color?: string;
@@ -42,7 +42,7 @@ const tiles: Tile[] = [
       { file: "rabo-de-peixe-2.jpg", style: { objectPosition: "42% 50%" } },
       { file: "rabo-de-peixe-3.jpg", style: { objectPosition: "37% 50%" } },
     ],
-    hoverText: "A show that stayed in my memory: Rabo de Peixe",
+    hoverText: "A show that stayed in my memory:\nRabo de Peixe",
   },
   { desktop: "" },
   {
@@ -167,7 +167,7 @@ function TilePhotos({ tile }: { tile: Tile }) {
       {extra.length > 0 ? (
         <div
           aria-hidden={tile.hoverText ? undefined : true}
-          className="absolute inset-0 flex items-center justify-start bg-black p-4 text-left font-['Inter','Inter:Regular',Arial,sans-serif] text-[18px] italic leading-[1.3] text-white md:p-6 md:text-[24px]"
+          className="absolute inset-0 flex items-center justify-start bg-black p-4 text-left whitespace-pre-line font-['Inter','Inter:Regular',Arial,sans-serif] text-[18px] italic leading-[1.3] text-white md:p-6 md:text-[24px]"
           style={{ opacity: state === layers.length ? 1 : 0 }}
         >
           {tile.hoverText}
