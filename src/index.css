@@ -151,7 +151,9 @@ html {
   align-items: center;
   justify-content: space-between;
   height: 66px;
-  padding: 12px 14px 14px;
+  /* Margins instead of side padding, so the line spans the same width as the name. */
+  margin: 0 14px;
+  padding: 12px 0 14px;
   border-bottom: 1px solid #121212;
   font-size: 21px;
   line-height: 32px;
@@ -529,7 +531,8 @@ footer {
   .nav-row {
     align-items: flex-start;
     height: auto;
-    padding: 10px;
+    margin: 0 10px;
+    padding: 10px 0;
     font-size: 16px;
     line-height: 25px;
   }
