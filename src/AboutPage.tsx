@@ -70,6 +70,7 @@ const tiles: Tile[] = [
       { file: "rio-de-janeiro-2.jpg", style: { objectPosition: "64% 50%" } },
       { file: "rio-de-janeiro-3.jpg", style: { objectPosition: "43% 50%" } },
     ],
+    hoverText: "Now learning Portuguese",
   },
   { desktop: "", color: "#121212" },
   {
