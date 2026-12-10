@@ -193,16 +193,16 @@ export default function AboutPage() {
             EVA&nbsp;&nbsp;CALDAS
           </a>
           <nav aria-label="Primary navigation" className="flex flex-wrap gap-1.5 text-[16px] md:text-[21px]">
-            <a className={`${navLink} border-[#e6e6e6]`} href="/">
+            <a className={`${navLink} border-[#121212]`} href="/">
               Work
             </a>
-            <a className={`${navLink} border-[#e6e6e6]`} href="/play">
+            <a className={`${navLink} border-[#121212]`} href="/play">
               Play
             </a>
             <a aria-current="page" className={`${navLink} border-[#121212] bg-[#121212] text-white`} href="/about">
               About
             </a>
-            <a className={`${navLink} border-[#e6e6e6]`} href="#contact">
+            <a className={`${navLink} border-[#121212]`} href="#contact">
               Contact
             </a>
           </nav>
