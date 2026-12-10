@@ -42,6 +42,7 @@ const tiles: Tile[] = [
       { file: "rabo-de-peixe-2.jpg", style: { objectPosition: "42% 50%" } },
       { file: "rabo-de-peixe-3.jpg", style: { objectPosition: "37% 50%" } },
     ],
+    hoverText: "A show that stayed in my memory: Rabo de Peixe",
   },
   { desktop: "" },
   {
