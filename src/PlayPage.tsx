@@ -244,10 +244,10 @@ export default function PlayPage() {
   return (
     <div className="min-h-screen bg-white font-['Inter:Regular'] text-[17px] leading-[1.45] text-black md:text-[24px] md:leading-[31px]">
       <div className="mx-auto max-w-[1440px]">
-        <header className="flex flex-col gap-3 border-b border-[#e6e6e6] px-4 py-3 md:flex-row md:items-baseline md:justify-between md:px-[14px]">
+        <header className="flex flex-col gap-3 border-b border-[#e6e6e6] px-4 py-3 md:flex-row md:items-end md:justify-between md:px-[14px]">
           <a
             aria-label="Eva Caldas, back to home"
-            className={`${jaro} text-[44px] leading-[1] md:leading-[0.8] text-black md:text-[52px]`}
+            className={`${jaro} text-[44px] leading-[1] md:leading-[0.8] md:mb-[-0.0306em] text-black md:text-[52px]`}
             href="/"
           >
             EVA&nbsp;&nbsp;CALDAS
