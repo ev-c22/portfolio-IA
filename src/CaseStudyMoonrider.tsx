@@ -243,7 +243,7 @@ export default function CaseStudyMoonrider() {
       data-name="Case Study-Moonrider"
     >
       <div
-        className="bg-white content-stretch flex w-full max-w-[1440px] mx-auto flex-col items-start relative shrink-0"
+        className="bg-white content-stretch flex w-full max-w-[1440px] mx-auto flex-col items-start relative shrink-0 pb-[28px]"
         data-node-id="1:206"
         data-name="Container"
       >
@@ -410,38 +410,37 @@ export default function CaseStudyMoonrider() {
               </div>
             </div>
             <div
-              className="[word-break:break-word] font-[Avenir,'Avenir_Next',Inter,Arial,sans-serif] h-[70px] leading-[0] not-italic relative shrink-0 text-[0px] text-black w-[129px]"
+              className="[word-break:break-word] font-[Avenir,'Avenir_Next',Inter,Arial,sans-serif] h-[70px] leading-[0] not-italic relative shrink-0 text-[0px] text-black whitespace-nowrap"
               data-node-id="1:230"
             >
               <p className="leading-[32px] mb-0 text-[24px]">Industry</p>
               <p className="font-[Avenir,'Avenir_Next',Inter,Arial,sans-serif] font-[800] leading-[32px] text-[24px]">Accessibility</p>
             </div>
             <div
-              className="[word-break:break-word] font-[Avenir,'Avenir_Next',Inter,Arial,sans-serif] h-[70px] leading-[0] not-italic relative shrink-0 text-[0px] text-black w-[134px]"
+              className="[word-break:break-word] font-[Avenir,'Avenir_Next',Inter,Arial,sans-serif] h-[70px] leading-[0] not-italic relative shrink-0 text-[0px] text-black whitespace-nowrap"
               data-node-id="1:231"
             >
               <p className="leading-[32px] mb-0 text-[24px]">Project type</p>
               <p className="font-[Avenir,'Avenir_Next',Inter,Arial,sans-serif] font-[800] leading-[32px] text-[24px]">App</p>
             </div>
             <div
-              className="[word-break:break-word] font-[Avenir,'Avenir_Next',Inter,Arial,sans-serif] h-[70px] leading-[0] not-italic relative shrink-0 text-[0px] text-black w-[178px]"
+              className="[word-break:break-word] font-[Avenir,'Avenir_Next',Inter,Arial,sans-serif] h-[70px] leading-[0] not-italic relative shrink-0 text-[0px] text-black whitespace-nowrap"
               data-node-id="1:232"
             >
               <p className="leading-[32px] mb-0 text-[24px]">Role</p>
               <p className="font-[Avenir,'Avenir_Next',Inter,Arial,sans-serif] font-[800] leading-[32px] text-[24px]">UX/UI Designer</p>
             </div>
             <div
-              className="[word-break:break-word] font-[Avenir,'Avenir_Next',Inter,Arial,sans-serif] h-[70px] leading-[0] not-italic relative shrink-0 text-[0px] text-black w-[304px]"
+              className="[word-break:break-word] font-[Avenir,'Avenir_Next',Inter,Arial,sans-serif] h-[70px] leading-[0] not-italic relative shrink-0 text-[0px] text-black whitespace-nowrap"
               data-node-id="1:233"
             >
               <p className="leading-[32px] mb-0 text-[24px]">Organisation</p>
               <p className="text-[24px]">
-                <span className="[word-break:break-word] font-[Avenir,'Avenir_Next',Inter,Arial,sans-serif] font-[800] leading-[32px] not-italic">{`ELISAVA `}</span>
-                <span className="leading-[32px]">(University project)</span>
+                <span className="[word-break:break-word] font-[Avenir,'Avenir_Next',Inter,Arial,sans-serif] font-[800] leading-[32px] not-italic">ELISAVA</span>
               </p>
             </div>
             <div
-              className="[word-break:break-word] font-[Avenir,'Avenir_Next',Inter,Arial,sans-serif] h-[70px] leading-[0] not-italic relative shrink-0 text-[0px] text-black w-[113px]"
+              className="[word-break:break-word] font-[Avenir,'Avenir_Next',Inter,Arial,sans-serif] h-[70px] leading-[0] not-italic relative shrink-0 text-[0px] text-black whitespace-nowrap"
               data-node-id="1:234"
             >
               <p className="leading-[32px] mb-0 text-[24px]">Location</p>
@@ -947,6 +946,7 @@ export default function CaseStudyMoonrider() {
             className="content-stretch flex gap-[16px] items-start relative shrink-0"
             data-node-id="1:290"
           >
+            <figure className="flex flex-col gap-[16px] shrink-0">
             <div
               className="h-[516px] relative rounded-[20px] shrink-0 w-[248px]"
               data-node-id="1:291"
@@ -960,6 +960,9 @@ export default function CaseStudyMoonrider() {
                 />
               </div>
             </div>
+            <figcaption className="font-['Inter'] font-light text-[#0e0d0d] text-[18px]">Venue overview</figcaption>
+            </figure>
+            <figure className="flex flex-col gap-[16px] shrink-0">
             <div
               className="h-[336px] relative rounded-[20px] shrink-0 w-[248px]"
               data-node-id="1:292"
@@ -973,6 +976,9 @@ export default function CaseStudyMoonrider() {
                 />
               </div>
             </div>
+            <figcaption className="font-['Inter'] font-light text-[#0e0d0d] text-[18px]">Physical accessibility review</figcaption>
+            </figure>
+            <figure className="flex flex-col gap-[16px] shrink-0">
             <div
               className="h-[397px] relative rounded-[20px] shrink-0 w-[248px]"
               data-node-id="1:293"
@@ -986,6 +992,9 @@ export default function CaseStudyMoonrider() {
                 />
               </div>
             </div>
+            <figcaption className="font-['Inter'] font-light text-[#0e0d0d] text-[18px]">Real users’ opinions</figcaption>
+            </figure>
+            <figure className="flex flex-col gap-[16px] shrink-0">
             <div
               className="h-[442px] relative rounded-[20px] shrink-0 w-[251px]"
               data-node-id="1:294"
@@ -999,6 +1008,9 @@ export default function CaseStudyMoonrider() {
                 />
               </div>
             </div>
+            <figcaption className="font-['Inter'] font-light text-[#0e0d0d] text-[18px]">Route</figcaption>
+            </figure>
+            <figure className="flex flex-col gap-[16px] shrink-0">
             <div
               className="h-[254px] relative rounded-[20px] shrink-0 w-[251px]"
               data-node-id="1:295"
@@ -1012,6 +1024,8 @@ export default function CaseStudyMoonrider() {
                 />
               </div>
             </div>
+            <figcaption className="font-['Inter'] font-light text-[#0e0d0d] text-[18px]">Occupation level</figcaption>
+            </figure>
           </div>
           <div
             className="grid-cols-[max-content] grid-rows-[max-content] inline-grid leading-[0] place-items-start relative shrink-0"
@@ -1045,7 +1059,7 @@ export default function CaseStudyMoonrider() {
               data-node-id="1:300"
             >
               Inspired by urban elements like doodles, graffiti, collage and stickers to create a
-              dynamic, fresh and fun experience. Concepts: rebellion and juvenile spontaneity.
+              dynamic, fresh and fun experience. <strong className="font-['Inter'] font-bold">Concepts</strong>: rebellion and juvenile spontaneity.
             </p>
             <div
               className="bg-[#d9d9d9] content-stretch flex flex-col items-start px-[32px] py-[64px] relative shrink-0 w-full"
