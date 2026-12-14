@@ -39,7 +39,7 @@ const meta = [
   ["Industry", "Accessibility"],
   ["Project type", "App"],
   ["Role", "UX/UI Designer"],
-  ["Organisation", "ELISAVA (University project)"],
+  ["Organisation", "ELISAVA"],
   ["Location", "Barcelona"],
 ];
 
@@ -120,11 +120,11 @@ const functionalities = [
 
 // Crops of the tall accessibility screen, matching the desktop design.
 const accessibilityCrops = [
-  { ratio: "248 / 516", height: "386.71%", top: "-3.43%" },
-  { ratio: "248 / 336", height: "593.88%", top: "-158.85%" },
-  { ratio: "248 / 397", height: "502.63%", top: "-221.09%" },
-  { ratio: "251 / 442", height: "451.46%", top: "-289.3%" },
-  { ratio: "251 / 254", height: "785.61%", top: "-678.63%" },
+  { ratio: "248 / 516", height: "386.71%", top: "-3.43%", caption: "Venue overview" },
+  { ratio: "248 / 336", height: "593.88%", top: "-158.85%", caption: "Physical accessibility review" },
+  { ratio: "248 / 397", height: "502.63%", top: "-221.09%", caption: "Real users’ opinions" },
+  { ratio: "251 / 442", height: "451.46%", top: "-289.3%", caption: "Route" },
+  { ratio: "251 / 254", height: "785.61%", top: "-678.63%", caption: "Occupation level" },
 ];
 
 const primaryColors = ["#7200c4", "#444444", "#292929", "#040F0F"];
@@ -203,7 +203,7 @@ function CaseStudyMoonriderMobile() {
         </nav>
       </header>
 
-      <main className="flex flex-col gap-14 px-4 pb-16 pt-4">
+      <main className="flex flex-col gap-14 px-4 pb-[52px] pt-4">
         {/* Hero */}
         <section aria-label="Moonrider app" className="flex flex-col gap-3">
           <div className="overflow-hidden rounded" style={{ backgroundImage: heroBackground, backgroundSize: "cover" }}>
@@ -325,19 +325,18 @@ function CaseStudyMoonriderMobile() {
               <img alt="Moonrider venue list screen" className="w-[62%] shrink-0 snap-start rounded-[20px]" src={asset("cbb74.png")} />
             </ScrollStrip>
             <ScrollStrip>
-              {accessibilityCrops.map(({ ratio, height, top }, index) => (
-                <div
-                  className="relative w-[48%] shrink-0 snap-start overflow-hidden rounded-[16px]"
-                  key={index}
-                  style={{ aspectRatio: ratio }}
-                >
-                  <img
-                    alt={`Venue accessibility detail ${index + 1}`}
-                    className="absolute left-0 w-full max-w-none"
-                    src={asset("5b59d.png")}
-                    style={{ height, top }}
-                  />
-                </div>
+              {accessibilityCrops.map(({ ratio, height, top, caption }) => (
+                <figure className="flex w-[48%] shrink-0 snap-start flex-col gap-2" key={caption}>
+                  <div className="relative w-full overflow-hidden rounded-[16px]" style={{ aspectRatio: ratio }}>
+                    <img
+                      alt=""
+                      className="absolute left-0 w-full max-w-none"
+                      src={asset("5b59d.png")}
+                      style={{ height, top }}
+                    />
+                  </div>
+                  <figcaption className="font-['Inter'] font-light text-[#0e0d0d] text-[15px]">{caption}</figcaption>
+                </figure>
               ))}
             </ScrollStrip>
             <PhoneVideo
@@ -351,7 +350,7 @@ function CaseStudyMoonriderMobile() {
             <Subtitle>Design Kit</Subtitle>
             <p>
               Inspired by urban elements like doodles, graffiti, collage and stickers to create a dynamic, fresh and fun
-              experience. Concepts: rebellion and juvenile spontaneity.
+              experience. <strong className="font-['Inter'] font-bold">Concepts</strong>: rebellion and juvenile spontaneity.
             </p>
 
             <div className="flex flex-col gap-10 rounded bg-[#e6e6e6] px-5 py-8">
