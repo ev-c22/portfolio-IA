@@ -414,7 +414,7 @@ export default function CaseStudyMoonrider() {
               data-node-id="1:230"
             >
               <p className="leading-[32px] mb-0 text-[24px]">Industry</p>
-              <p className="font-[Avenir,'Avenir_Next',Inter,Arial,sans-serif] font-[800] leading-[32px] text-[24px]">Accesibility</p>
+              <p className="font-[Avenir,'Avenir_Next',Inter,Arial,sans-serif] font-[800] leading-[32px] text-[24px]">Accessibility</p>
             </div>
             <div
               className="[word-break:break-word] font-[Avenir,'Avenir_Next',Inter,Arial,sans-serif] h-[70px] leading-[0] not-italic relative shrink-0 text-[0px] text-black w-[134px]"
