@@ -539,9 +539,9 @@ export default function CaseStudyMoonrider() {
                     <p className="leading-[31px]">​</p>
                   </div>
                   <p
-                    className="h-[224px] leading-[31px] relative shrink-0 text-[#0e0d0d] w-full"
+                    className="leading-[31px] relative shrink-0 text-[#0e0d0d] w-full"
                     data-node-id="1:247"
-                  >{`We were a team of four designers with different levels of expertise. Each one took one of two research topics that we synchronised at several times. All of us together took decisions on the user experience, interactions and visual design. `}</p>
+                  >As part of a four-person team, I was actively involved in every stage of the design process and decision-making. I conducted user interviews, advocated for a more focused scope, proposed the “contributor” profile and its role within the app, introduced venue discounts for contributors, and championed the typography and illustration choices.</p>
                 </div>
               </div>
               <div
