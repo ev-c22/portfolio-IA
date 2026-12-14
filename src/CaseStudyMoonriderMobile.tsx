@@ -36,7 +36,7 @@ const sofia = "font-['Sofia_Sans_Extra_Condensed:Medium'] uppercase";
 const heroScreens = ["12f74.png", "32e3f.png", "d64c7.png", "6ee1d.png"];
 
 const meta = [
-  ["Industry", "Accesibility"],
+  ["Industry", "Accessibility"],
   ["Project type", "App"],
   ["Role", "UX/UI Designer"],
   ["Organisation", "ELISAVA (University project)"],
