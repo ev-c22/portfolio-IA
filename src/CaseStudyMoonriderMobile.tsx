@@ -320,6 +320,21 @@ function CaseStudyMoonriderMobile() {
           <div className="flex flex-col gap-4">
             <Subtitle>Functionalities</Subtitle>
             <Bullets items={functionalities} />
+            <p>
+              These features were designed to reduce the frustrations and challenges users may experience when
+              navigating the city. To achieve this, we prioritised real-time, community-verified information and
+              visual references that provide a more accurate representation of each venue, rather than simply
+              indicating whether it is accessible or not. This allows users to make more informed and confident
+              decisions based on reliable information.
+            </p>
+            <p>
+              Recognising that planning a night out can be overwhelming, we also introduced the ability to create and
+              save plans, making the process easier and more organised.
+            </p>
+            <p>
+              Additionally, the feed becomes increasingly personalised over time based on user interactions and
+              preferences, suggesting relevant venues and events that align with their interests and needs.
+            </p>
             <ScrollStrip>
               <img alt="Moonrider home screen" className="w-[62%] shrink-0 snap-start rounded-[20px]" src={asset("6fc2f.png")} />
               <img alt="Moonrider venue list screen" className="w-[62%] shrink-0 snap-start rounded-[20px]" src={asset("cbb74.png")} />
