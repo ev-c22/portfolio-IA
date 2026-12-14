@@ -496,7 +496,7 @@ export default function CaseStudyMoonrider() {
               <p className="leading-[32px]">Objectives and team</p>
             </div>
             <div
-              className="content-stretch flex gap-[95px] h-[349px] items-start relative shrink-0 w-full"
+              className="content-stretch flex gap-[95px] items-start relative shrink-0 w-full"
               data-node-id="1:243"
             >
               <div
