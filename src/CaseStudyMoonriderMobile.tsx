@@ -293,7 +293,7 @@ function CaseStudyMoonriderMobile() {
               users.
             </p>
             <PhoneVideoSequence
-              captionClassName="font-['Inter'] font-light text-[12px] text-center leading-tight"
+              captionClassName="font-['Inter'] font-light text-[12px] leading-tight"
               className="mt-4 grid grid-cols-3 gap-3"
               clips={onboardingClips}
               figureClassName="gap-2"
@@ -352,11 +352,14 @@ function CaseStudyMoonriderMobile() {
                 </figure>
               ))}
             </ScrollStrip>
-            <PhoneVideo
-              className="mx-auto mt-4 aspect-[346/717] w-[72%] rounded-[44px]"
-              label="Navigating the Moonrider app: favourites, plans and challenges"
-              src={videoAppNavigation}
-            />
+            <figure className="mx-auto mt-4 flex w-[72%] flex-col gap-2">
+              <PhoneVideo
+                className="aspect-[346/717] w-full rounded-[44px]"
+                label="Navigating the Moonrider app: favourites, plans and challenges"
+                src={videoAppNavigation}
+              />
+              <figcaption className="font-['Inter'] font-light text-[#0e0d0d] text-[15px]">Contributor profile</figcaption>
+            </figure>
           </div>
 
           <div className="flex flex-col gap-4">
