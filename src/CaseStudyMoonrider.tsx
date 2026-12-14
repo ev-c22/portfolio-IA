@@ -124,7 +124,7 @@ export function PhoneVideoSequence({
   return (
     <div className={className} ref={wrapRef}>
       {clips.map((clip, index) => (
-        <figure className={`flex flex-col items-center ${figureClassName ?? ""}`} key={clip.caption}>
+        <figure className={`flex flex-col items-start ${figureClassName ?? ""}`} key={clip.caption}>
           <video
             aria-label={clip.label}
             className={`bg-black object-cover ${videoClassName ?? ""}`}
@@ -1049,6 +1049,7 @@ export default function CaseStudyMoonrider() {
             <figcaption className="font-['Inter'] font-light text-[#0e0d0d] text-[18px]">Occupation level</figcaption>
             </figure>
           </div>
+          <figure className="flex flex-col gap-[16px] items-start shrink-0">
           <div
             className="grid-cols-[max-content] grid-rows-[max-content] inline-grid leading-[0] place-items-start relative shrink-0"
             data-node-id="1:296"
@@ -1065,6 +1066,8 @@ export default function CaseStudyMoonrider() {
               />
             </div>
           </div>
+          <figcaption className="font-['Inter'] font-light text-[#0e0d0d] text-[18px]">Contributor profile</figcaption>
+          </figure>
           <div
             className="content-stretch flex flex-col gap-[16px] items-start px-[16px] relative shrink-0 w-full"
             data-node-id="1:298"
