@@ -879,8 +879,10 @@ export default function CaseStudyMoonrider() {
               className="content-stretch flex h-[966px] items-start justify-between relative shrink-0 w-full"
               data-node-id="1:283"
             >
+              {/* Feature list, then the reasoning behind it, beside the two screens. */}
+              <div className="flex flex-col gap-[32px] shrink-0 w-[625px]">
               <ul
-                className="[word-break:break-word] block font-['Inter:Regular'] font-normal h-[181px] leading-[0] list-disc not-italic relative shrink-0 text-[24px] text-black tracking-[-0.53px] w-[625px]"
+                className="[word-break:break-word] block font-['Inter:Regular'] font-normal leading-[0] list-disc not-italic relative shrink-0 text-[24px] text-black tracking-[-0.53px] w-[625px]"
                 data-node-id="1:284"
               >
                 <li className="mb-0 ms-[36px]">
@@ -899,6 +901,26 @@ export default function CaseStudyMoonrider() {
                   <span className="leading-[31px]">Real time updates</span>
                 </li>
               </ul>
+              <div className="flex flex-col gap-[16px] font-['Inter:Regular'] leading-[31px] text-[#0e0d0d] text-[24px] tracking-[-0.53px]">
+                <p>
+                  These features were designed to reduce the frustrations and challenges users may
+                  experience when navigating the city. To achieve this, we prioritised real-time,
+                  community-verified information and visual references that provide a more accurate
+                  representation of each venue, rather than simply indicating whether it is accessible
+                  or not. This allows users to make more informed and confident decisions based on
+                  reliable information.
+                </p>
+                <p>
+                  Recognising that planning a night out can be overwhelming, we also introduced the
+                  ability to create and save plans, making the process easier and more organised.
+                </p>
+                <p>
+                  Additionally, the feed becomes increasingly personalised over time based on user
+                  interactions and preferences, suggesting relevant venues and events that align with
+                  their interests and needs.
+                </p>
+              </div>
+              </div>
               <div
                 className="content-stretch flex h-[851px] items-start justify-end relative shrink-0"
                 data-node-id="1:285"
