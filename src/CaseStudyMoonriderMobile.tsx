@@ -246,9 +246,7 @@ function CaseStudyMoonriderMobile() {
             <Subtitle>Objectives and team</Subtitle>
             <Bullets items={objectives} ordered />
             <p>
-              We were a team of four designers with different levels of expertise. Each one took one of two research
-              topics that we synchronised at several times. All of us together took decisions on the user experience,
-              interactions and visual design.
+              As part of a four-person team, I was actively involved in every stage of the design process and decision-making. I conducted user interviews, advocated for a more focused scope, proposed the “contributor” profile and its role within the app, introduced venue discounts for contributors, and championed the typography and illustration choices.
             </p>
             <div className="flex flex-col gap-2">
               <p className="text-black/50">Sustainable Development Goals (SDGs)</p>
