@@ -410,42 +410,42 @@ export default function CaseStudyMoonrider() {
               </div>
             </div>
             <div
-              className="[word-break:break-word] font-['Avenir:Roman'] h-[70px] leading-[0] not-italic relative shrink-0 text-[0px] text-black w-[129px]"
+              className="[word-break:break-word] font-[Avenir,'Avenir_Next',Inter,Arial,sans-serif] h-[70px] leading-[0] not-italic relative shrink-0 text-[0px] text-black w-[129px]"
               data-node-id="1:230"
             >
               <p className="leading-[32px] mb-0 text-[24px]">Industry</p>
-              <p className="font-['Avenir:Heavy'] leading-[32px] text-[24px]">Accesibility</p>
+              <p className="font-[Avenir,'Avenir_Next',Inter,Arial,sans-serif] font-[800] leading-[32px] text-[24px]">Accesibility</p>
             </div>
             <div
-              className="[word-break:break-word] font-['Avenir:Roman'] h-[70px] leading-[0] not-italic relative shrink-0 text-[0px] text-black w-[134px]"
+              className="[word-break:break-word] font-[Avenir,'Avenir_Next',Inter,Arial,sans-serif] h-[70px] leading-[0] not-italic relative shrink-0 text-[0px] text-black w-[134px]"
               data-node-id="1:231"
             >
               <p className="leading-[32px] mb-0 text-[24px]">Project type</p>
-              <p className="font-['Avenir:Heavy'] leading-[32px] text-[24px]">App</p>
+              <p className="font-[Avenir,'Avenir_Next',Inter,Arial,sans-serif] font-[800] leading-[32px] text-[24px]">App</p>
             </div>
             <div
-              className="[word-break:break-word] font-['Avenir:Roman'] h-[70px] leading-[0] not-italic relative shrink-0 text-[0px] text-black w-[178px]"
+              className="[word-break:break-word] font-[Avenir,'Avenir_Next',Inter,Arial,sans-serif] h-[70px] leading-[0] not-italic relative shrink-0 text-[0px] text-black w-[178px]"
               data-node-id="1:232"
             >
               <p className="leading-[32px] mb-0 text-[24px]">Role</p>
-              <p className="font-['Avenir:Heavy'] leading-[32px] text-[24px]">UX/UI Designer</p>
+              <p className="font-[Avenir,'Avenir_Next',Inter,Arial,sans-serif] font-[800] leading-[32px] text-[24px]">UX/UI Designer</p>
             </div>
             <div
-              className="[word-break:break-word] font-['Avenir:Roman'] h-[70px] leading-[0] not-italic relative shrink-0 text-[0px] text-black w-[304px]"
+              className="[word-break:break-word] font-[Avenir,'Avenir_Next',Inter,Arial,sans-serif] h-[70px] leading-[0] not-italic relative shrink-0 text-[0px] text-black w-[304px]"
               data-node-id="1:233"
             >
               <p className="leading-[32px] mb-0 text-[24px]">Organisation</p>
               <p className="text-[24px]">
-                <span className="[word-break:break-word] font-['Avenir:Heavy'] leading-[32px] not-italic">{`ELISAVA `}</span>
+                <span className="[word-break:break-word] font-[Avenir,'Avenir_Next',Inter,Arial,sans-serif] font-[800] leading-[32px] not-italic">{`ELISAVA `}</span>
                 <span className="leading-[32px]">(University project)</span>
               </p>
             </div>
             <div
-              className="[word-break:break-word] font-['Avenir:Roman'] h-[70px] leading-[0] not-italic relative shrink-0 text-[0px] text-black w-[113px]"
+              className="[word-break:break-word] font-[Avenir,'Avenir_Next',Inter,Arial,sans-serif] h-[70px] leading-[0] not-italic relative shrink-0 text-[0px] text-black w-[113px]"
               data-node-id="1:234"
             >
               <p className="leading-[32px] mb-0 text-[24px]">Location</p>
-              <p className="font-['Avenir:Heavy'] leading-[32px] text-[24px]">Barcelona</p>
+              <p className="font-[Avenir,'Avenir_Next',Inter,Arial,sans-serif] font-[800] leading-[32px] text-[24px]">Barcelona</p>
             </div>
             <div className="h-0 relative shrink-0 w-full" data-node-id="1:235">
               <div className="absolute inset-[-0.5px_0]">
