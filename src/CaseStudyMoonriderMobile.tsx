@@ -374,7 +374,7 @@ function CaseStudyMoonriderMobile() {
                 label="Navigating the Moonrider app: favourites, plans and challenges"
                 src={videoAppNavigation}
               />
-              <figcaption className="font-['Inter'] font-light text-[#0e0d0d] text-[15px]">Contributor profile</figcaption>
+              <figcaption className="font-['Inter'] font-light text-[#0e0d0d] text-[15px]">Contributor’s profile</figcaption>
             </figure>
           </div>
 
