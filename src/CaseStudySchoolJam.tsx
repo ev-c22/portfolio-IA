@@ -150,7 +150,7 @@ export default function CaseStudySchoolJam() {
           </nav>
         </header>
 
-        <main className="flex flex-col [container-type:inline-size]">
+        <main className="flex flex-col md:pb-[28px] [container-type:inline-size]">
           {/* Hero */}
           <div className="relative mx-4 mt-4 aspect-[1412/634] h-[round(down,calc((100cqw_-_32px)*634/1412),1px)] md:h-[round(down,calc((100cqw_-_28px)*634/1412),1px)] rounded bg-[#d4ebe5] md:mx-[14px] md:mt-[14px]">
             {heroPieces.map((piece) => (
