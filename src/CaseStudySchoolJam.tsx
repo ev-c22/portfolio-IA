@@ -183,7 +183,7 @@ export default function CaseStudySchoolJam() {
             <div className="flex flex-col gap-4 md:w-[755px]">
               <h1 className={`${jaro} text-[56px] uppercase leading-[0.9] md:text-[96px] md:leading-[84px]`}>School Jam</h1>
               <div className="flex flex-col gap-6 md:gap-8">
-                <p className="font-['Inter'] text-[24px] font-bold leading-[1.25] md:text-[36px] md:leading-[60px]">
+                <p className="font-['Inter'] text-[24px] font-bold leading-[1.15] md:text-[36px] md:leading-[42px]">
                   Helping parents help their kids learn maths
                 </p>
                 <Crop
