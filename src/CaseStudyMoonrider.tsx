@@ -1250,7 +1250,7 @@ export default function CaseStudyMoonrider() {
                                 />
                               </div>
                               <div
-                                className="h-[148.906px] mix-blend-multiply relative shrink-0 w-[208px]"
+                                className="h-[148.906px] relative shrink-0 w-[208px]"
                                 data-node-id="1:357"
                                 data-name="image 58"
                               >
