@@ -306,15 +306,15 @@ export default function CaseStudyLaPlata() {
           <section className="mt-6 flex flex-col">
             <SectionTitle>RESEARCH</SectionTitle>
             <div className={`${bodyText} flex flex-col gap-4 px-4`}>
-              <div className="flex flex-col gap-6 md:flex-row md:items-start md:gap-[244px]">
-                <p className="md:w-[621px] md:shrink-0">
+              <div className="flex flex-col gap-6 md:flex-row md:items-start md:gap-[clamp(32px,calc(100%_-_1059px),244px)]">
+                <p className="md:w-[621px] md:min-w-0 md:shrink">
                   Research at La Plata involved multiple observational visits and six interviews with staff and customers.
                   A competitive benchmark, user personas, and user flows were developed, laying the foundation for the
                   information architecture and wireframes.
                 </p>
                 <Crop
                   alt="Black and white photo of the Bodega La Plata entrance"
-                  className="w-full md:w-[438px] md:shrink-0"
+                  className="w-full md:w-[438px] md:min-w-0 md:shrink"
                   crop={crop("100.33%", "132.22%", "-0.16%", "-15.81%")}
                   ratio="438 / 329"
                   src={asset("567bc.png")}
