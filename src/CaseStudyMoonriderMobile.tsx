@@ -232,6 +232,9 @@ function CaseStudyMoonriderMobile() {
             ))}
           </dl>
           <h1 className={`${jaro} text-[64px] leading-[0.9] text-black`}>MOONRIDER</h1>
+          <p className="font-['Inter'] text-[24px] font-bold leading-[1.25]">
+            A night-out planning app for young wheelchair users in Barcelona.
+          </p>
           <p className="text-[19px] leading-[1.4]">
             Our app helps young wheelchair users enjoy the nightlife in Barcelona in a comfortable, safe and
             efficient way, allowing them to integrate with other young people and be free and independent.
