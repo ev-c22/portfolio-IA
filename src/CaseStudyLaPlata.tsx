@@ -321,6 +321,19 @@ export default function CaseStudyLaPlata() {
                 />
               </div>
 
+              <p className="md:w-[697px]">
+                As part of our user research, we created two user personas according to the most common visitor profiles,
+                the tourist and the local. We also developed their user flows to better understand and communicate their
+                needs, behaviours and interactions with the interface.
+              </p>
+              <Crop
+                alt="Persona 1: Turista, John, with motivations, frustrations and user flow"
+                className="w-full border border-[#b1b1b3] bg-[#f6f5fe] md:w-[896px] md:self-center"
+                crop={crop("102.5%", "100%", "-1.98%", "0%")}
+                ratio="896 / 1095"
+                src={asset("8dced.png")}
+              />
+
               <Subtitle>Insights</Subtitle>
               <div className="md:w-[697px]">
                 <p>
@@ -331,16 +344,11 @@ export default function CaseStudyLaPlata() {
                   The bar's small size and popularity create long wait times and limited seating, impacting the overall
                   customer experience.
                 </p>
-                <p className="mt-[31px]">
-                  As part of our user research, we created two user personas according to the most common visitor
-                  profiles, the tourist and the local. We also developed their user flows to better understand and communicate
-                  their needs, behaviours and interactions with the interface.
-                </p>
               </div>
             </div>
           </section>
 
-          {/* Value proposition and persona */}
+          {/* Value proposition */}
           <section className="mt-6 flex flex-col gap-6 px-4 py-6 md:px-[90px] md:py-8">
             <p className="font-['Inter:Medium'] text-[19px] font-medium leading-[1.35] tracking-[-0.53px] md:text-[27px] md:leading-[31px]">
               Our value proposition is preserving the soul of Barcelona's iconic tapas culture through a digital experience
@@ -348,13 +356,6 @@ export default function CaseStudyLaPlata() {
               family-run tapas bar into an engaging online presence that showcases its history, iconic six-tapa menu, and
               house-made vermouth. A queuing feature enhances the experience by reducing visitors waiting time uncertainty.
             </p>
-            <Crop
-              alt="Persona 1: Turista, John, with motivations, frustrations and user flow"
-              className="w-full border border-[#b1b1b3] bg-[#f6f5fe] md:w-[896px] md:self-center"
-              crop={crop("102.5%", "100%", "-1.98%", "0%")}
-              ratio="896 / 1095"
-              src={asset("8dced.png")}
-            />
           </section>
 
           {/* Design */}
