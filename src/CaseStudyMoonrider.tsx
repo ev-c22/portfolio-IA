@@ -634,8 +634,8 @@ export default function CaseStudyMoonrider() {
                     </li>
                     <li className="ms-[36px]">
                       <span className="[word-break:break-word] font-['Inter:Regular'] font-normal leading-[31px] not-italic text-[24px] tracking-[-0.53px]">
-                        <strong className="font-['Inter'] font-bold">Interviews</strong> with people
-                        with temporary or permanent disabilities
+                        <strong className="font-['Inter'] font-bold">Interviews</strong> (x6) with 4 people
+                        with permanent or temporary mobility issues and 2 carers, aged 20-55.
                       </span>
                     </li>
                   </ul>
