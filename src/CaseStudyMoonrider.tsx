@@ -876,7 +876,7 @@ export default function CaseStudyMoonrider() {
               <p className="leading-[32px]">Functionalities</p>
             </div>
             <div
-              className="content-stretch flex h-[966px] items-start justify-between relative shrink-0 w-full"
+              className="content-stretch flex items-start justify-between relative shrink-0 w-full"
               data-node-id="1:283"
             >
               {/* Feature list, then the reasoning behind it, beside the two screens. */}
@@ -922,17 +922,18 @@ export default function CaseStudyMoonrider() {
               </div>
               </div>
               <div
-                className="content-stretch flex h-[851px] items-start justify-end relative shrink-0"
+                className="content-stretch flex items-start justify-end relative shrink-0"
                 data-node-id="1:285"
               >
                 <div
-                  className="content-stretch flex h-[851px] items-start relative shrink-0"
+                  className="content-stretch flex items-start relative shrink-0"
                   data-node-id="1:286"
                 >
                   <div
-                    className="content-stretch flex gap-[16px] h-[851px] items-start relative shrink-0"
+                    className="content-stretch flex gap-[16px] items-start relative shrink-0"
                     data-node-id="1:287"
                   >
+                    <figure className="flex flex-col gap-[16px] items-start shrink-0">
                     <div
                       className="h-[966px] relative rounded-[20px] shrink-0 w-[347px]"
                       data-node-id="1:288"
@@ -946,6 +947,9 @@ export default function CaseStudyMoonrider() {
                         />
                       </div>
                     </div>
+                    <figcaption className="font-['Inter'] font-light text-[#0e0d0d] text-[18px]">User’s feed</figcaption>
+                    </figure>
+                    <figure className="flex flex-col gap-[16px] items-start shrink-0">
                     <div
                       className="h-[851px] relative rounded-[20px] shrink-0 w-[348px]"
                       data-node-id="1:289"
@@ -959,6 +963,8 @@ export default function CaseStudyMoonrider() {
                         />
                       </div>
                     </div>
+                    <figcaption className="font-['Inter'] font-light text-[#0e0d0d] text-[18px]">Venue search</figcaption>
+                    </figure>
                   </div>
                 </div>
               </div>
