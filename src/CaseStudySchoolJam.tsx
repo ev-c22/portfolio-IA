@@ -150,9 +150,9 @@ export default function CaseStudySchoolJam() {
           </nav>
         </header>
 
-        <main className="flex flex-col [container-type:inline-size]">
+        <main className="flex flex-col">
           {/* Hero */}
-          <div className="relative mx-4 mt-4 aspect-[1412/634] h-[round(down,calc((100cqw_-_32px)*634/1412),1px)] md:h-[round(down,calc((100cqw_-_28px)*634/1412),1px)] rounded bg-[#d4ebe5] md:mx-[14px] md:mt-[14px]">
+          <div className="relative mx-4 mt-4 aspect-[1412/634] rounded bg-[#d4ebe5] md:mx-[14px] md:mt-[14px]">
             {heroPieces.map((piece) => (
               <div className="absolute overflow-hidden" key={piece.file} style={piece.box}>
                 <img alt={piece.alt} className="absolute max-w-none" src={asset(piece.file)} style={piece.crop} />
@@ -163,12 +163,6 @@ export default function CaseStudySchoolJam() {
           {/* Overview */}
           <dl
             className={`${avenir} mx-4 mt-4 border-y border-black grid grid-cols-2 gap-x-4 gap-y-3 py-3 text-[15px] leading-[20px] md:mx-[14px] md:mt-[14px] md:px-[5px] md:flex md:justify-between md:py-[6px] md:text-[24px] md:leading-[32px]`}
-            style={{
-              backgroundImage: `url(${asset("695f4.svg")}), url(${asset("695f4.svg")})`,
-              backgroundPosition: "top, bottom",
-              backgroundRepeat: "no-repeat",
-              backgroundSize: "100% 1px",
-            }}
           >
             {meta.map(([label, value]) => (
               <div key={label}>
