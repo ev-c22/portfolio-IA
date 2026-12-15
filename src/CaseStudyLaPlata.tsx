@@ -307,11 +307,18 @@ export default function CaseStudyLaPlata() {
             <SectionTitle>RESEARCH</SectionTitle>
             <div className={`${bodyText} flex flex-col gap-4 px-4`}>
               <div className="flex flex-col gap-6 md:flex-row md:items-start md:gap-[clamp(32px,calc(100%_-_1059px),244px)]">
-                <p className="md:w-[621px] md:min-w-0 md:shrink">
-                  Research at La Plata involved multiple observational visits and six interviews with staff and customers.
-                  A competitive benchmark, user personas, and user flows were developed, laying the foundation for the
-                  information architecture and wireframes.
-                </p>
+                <div className="md:w-[621px] md:min-w-0 md:shrink">
+                  <p>
+                    Research at La Plata involved multiple observational visits and six interviews with staff and
+                    customers. A competitive benchmark, user personas, and user flows were developed, laying the
+                    foundation for the information architecture and wireframes.
+                  </p>
+                  <p className="mt-[31px]">
+                    As part of our user research, we created two user personas according to the most common visitor
+                    profiles, the tourist and the local. We also developed their user flows to better understand and
+                    communicate their needs, behaviours and interactions with the interface.
+                  </p>
+                </div>
                 <Crop
                   alt="Black and white photo of the Bodega La Plata entrance"
                   className="w-full md:w-[438px] md:min-w-0 md:shrink"
@@ -321,11 +328,6 @@ export default function CaseStudyLaPlata() {
                 />
               </div>
 
-              <p className="md:w-[697px]">
-                As part of our user research, we created two user personas according to the most common visitor profiles,
-                the tourist and the local. We also developed their user flows to better understand and communicate their
-                needs, behaviours and interactions with the interface.
-              </p>
               <Crop
                 alt="Persona 1: Turista, John, with motivations, frustrations and user flow"
                 className="w-full border border-[#b1b1b3] bg-[#f6f5fe] md:w-[896px] md:self-center"
