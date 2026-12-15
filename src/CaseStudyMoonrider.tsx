@@ -466,7 +466,7 @@ export default function CaseStudyMoonrider() {
             >
               <p className="leading-[32px]">MOONRIDER</p>
             </div>
-              <p className="font-['Inter'] font-bold leading-[60px] text-[36px] text-black">
+              <p className="font-['Inter'] font-bold leading-[42px] text-[36px] text-black">
                 A night-out planning app for young wheelchair users in Barcelona.
               </p>
             </div>
