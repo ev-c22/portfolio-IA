@@ -126,7 +126,7 @@ export default function CaseStudyMojuba() {
           {/* Intro */}
           <section className="mt-10 flex flex-col gap-4 px-4 md:mt-[53px] md:px-[19.5px]">
             <h1 className={`${jaro} text-[56px] uppercase leading-[0.9] md:text-[96px] md:leading-[84px]`}>Mojubá Capoeira</h1>
-            <p className={`${condensed} text-[30px] leading-[1.2] md:text-[44px] md:leading-[60px]`}>Promotional materials</p>
+            <p className={`${condensed} text-[30px] leading-[1.1] md:text-[44px] md:leading-[50px]`}>Promotional materials</p>
           </section>
 
           {/* Regular classes */}
