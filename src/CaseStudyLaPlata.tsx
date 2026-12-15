@@ -253,9 +253,9 @@ export default function CaseStudyLaPlata() {
           </nav>
         </header>
 
-        <main className="flex flex-col">
+        <main className="flex flex-col [container-type:inline-size]">
           {/* Hero: phone mock-up on the brand background, widened to the panel's shape. */}
-          <div className="relative mx-4 mt-4 aspect-[1412/634] overflow-hidden rounded bg-[#f6f6fe] md:mx-[14px] md:mt-[14px]">
+          <div className="relative mx-4 mt-4 aspect-[1412/634] h-[round(down,calc((100cqw_-_32px)*634/1412),1px)] md:h-[round(down,calc((100cqw_-_28px)*634/1412),1px)] overflow-hidden rounded bg-[#f6f6fe] md:mx-[14px] md:mt-[14px]">
             <img
               alt="La Plata website on a phone"
               className="absolute inset-0 size-full object-cover"
