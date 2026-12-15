@@ -210,6 +210,11 @@ html {
   white-space: nowrap;
 }
 
+/* Extra line breaks used only on phones. */
+.intro-br {
+  display: none;
+}
+
 .work-section {
   padding: 296px 10px 10px;
 }
@@ -559,6 +564,15 @@ footer {
     width: 88%;
     font-size: 22px;
     line-height: 26px;
+  }
+
+  /* Phones: four lines, breaking after "graphic," and "focus". */
+  .intro span + span {
+    display: inline;
+  }
+
+  .intro-br {
+    display: inline;
   }
 
   .work-section {
