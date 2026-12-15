@@ -327,7 +327,7 @@ export default function CaseStudyLaPlata() {
                   Customers value La Plata not only for its food, but for its rich history and authentic atmosphere, which
                   employees also take pride in preserving.
                 </p>
-                <p>
+                <p className="mt-[31px]">
                   The bar's small size and popularity create long wait times and limited seating, impacting the overall
                   customer experience.
                 </p>
