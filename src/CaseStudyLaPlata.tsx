@@ -350,20 +350,17 @@ export default function CaseStudyLaPlata() {
             </div>
           </section>
 
-          {/* Value proposition */}
-          <section className="mt-6 flex flex-col gap-6 px-4 py-6 md:px-[90px] md:py-8">
-            <p className="font-['Inter:Medium'] text-[19px] font-medium leading-[1.35] tracking-[-0.53px] md:text-[27px] md:leading-[31px]">
-              Our value proposition is preserving the soul of Barcelona's iconic tapas culture through a digital experience
-              that celebrates authenticity, heritage, and simplicity. Our website for La Plata translates the charm of a
-              family-run tapas bar into an engaging online presence that showcases its history, iconic six-tapa menu, and
-              house-made vermouth. A queuing feature enhances the experience by reducing visitors waiting time uncertainty.
-            </p>
-          </section>
-
           {/* Design */}
-          <section className="flex flex-col">
+          <section className="mt-6 flex flex-col">
             <SectionTitle>DESIGN</SectionTitle>
             <div className={`${bodyText} flex flex-col gap-4 px-4`}>
+              <p className="md:w-[697px]">
+                Our value proposition is preserving the soul of Barcelona's iconic tapas culture through a digital
+                experience that celebrates authenticity, heritage, and simplicity. Our website for La Plata translates the
+                charm of a family-run tapas bar into an engaging online presence that showcases its history, iconic six-tapa
+                menu, and house-made vermouth. A queuing feature enhances the experience by reducing visitors waiting time
+                uncertainty.
+              </p>
               <Subtitle>Online Queue</Subtitle>
               <div className="flex flex-col gap-6 md:flex-row md:items-start md:gap-[196px] md:pb-[66px]">
                 <p className="md:w-[345px] md:shrink-0">
