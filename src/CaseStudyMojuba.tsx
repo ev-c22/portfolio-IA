@@ -86,9 +86,9 @@ export default function CaseStudyMojuba() {
           </nav>
         </header>
 
-        <main className="flex flex-col">
+        <main className="flex flex-col [container-type:inline-size]">
           {/* Hero: pale grey watercolour paper with three capoeira illustrations. */}
-          <div className="relative mx-4 mt-4 aspect-[1412/634] rounded bg-[#d6d6d8] bg-[url(/assets/mojuba/hero-paper.jpg)] bg-cover bg-center md:mx-[14px] md:mt-[14px]">
+          <div className="relative mx-4 mt-4 aspect-[1412/634] h-[round(down,calc((100cqw_-_32px)*634/1412),1px)] md:h-[round(down,calc((100cqw_-_28px)*634/1412),1px)] rounded bg-[#d6d6d8] bg-[url(/assets/mojuba/hero-paper.jpg)] bg-cover bg-center md:mx-[14px] md:mt-[14px]">
             <div className="absolute" style={{ left: "30.52%", top: "4.57%", width: "36.05%" }}>
               <Crop
                 alt="Capoeira player illustration"
@@ -107,7 +107,7 @@ export default function CaseStudyMojuba() {
 
           {/* Overview */}
           <dl
-            className={`${avenir} mx-4 mt-4 border-y border-black grid grid-cols-2 gap-x-4 gap-y-3 py-3 text-[15px] leading-[1.35] md:mx-[14px] md:mt-[14px] md:px-[5px] md:flex md:justify-between md:py-[6px] md:text-[24px] md:leading-[32px]`}
+            className={`${avenir} mx-4 mt-4 border-y border-black grid grid-cols-2 gap-x-4 gap-y-3 py-3 text-[15px] leading-[20px] md:mx-[14px] md:mt-[14px] md:px-[5px] md:flex md:justify-between md:py-[6px] md:text-[24px] md:leading-[32px]`}
             style={{
               backgroundImage: `url(${asset("695f4.svg")}), url(${asset("695f4.svg")})`,
               backgroundPosition: "top, bottom",
