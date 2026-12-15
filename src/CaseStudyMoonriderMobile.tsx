@@ -57,8 +57,8 @@ const methods: ReactNode[] = [
     public transport, the street and what they have to say on social media.
   </>,
   <>
-    <strong className="font-['Inter'] font-bold">Interviews</strong> with people with temporary or
-    permanent disabilities
+    <strong className="font-['Inter'] font-bold">Interviews</strong> (x6) with 4 people with permanent or
+    temporary mobility issues and 2 carers, aged 20-55.
   </>,
   <>
     <strong className="font-['Inter'] font-bold">Desk research</strong>, reports and talks from
