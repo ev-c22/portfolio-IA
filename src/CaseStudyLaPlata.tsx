@@ -42,7 +42,7 @@ function Crop({
 const meta = [
   ["Industry", "Hospitality"],
   ["Project type", "App & web"],
-  ["Role", "UX/UI Designer"],
+  ["Role", "Product Designer"],
   ["Organisation", "ELISAVA"],
   ["Location", "Barcelona"],
 ];
