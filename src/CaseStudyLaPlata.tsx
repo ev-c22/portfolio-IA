@@ -253,7 +253,7 @@ export default function CaseStudyLaPlata() {
           </nav>
         </header>
 
-        <main className="flex flex-col pb-[28px] [container-type:inline-size]">
+        <main className="flex flex-col md:pb-[28px] [container-type:inline-size]">
           {/* Hero: phone mock-up on the brand background, widened to the panel's shape. */}
           <div className="relative mx-4 mt-4 aspect-[1412/634] h-[round(down,calc((100cqw_-_32px)*634/1412),1px)] md:h-[round(down,calc((100cqw_-_28px)*634/1412),1px)] overflow-hidden rounded bg-[#f6f6fe] md:mx-[14px] md:mt-[14px]">
             <img
