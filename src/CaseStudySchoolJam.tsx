@@ -386,11 +386,12 @@ export default function CaseStudySchoolJam() {
               <div className="md:w-[531px]">
                 <p>
                   I would turn the style guide into a true design system. At the time we worked in Sketch and Zeplin, and
-                  what I delivered was a set of visual rules, not reusable components or tokens.
+                  what I delivered was a set of visual rules with reusable components but not fully centralised or
+                  automatic yet.
                 </p>
                 <p>
-                  Today I would build a shared component library between design and development from day one, so new
-                  activities could be added without redrawing each screen.
+                  Today I would build a better embedded shared component library with tokens between design and
+                  development from day one, so new activities could be added without redrawing each screen.
                 </p>
               </div>
             </div>
