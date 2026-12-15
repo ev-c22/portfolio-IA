@@ -415,7 +415,7 @@ function CaseStudyMoonriderMobile() {
                   <p className="text-[14px]">Representativos</p>
                   <div className="flex items-center gap-2">
                     <img alt="Pizza sticker" className="w-[80px]" src={asset("d0d80.svg")} />
-                    <img alt="Wheelchair user stickers" className="w-[180px] mix-blend-multiply" src={asset("1e55a.png")} />
+                    <img alt="Wheelchair user stickers" className="w-[180px]" src={asset("1e55a.png")} />
                   </div>
                   <p className="text-[14px]">Experienciales</p>
                   <div className="flex items-center gap-3">
