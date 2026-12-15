@@ -334,8 +334,14 @@ function CaseStudyMoonriderMobile() {
               preferences, suggesting relevant venues and events that align with their interests and needs.
             </p>
             <ScrollStrip>
-              <img alt="Moonrider home screen" className="w-[62%] shrink-0 snap-start rounded-[20px]" src={asset("6fc2f.png")} />
-              <img alt="Moonrider venue list screen" className="w-[62%] shrink-0 snap-start rounded-[20px]" src={asset("cbb74.png")} />
+              <figure className="flex w-[62%] shrink-0 snap-start flex-col gap-2">
+                <img alt="Moonrider home screen" className="w-full rounded-[20px]" src={asset("6fc2f.png")} />
+                <figcaption className="font-['Inter'] font-light text-[#0e0d0d] text-[15px]">User’s feed</figcaption>
+              </figure>
+              <figure className="flex w-[62%] shrink-0 snap-start flex-col gap-2">
+                <img alt="Moonrider venue list screen" className="w-full rounded-[20px]" src={asset("cbb74.png")} />
+                <figcaption className="font-['Inter'] font-light text-[#0e0d0d] text-[15px]">Venue search</figcaption>
+              </figure>
             </ScrollStrip>
             <ScrollStrip>
               {accessibilityCrops.map(({ ratio, height, top, caption }) => (
