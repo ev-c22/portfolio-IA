@@ -222,7 +222,7 @@ function CaseStudyMoonriderMobile() {
         </section>
 
         {/* Overview */}
-        <section className="flex flex-col gap-6">
+        <section className="flex flex-col gap-6 -mt-12">
           <dl className="grid grid-cols-2 gap-x-4 gap-y-3 border-y border-black py-4 text-[15px]">
             {meta.map(([label, value]) => (
               <div key={label}>
