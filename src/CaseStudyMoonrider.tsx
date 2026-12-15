@@ -903,16 +903,24 @@ export default function CaseStudyMoonrider() {
               </ul>
               <div className="flex flex-col gap-[16px] font-['Inter:Regular'] leading-[31px] text-[#0e0d0d] text-[24px] tracking-[-0.53px]">
                 <p>
-                  These features were designed to reduce the frustrations and challenges users may
-                  experience when navigating the city. To achieve this, we prioritised real-time,
-                  community-verified information and visual references that provide a more accurate
-                  representation of each venue, rather than simply indicating whether it is accessible
-                  or not. This allows users to make more informed and confident decisions based on
-                  reliable information.
+                  These features were designed to{" "}
+                  <strong className="font-['Inter'] font-bold">
+                    reduce the frustrations and challenges users may experience when navigating the city
+                  </strong>
+                  . To achieve this, we prioritised{" "}
+                  <strong className="font-['Inter'] font-bold">
+                    real-time, community-verified information and visual references
+                  </strong>{" "}
+                  that provide a more accurate representation of each venue, rather than simply
+                  indicating whether it is accessible or not. This allows users to make more informed
+                  and confident decisions based on reliable information.
                 </p>
                 <p>
-                  Recognising that planning a night out can be overwhelming, we also introduced the
-                  ability to create and save plans, making the process easier and more organised.
+                  Recognising that planning{" "}
+                  <strong className="font-['Inter'] font-bold">a night out can be overwhelming</strong>, we
+                  also introduced the ability to{" "}
+                  <strong className="font-['Inter'] font-bold">create and save plans</strong>, making the
+                  process easier and more organised.
                 </p>
                 <p>
                   Additionally, the feed becomes increasingly personalised over time based on user
