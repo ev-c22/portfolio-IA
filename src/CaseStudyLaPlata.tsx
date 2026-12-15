@@ -332,8 +332,9 @@ export default function CaseStudyLaPlata() {
                   customer experience.
                 </p>
                 <p className="mt-[31px]">
-                  As part of our user research, we developed two user personas and their corresponding user flows to better
-                  understand and communicate their needs, behaviours and interactions with the interface.
+                  As part of our user research, we created two user personas according to the most common visitor profiles,
+                  the tourist and the local. We also developed their user flows to better understand and communicate their needs,
+                  behaviours and interactions with the interface.
                 </p>
               </div>
             </div>
