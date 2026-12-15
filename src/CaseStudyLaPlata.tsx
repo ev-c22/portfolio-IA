@@ -253,9 +253,9 @@ export default function CaseStudyLaPlata() {
           </nav>
         </header>
 
-        <main className="flex flex-col">
+        <main className="flex flex-col [container-type:inline-size]">
           {/* Hero: phone mock-up on the brand background, widened to the panel's shape. */}
-          <div className="relative mx-4 mt-4 aspect-[1412/634] overflow-hidden rounded bg-[#f6f6fe] md:mx-[14px] md:mt-[14px]">
+          <div className="relative mx-4 mt-4 aspect-[1412/634] h-[round(down,calc((100cqw_-_32px)*634/1412),1px)] md:h-[round(down,calc((100cqw_-_28px)*634/1412),1px)] overflow-hidden rounded bg-[#f6f6fe] md:mx-[14px] md:mt-[14px]">
             <img
               alt="La Plata website on a phone"
               className="absolute inset-0 size-full object-cover"
@@ -265,7 +265,7 @@ export default function CaseStudyLaPlata() {
 
           {/* Overview */}
           <dl
-            className={`${avenir} mx-4 mt-4 border-y border-black grid grid-cols-2 gap-x-4 gap-y-3 py-3 text-[15px] leading-[1.35] md:mx-[14px] md:mt-[14px] md:px-[5px] md:flex md:justify-between md:py-[6px] md:text-[24px] md:leading-[32px]`}
+            className={`${avenir} mx-4 mt-4 border-y border-black grid grid-cols-2 gap-x-4 gap-y-3 py-3 text-[15px] leading-[20px] md:mx-[14px] md:mt-[14px] md:px-[5px] md:flex md:justify-between md:py-[6px] md:text-[24px] md:leading-[32px]`}
             style={{
               backgroundImage: `url(${asset("695f4.svg")}), url(${asset("695f4.svg")})`,
               backgroundPosition: "top, bottom",
