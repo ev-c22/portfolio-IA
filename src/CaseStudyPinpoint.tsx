@@ -153,10 +153,10 @@ export default function CaseStudyPinpoint() {
           </nav>
         </header>
 
-        <main className="flex flex-col">
+        <main className="flex flex-col [container-type:inline-size]">
           {/* Hero: teal panel with the tablet mock-up and two characters. */}
           <div
-            className="relative mx-4 mt-4 aspect-[1412/634] overflow-hidden rounded bg-[#2c4d56] md:mx-[14px] md:mt-[14px]"
+            className="relative mx-4 mt-4 aspect-[1412/634] h-[round(down,calc((100cqw_-_32px)*634/1412),1px)] md:h-[round(down,calc((100cqw_-_28px)*634/1412),1px)] overflow-hidden rounded bg-[#2c4d56] md:mx-[14px] md:mt-[14px]"
             style={{ backgroundImage: heroBackground, backgroundSize: "100% 100%" }}
           >
             <div className="absolute overflow-hidden" style={{ left: "32.58%", top: "0.79%", width: "36.26%", height: "92.59%" }}>
