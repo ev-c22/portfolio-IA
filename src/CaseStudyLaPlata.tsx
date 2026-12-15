@@ -291,10 +291,10 @@ export default function CaseStudyLaPlata() {
 
           {/* Animated prototype (still frame from the screen recording) */}
           <figure className="mx-auto mt-10 flex w-[72%] max-w-[367px] flex-col gap-2 md:mt-8 md:w-[367px]">
-            <div className="relative aspect-[367/756] overflow-hidden rounded-[48px] md:rounded-[60px]">
+            <div className="relative aspect-[700/1438]">
               <img
                 alt="La Plata mobile home: The authentic Tapas Bar of Barcelona"
-                className="absolute inset-0 size-full object-cover"
+                className="absolute inset-0 size-full object-contain"
                 loading="lazy"
                 src={asset("prototype-frame.png")}
               />
