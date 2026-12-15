@@ -457,12 +457,18 @@ export default function CaseStudyMoonrider() {
             data-node-id="1:236"
             data-name="Section"
           >
+            {/* Title and subheading, styled like School Jam's. */}
+            <div className="flex flex-col gap-[16px] shrink-0 w-[621px]">
             <div
               className="flex flex-col font-['Jaro:Regular'] h-[84px] justify-center relative shrink-0 text-[96px] text-black w-[621px]"
               data-node-id="1:237"
               style={{ fontVariationSettings: '"opsz" 6' }}
             >
               <p className="leading-[32px]">MOONRIDER</p>
+            </div>
+              <p className="font-['Inter'] font-bold leading-[60px] text-[36px] text-black">
+                A night-out planning app for young wheelchair users in Barcelona.
+              </p>
             </div>
             <div
               className="flex flex-col font-['Inter:Medium'] font-medium justify-center not-italic relative shrink-0 text-[#0e0d0d] text-[27px] text-justify tracking-[-0.53px] w-[454px]"
