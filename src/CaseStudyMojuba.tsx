@@ -86,9 +86,9 @@ export default function CaseStudyMojuba() {
           </nav>
         </header>
 
-        <main className="flex flex-col">
+        <main className="flex flex-col [container-type:inline-size]">
           {/* Hero: pale grey watercolour paper with three capoeira illustrations. */}
-          <div className="relative mx-4 mt-4 aspect-[1412/634] rounded bg-[#d6d6d8] bg-[url(/assets/mojuba/hero-paper.jpg)] bg-cover bg-center md:mx-[14px] md:mt-[14px]">
+          <div className="relative mx-4 mt-4 aspect-[1412/634] h-[round(down,calc((100cqw_-_32px)*634/1412),1px)] md:h-[round(down,calc((100cqw_-_28px)*634/1412),1px)] rounded bg-[#d6d6d8] bg-[url(/assets/mojuba/hero-paper.jpg)] bg-cover bg-center md:mx-[14px] md:mt-[14px]">
             <div className="absolute" style={{ left: "30.52%", top: "4.57%", width: "36.05%" }}>
               <Crop
                 alt="Capoeira player illustration"
