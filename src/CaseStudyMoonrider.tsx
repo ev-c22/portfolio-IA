@@ -1086,7 +1086,7 @@ export default function CaseStudyMoonrider() {
               />
             </div>
           </div>
-          <figcaption className="font-['Inter'] font-light text-[#0e0d0d] text-[18px]">Contributor profile</figcaption>
+          <figcaption className="font-['Inter'] font-light text-[#0e0d0d] text-[18px]">Contributor’s profile</figcaption>
           </figure>
           <div
             className="content-stretch flex flex-col gap-[16px] items-start px-[16px] relative shrink-0 w-full"
