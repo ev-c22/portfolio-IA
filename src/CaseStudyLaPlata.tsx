@@ -253,7 +253,7 @@ export default function CaseStudyLaPlata() {
           </nav>
         </header>
 
-        <main className="flex flex-col [container-type:inline-size]">
+        <main className="flex flex-col pb-[28px] [container-type:inline-size]">
           {/* Hero: phone mock-up on the brand background, widened to the panel's shape. */}
           <div className="relative mx-4 mt-4 aspect-[1412/634] h-[round(down,calc((100cqw_-_32px)*634/1412),1px)] md:h-[round(down,calc((100cqw_-_28px)*634/1412),1px)] overflow-hidden rounded bg-[#f6f6fe] md:mx-[14px] md:mt-[14px]">
             <img
@@ -308,9 +308,9 @@ export default function CaseStudyLaPlata() {
             <div className={`${bodyText} flex flex-col gap-4 px-4`}>
               <div className="flex flex-col gap-6 md:flex-row md:items-start md:gap-[244px]">
                 <p className="md:w-[621px] md:shrink-0">
-                  We observed La Plata over multiple visits and conducted six interviews with staff and customers. We
-                  created a competitive benchmark, user personas, and user flows, which later guided the foundation for
-                  the information architecture and wireframes.
+                  Research at La Plata involved multiple observational visits and six interviews with staff and customers.
+                  A competitive benchmark, user personas, and user flows were developed, laying the foundation for the
+                  information architecture and wireframes.
                 </p>
                 <Crop
                   alt="Black and white photo of the Bodega La Plata entrance"
