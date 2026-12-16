@@ -341,11 +341,13 @@ export default function CaseStudyLaPlata() {
               <Subtitle>Insights</Subtitle>
               <div className="md:w-[697px]">
                 <p>
-                  Customers value La Plata not only for its food, but for its rich history and authentic atmosphere, which
+                  Customers value La Plata not only for its food, but for its{" "}
+                  <strong className="font-['Inter'] font-bold">rich history and authentic atmosphere</strong>, which
                   employees also take pride in preserving.
                 </p>
                 <p className="mt-[31px]">
-                  The bar's small size and popularity create long waiting times and limited seating, impacting the overall
+                  The bar's small size and popularity create{" "}
+                  <strong className="font-['Inter'] font-bold">long waiting times and limited seating</strong>, impacting the overall
                   customer experience.
                 </p>
               </div>
