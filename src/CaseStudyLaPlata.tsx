@@ -361,8 +361,9 @@ export default function CaseStudyLaPlata() {
               <p className="md:w-[697px]">
                 Our proposition is preserving the soul of Barcelona's iconic tapas culture through a digital
                 experience that celebrates authenticity, heritage, and simplicity. Our website for La Plata translates the
-                charm of a family-run tapas bar into an engaging online presence that showcases its history, iconic six-tapa
-                menu, and house-made vermouth. A queuing feature enhances the experience by reducing visitors waiting time
+                charm of a family-run tapas bar into an{" "}
+                <strong className="font-['Inter'] font-bold">engaging online presence</strong> that showcases its history, iconic six-tapa
+                menu, and house-made vermouth. A <strong className="font-['Inter'] font-bold">queuing feature</strong> enhances the experience by reducing visitors waiting time
                 uncertainty.
               </p>
               <Subtitle>Online Queue</Subtitle>
