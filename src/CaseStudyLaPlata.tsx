@@ -359,7 +359,7 @@ export default function CaseStudyLaPlata() {
             <SectionTitle>DESIGN</SectionTitle>
             <div className={`${bodyText} flex flex-col gap-4 px-4`}>
               <p className="md:w-[697px]">
-                Our value proposition is preserving the soul of Barcelona's iconic tapas culture through a digital
+                Our proposition is preserving the soul of Barcelona's iconic tapas culture through a digital
                 experience that celebrates authenticity, heritage, and simplicity. Our website for La Plata translates the
                 charm of a family-run tapas bar into an engaging online presence that showcases its history, iconic six-tapa
                 menu, and house-made vermouth. A queuing feature enhances the experience by reducing visitors waiting time
