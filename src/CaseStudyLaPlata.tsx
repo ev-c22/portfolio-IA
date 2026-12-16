@@ -395,7 +395,7 @@ export default function CaseStudyLaPlata() {
               </p>
               <SiteMap />
 
-              <Subtitle>Strategy</Subtitle>
+              <Subtitle>How we shared history</Subtitle>
               <div className="md:w-[696px]">
                 <p>
                   Guided by our research, we focused on extending La Plata's strong sense of community into the digital
