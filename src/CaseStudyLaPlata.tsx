@@ -358,14 +358,38 @@ export default function CaseStudyLaPlata() {
           <section className="mt-6 flex flex-col">
             <SectionTitle>DESIGN</SectionTitle>
             <div className={`${bodyText} flex flex-col gap-4 px-4`}>
-              <p className="md:w-[697px]">
-                Our proposition is preserving the soul of Barcelona's iconic tapas culture through a digital
-                experience that celebrates authenticity, heritage, and simplicity. Our website for La Plata translates the
-                charm of a family-run tapas bar into an{" "}
-                <strong className="font-['Inter'] font-bold">engaging online presence</strong> that showcases its history, iconic six-tapa
-                menu, and house-made vermouth. A <strong className="font-['Inter'] font-bold">queuing feature</strong> enhances the experience by reducing visitors waiting time
-                uncertainty.
-              </p>
+              {/* Design intro with the menu screens beside it on desktop. */}
+              <div className="flex flex-col gap-6 md:flex-row md:items-start md:justify-between md:gap-[64px]">
+                <div className="md:w-[621px] md:min-w-0 md:shrink">
+                  <p>
+                    Our proposition is preserving the soul of Barcelona's iconic tapas culture through a digital
+                    experience that celebrates authenticity, heritage, and simplicity. Our website for La Plata translates the
+                    charm of a family-run tapas bar into an{" "}
+                    <strong className="font-['Inter'] font-bold">engaging online presence</strong> that showcases its history, iconic six-tapa
+                    menu, and house-made vermouth. A <strong className="font-['Inter'] font-bold">queuing feature</strong> enhances the experience by reducing visitors waiting time
+                    uncertainty.
+                  </p>
+                </div>
+                <figure className="flex w-full flex-col gap-4 md:w-[45%] md:shrink-0">
+                  <div className="grid grid-cols-2 items-start gap-4">
+                    <Crop
+                      alt="Tapas and drinks menu mobile screen"
+                      className="w-full"
+                      crop={crop("348.7%", "286.65%", "-123.18%", "-1.95%")}
+                      ratio="350 / 1686"
+                      src={asset("17f32.png")}
+                    />
+                    <Crop
+                      alt="Vermouth mobile screen"
+                      className="w-full"
+                      crop={crop("348.7%", "438.24%", "-227.45%", "-2.98%")}
+                      ratio="350 / 1106"
+                      src={asset("17f32.png")}
+                    />
+                  </div>
+                  <figcaption className={captionText}>Menu and Vermouth mobile screens.</figcaption>
+                </figure>
+              </div>
               <p className="mt-[15px] md:w-[697px]">
                 A navigation tree was created to map the whole content of the website and how the user can move around it.
               </p>
@@ -412,23 +436,6 @@ export default function CaseStudyLaPlata() {
               </div>
 
               <div className="mt-8 flex flex-col gap-10 md:mt-[62px] md:flex-row md:justify-end md:gap-[110px]">
-                <figure className="flex w-full flex-col gap-4 md:w-[350px]">
-                  <Crop
-                    alt="Tapas and drinks menu mobile screen"
-                    className="w-full"
-                    crop={crop("348.7%", "286.65%", "-123.18%", "-1.95%")}
-                    ratio="350 / 1686"
-                    src={asset("17f32.png")}
-                  />
-                  <Crop
-                    alt="Vermouth mobile screen"
-                    className="w-full"
-                    crop={crop("348.7%", "438.24%", "-227.45%", "-2.98%")}
-                    ratio="350 / 1106"
-                    src={asset("17f32.png")}
-                  />
-                  <figcaption className={captionText}>Menu and Vermouth mobile screens.</figcaption>
-                </figure>
                 <figure className="flex w-full flex-col gap-4 md:w-[619px]">
                   <img
                     alt="La Plata desktop home page"
