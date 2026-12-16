@@ -439,7 +439,7 @@ export default function CaseStudyLaPlata() {
               </div>
 
               <div className="mt-8 flex flex-col gap-10 md:mt-[62px] md:flex-row md:justify-end md:gap-[110px]">
-                <figure className="flex w-full flex-col gap-4 md:w-[619px]">
+                <figure className="flex w-full flex-col gap-4 md:w-[calc((100%_-_64px)/2)]">
                   <img
                     alt="La Plata desktop home page"
                     className="aspect-[858/4096] w-full border border-[#b1b1b3] object-cover"
