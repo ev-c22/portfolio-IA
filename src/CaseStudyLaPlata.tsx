@@ -366,6 +366,11 @@ export default function CaseStudyLaPlata() {
                 menu, and house-made vermouth. A <strong className="font-['Inter'] font-bold">queuing feature</strong> enhances the experience by reducing visitors waiting time
                 uncertainty.
               </p>
+              <p className="mt-[15px] md:w-[697px]">
+                A navigation tree was created to map the whole content of the website and how the user can move around it.
+              </p>
+              <SiteMap />
+
               <Subtitle>Online Queue</Subtitle>
               <div className="flex flex-col gap-6 md:flex-row md:items-start md:gap-[196px] md:pb-[66px]">
                 <p className="md:w-[345px] md:shrink-0">
@@ -389,11 +394,6 @@ export default function CaseStudyLaPlata() {
                   <figcaption className={captionText}>Online queue mobile screens</figcaption>
                 </figure>
               </div>
-
-              <p className="md:w-[697px]">
-                A navigation tree was created to map the whole content of the website and how the user can move around it.
-              </p>
-              <SiteMap />
 
               <Subtitle>How we shared history</Subtitle>
               <div className="md:w-[696px]">
