@@ -439,6 +439,7 @@ export default function CaseStudyLaPlata() {
                     Clients can also check the menu and buy their home-made vermouth to take away or having it sent.
                   </p>
                 </div>
+                <figure className="flex w-full flex-col gap-4">
                   <img
                     alt="La Plata desktop home page"
                     className="aspect-[858/4096] w-full border border-[#b1b1b3] object-cover"
