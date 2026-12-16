@@ -309,9 +309,11 @@ export default function CaseStudyLaPlata() {
               <div className="flex flex-col gap-6 md:flex-row md:items-start md:gap-[clamp(32px,calc(100%_-_1059px),244px)]">
                 <div className="md:w-[621px] md:min-w-0 md:shrink">
                   <p>
-                    Research at La Plata involved multiple observational visits and six interviews with staff and
-                    customers. A competitive benchmark, user personas, and user flows were developed, laying the
-                    foundation for the information architecture and wireframes.
+                    Research at La Plata involved multiple <strong className="font-['Inter'] font-bold">observational visits</strong> and{" "}
+                    <strong className="font-['Inter'] font-bold">six interviews</strong> with staff and customers. A{" "}
+                    <strong className="font-['Inter'] font-bold">competitive benchmark, user personas</strong>, and <strong className="font-['Inter'] font-bold">user flows</strong> were
+                    elaborated, laying the foundation for the <strong className="font-['Inter'] font-bold">information architecture</strong> and{" "}
+                    <strong className="font-['Inter'] font-bold">wireframes</strong>.
                   </p>
                   <p className="mt-[31px]">
                     As part of our user research, we created two user personas according to the most common visitor
