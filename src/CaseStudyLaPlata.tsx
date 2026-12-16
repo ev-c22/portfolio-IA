@@ -398,8 +398,11 @@ export default function CaseStudyLaPlata() {
               <Subtitle>How we shared history</Subtitle>
               <div className="md:w-[696px]">
                 <p>
-                  Guided by our research, we focused on extending La Plata's strong sense of community into the digital
-                  experience while celebrating its history and authenticity. To encourage engagement and drive foot traffic,
+                  Guided by our research, we focused on{" "}
+                  <strong className="font-['Inter'] font-bold">
+                    extending La Plata's strong sense of community into the digital experience
+                  </strong>{" "}
+                  while celebrating its history and authenticity. To encourage engagement and drive foot traffic,
                   we created a gamified campaign where users answer trivia about La Plata, share their results on social
                   media, and earn a free tapa.
                 </p>
