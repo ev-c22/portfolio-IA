@@ -370,8 +370,8 @@ export default function CaseStudyLaPlata() {
                     uncertainty.
                   </p>
                 </div>
-                <figure className="flex w-full flex-col gap-4 md:w-[45%] md:shrink-0">
-                  <div className="grid grid-cols-2 items-start gap-4">
+                <div className="grid w-full grid-cols-2 items-start gap-4 md:w-[45%] md:shrink-0">
+                  <figure className="flex flex-col gap-4">
                     <Crop
                       alt="Tapas and drinks menu mobile screen"
                       className="w-full"
@@ -379,6 +379,9 @@ export default function CaseStudyLaPlata() {
                       ratio="350 / 1686"
                       src={asset("17f32.png")}
                     />
+                    <figcaption className={captionText}>Menu mobile screen</figcaption>
+                  </figure>
+                  <figure className="flex flex-col gap-4">
                     <Crop
                       alt="Vermouth mobile screen"
                       className="w-full"
@@ -386,9 +389,9 @@ export default function CaseStudyLaPlata() {
                       ratio="350 / 1106"
                       src={asset("17f32.png")}
                     />
-                  </div>
-                  <figcaption className={captionText}>Menu and Vermouth mobile screens.</figcaption>
-                </figure>
+                    <figcaption className={captionText}>Vermouth mobile screen</figcaption>
+                  </figure>
+                </div>
               </div>
               <p className="mt-[15px] md:w-[697px]">
                 A navigation tree was created to map the whole content of the website and how the user can move around it.
