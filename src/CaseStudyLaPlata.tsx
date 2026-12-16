@@ -345,7 +345,7 @@ export default function CaseStudyLaPlata() {
                   employees also take pride in preserving.
                 </p>
                 <p className="mt-[31px]">
-                  The bar's small size and popularity create long wait times and limited seating, impacting the overall
+                  The bar's small size and popularity create long waiting times and limited seating, impacting the overall
                   customer experience.
                 </p>
               </div>
