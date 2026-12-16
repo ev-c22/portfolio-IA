@@ -423,23 +423,22 @@ export default function CaseStudyLaPlata() {
               </div>
 
               <Subtitle>How we shared history</Subtitle>
-              <div className="md:w-[696px]">
-                <p>
-                  Guided by our research, we focused on{" "}
-                  <strong className="font-['Inter'] font-bold">
-                    extending La Plata's strong sense of community into the digital experience
-                  </strong>{" "}
-                  while celebrating its history and authenticity. To encourage engagement and drive foot traffic,
-                  we created a gamified campaign where users answer trivia about La Plata, share their results on social
-                  media, and earn a free tapa.
-                </p>
-                <p className="mt-[31px]">
-                  Clients can also check the menu and buy their home-made vermouth to take away or having it sent.
-                </p>
-              </div>
-
-              <div className="mt-8 flex flex-col gap-10 md:mt-[62px] md:flex-row md:justify-end md:gap-[110px]">
-                <figure className="flex w-full flex-col gap-4 md:w-[calc((100%_-_64px)/2)]">
+              {/* Text left, desktop home screen right, on the same columns as Outcomes. */}
+              <div className="flex flex-col gap-8 md:grid md:grid-cols-2 md:items-start md:gap-x-[64px]">
+                <div>
+                  <p>
+                    Guided by our research, we focused on{" "}
+                    <strong className="font-['Inter'] font-bold">
+                      extending La Plata's strong sense of community into the digital experience
+                    </strong>{" "}
+                    while celebrating its history and authenticity. To encourage engagement and drive foot traffic,
+                    we created a gamified campaign where users answer trivia about La Plata, share their results on social
+                    media, and earn a free tapa.
+                  </p>
+                  <p className="mt-[31px]">
+                    Clients can also check the menu and buy their home-made vermouth to take away or having it sent.
+                  </p>
+                </div>
                   <img
                     alt="La Plata desktop home page"
                     className="aspect-[858/4096] w-full border border-[#b1b1b3] object-cover"
