@@ -1119,7 +1119,7 @@ export default function CaseStudyMoonrider() {
               dynamic, fresh and fun experience. <strong className="font-['Inter'] font-bold">Concepts</strong>: rebellion and juvenile spontaneity.
             </p>
             <div
-              className="bg-[#d9d9d9] content-stretch flex flex-col items-start px-[32px] py-[64px] relative shrink-0 w-full"
+              className="bg-white border border-black border-solid content-stretch flex flex-col items-start px-[32px] py-[64px] relative shrink-0 w-full"
               data-node-id="1:301"
             >
               <div
