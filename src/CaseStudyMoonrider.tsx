@@ -769,6 +769,19 @@ export default function CaseStudyMoonrider() {
                     />
                   </div>
                 </div>
+                {/* English version of the user journey, shown under the Spanish one. */}
+                <div
+                  className="basis-full border border-black border-solid h-[744px] relative shrink-0"
+                  data-name="user journey and empathy map (English)"
+                >
+                  <div className="absolute inset-0 overflow-hidden pointer-events-none">
+                    <img
+                      alt="User journey and empathy map for Ana and Ruth"
+                      className="absolute h-full left-[-2.34%] max-w-none top-0 w-[104.45%]"
+                      src={`${assetPathPrefix}/user-journey-en.png`}
+                    />
+                  </div>
+                </div>
                 <p className="basis-full font-['Inter:Regular'] leading-[31px] pb-[16px] pr-[362px] pt-[32px] shrink-0 text-[#0e0d0d] text-[24px] tracking-[-0.53px]">
                   The navigation tree gives us a clear image of how the users can move in the app.
                 </p>
