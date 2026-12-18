@@ -217,8 +217,47 @@ function FitTitle({ children }: { children: string }) {
   );
 }
 
+// Lines the About text up under the "L" of "Caldas" in the header name, when the
+// text still fits on the right of it. Otherwise it keeps its default place.
+function useAlignIntroUnderL() {
+  useEffect(() => {
+    const align = () => {
+      const intro = document.querySelector<HTMLElement>(".intro");
+      const text = intro?.querySelector<HTMLElement>("p");
+      const word = document.querySelectorAll<HTMLElement>(".site-header .title-word")[1];
+      const node = word?.firstChild;
+      if (!intro || !text || !node || node.nodeType !== Node.TEXT_NODE) return;
+      const index = (node.textContent ?? "").search(/l/i);
+      if (index < 0) return;
+      const range = document.createRange();
+      range.setStart(node, index);
+      range.setEnd(node, index + 1);
+      const letterLeft = range.getBoundingClientRect().left;
+      const box = intro.getBoundingClientRect();
+      const styles = getComputedStyle(intro);
+      const contentLeft = box.left + parseFloat(styles.paddingLeft);
+      const contentRight = box.right - parseFloat(styles.paddingRight);
+      text.style.marginLeft = "";
+      intro.style.justifyContent = "";
+      if (letterLeft + text.offsetWidth <= contentRight) {
+        intro.style.justifyContent = "flex-start";
+        text.style.marginLeft = `${letterLeft - contentLeft}px`;
+      }
+    };
+    // Run after the name has been resized to fit.
+    const schedule = () => requestAnimationFrame(() => requestAnimationFrame(align));
+    schedule();
+    document.fonts?.ready.then(schedule);
+    const header = document.querySelector(".site-header");
+    const observer = new ResizeObserver(schedule);
+    if (header) observer.observe(header);
+    return () => observer.disconnect();
+  }, []);
+}
+
 export default function App() {
   const [view, setView] = useState<ViewMode>("grid");
+  useAlignIntroUnderL();
 
   return (
     <div className="site-shell">
