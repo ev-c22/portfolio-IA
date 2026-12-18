@@ -707,6 +707,19 @@ export default function CaseStudyMoonrider() {
                   />
                 </div>
               </div>
+              {/* English version of the benchmark, shown under the Spanish one. */}
+              <div
+                className="border border-black border-solid h-[664px] relative shrink-0 w-full"
+                data-name="benchmark (English)"
+              >
+                <div className="absolute inset-0 overflow-hidden pointer-events-none">
+                  <img
+                    alt="Benchmark research comparing Moonrider with other apps"
+                    className="absolute h-[113.25%] left-[-2.84%] max-w-none top-[-3.16%] w-[105.68%]"
+                    src={`${assetPathPrefix}/benchmark-en.png`}
+                  />
+                </div>
+              </div>
               <div
                 className="content-center flex flex-wrap gap-[16px] items-center relative shrink-0 w-full"
                 data-node-id="1:264"
