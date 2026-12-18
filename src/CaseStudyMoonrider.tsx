@@ -638,6 +638,24 @@ export default function CaseStudyMoonrider() {
                 className="[word-break:break-word] content-stretch flex items-start justify-between leading-[0] not-italic px-[32px] relative shrink-0 text-[#0e0d0d] w-full"
                 data-node-id="1:258"
               >
+                <ul
+                  className="block font-['Inter:Regular'] font-normal h-[199px] list-disc relative shrink-0 text-[24px] tracking-[-0.53px] w-[622px]"
+                  data-node-id="1:260"
+                >
+                  <li className="mb-0 ms-[36px]">
+                    <span className="leading-[31px]">
+                      <strong className="font-['Inter'] font-bold">Desk research</strong>, reports
+                      and talks from associations and communities that fight for accessibility
+                    </span>
+                  </li>
+                  <li className="ms-[36px]">
+                    <span className="leading-[31px]">
+                      <strong className="font-['Inter'] font-bold">Benchmarking</strong> of digital
+                      services that operate in the leisure sector or have accessibility
+                      functionalities.
+                    </span>
+                  </li>
+                </ul>
                 <div
                   className="font-['Avenir:Roman'] h-[172px] relative shrink-0 text-[0px] w-[622px]"
                   data-node-id="1:259"
@@ -661,24 +679,6 @@ export default function CaseStudyMoonrider() {
                   <p className="leading-[32px] mb-0 text-[24px] whitespace-pre-wrap">​</p>
                   <p className="leading-[32px] text-[24px] whitespace-pre-wrap">​</p>
                 </div>
-                <ul
-                  className="block font-['Inter:Regular'] font-normal h-[199px] list-disc relative shrink-0 text-[24px] tracking-[-0.53px] w-[622px]"
-                  data-node-id="1:260"
-                >
-                  <li className="mb-0 ms-[36px]">
-                    <span className="leading-[31px]">
-                      <strong className="font-['Inter'] font-bold">Desk research</strong>, reports
-                      and talks from associations and communities that fight for accessibility
-                    </span>
-                  </li>
-                  <li className="ms-[36px]">
-                    <span className="leading-[31px]">
-                      <strong className="font-['Inter'] font-bold">Benchmarking</strong> of digital
-                      services that operate in the leisure sector or have accessibility
-                      functionalities.
-                    </span>
-                  </li>
-                </ul>
               </div>
             </div>
           </div>
