@@ -499,7 +499,7 @@ function CaseStudyMoonriderMobile() {
         </section>
       </main>
       {/* Next case study, 60px below the content and 60px above the footer. */}
-      <div className="mx-auto w-full max-w-[1440px] px-4 pb-[60px] md:px-[14px]">
+      <div className="mx-auto w-full max-w-[1440px] px-4 pb-[60px] text-center md:px-[14px]">
         <a aria-label="Next case study: School Jam" className="inline-block rounded bg-black px-5 py-2.5 font-['Inter'] text-[16px] text-white md:text-[21px] md:leading-[32px]" href="/school-jam">
           Next Case Study
         </a>
