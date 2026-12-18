@@ -132,7 +132,6 @@ const secondaryColors = ["#86BBD8", "#9EE493", "#EB4C38"];
 const componentIcons = ["24b83.svg", "0fa78.svg", "7489c.svg", "d0501.svg", "97cd8.svg", "dc0cc.svg", "454d1.svg"];
 
 const improvements = [
-  "Complete flows",
   "User tests",
   "Front/Back-end development",
   "Social aspect",
@@ -482,10 +481,7 @@ function CaseStudyMoonriderMobile() {
             It was a well received project in the class that the teachers believed could have a positive impact on
             young wheelchair users when successfully introduced to the market. It got us 9/10.
           </p>
-          <div className="flex flex-col gap-4">
-            <Subtitle>To improve</Subtitle>
-            <Bullets items={improvements} />
-          </div>
+          <Bullets items={improvements} />
           <ScrollStrip>
             {outcomeScreens.map((file, index) => (
               <img
