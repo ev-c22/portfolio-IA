@@ -253,7 +253,7 @@ export default function CaseStudyMoonrider() {
           data-name="Container"
         >
           <div
-            className="border-black border-b border-solid grid grid-cols-[1fr_auto_1fr] items-end py-[12px] mx-[14px] relative shrink-0 w-[calc(100%-28px)]"
+            className="border-black border-b border-solid grid grid-cols-[minmax(max-content,1fr)_auto_minmax(max-content,1fr)] items-end py-[12px] mx-[14px] relative shrink-0 w-[calc(100%-28px)]"
             data-node-id="1:208"
             data-name="Container"
           >
