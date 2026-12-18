@@ -270,19 +270,7 @@ export default function PlayPage() {
         </header>
 
         <main className="flex flex-col px-4 pb-16 md:px-[14px] md:pb-8">
-          <div className="relative mt-2.5 flex aspect-[4/3] items-center justify-center overflow-hidden rounded md:mt-[14px] md:aspect-auto md:h-[634px]">
-            <img
-              alt=""
-              className="absolute inset-0 size-full object-cover"
-              src="/assets/play/cutting-mat.jpg"
-              style={{ transform: "scale(2.6) rotate(-8deg)", transformOrigin: "40% 75%" }}
-            />
-            <h1 className={`${jaro} relative text-center text-[52px] leading-[0.9] text-white md:text-[168px]`}>
-              AI PLAYGROUND
-            </h1>
-          </div>
-          {/* Line under the hero, the same gap from it as the header line above. */}
-          <div aria-hidden="true" className="mt-2.5 border-b border-black md:mt-[14px]" />
+          <h1 className="sr-only">AI Playground</h1>
 
           <div className="mt-8 flex flex-col divide-y divide-[#575757] md:mt-[56px]">
             {projects.map((project) => (
