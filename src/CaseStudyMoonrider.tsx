@@ -1636,13 +1636,6 @@ export default function CaseStudyMoonrider() {
               It got us 9/10.
             </p>
             <div
-              className="[word-break:break-word] flex flex-col font-['Jaro:Regular'] h-[84px] justify-center leading-[0] min-w-full relative shrink-0 text-[52px] text-black w-[min-content]"
-              data-node-id="1:412"
-              style={{ fontVariationSettings: '"opsz" 6' }}
-            >
-              <p className="leading-[32px]">To improve</p>
-            </div>
-            <div
               className="content-stretch flex flex-col h-[628px] items-start relative shrink-0 w-[calc(100%-28px)]"
               data-node-id="1:413"
             >
@@ -1663,9 +1656,6 @@ export default function CaseStudyMoonrider() {
                       className="[word-break:break-word] block font-['Inter:Regular'] font-normal h-[439px] leading-[0] list-disc not-italic relative shrink-0 text-[#0e0d0d] text-[24px] tracking-[-0.53px] w-[452px]"
                       data-node-id="1:417"
                     >
-                      <li className="mb-0 ms-[36px]">
-                        <span className="leading-[31px]">{`Complete flows `}</span>
-                      </li>
                       <li className="mb-0 ms-[36px]">
                         <span className="leading-[31px]">{`User tests `}</span>
                       </li>
