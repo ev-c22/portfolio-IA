@@ -270,7 +270,7 @@ export default function PlayPage() {
         </header>
 
         <main className="flex flex-col px-4 pb-16 md:px-[14px] md:pb-8">
-          <h1 className="sr-only">AI Playground</h1>
+          <h1 className={`${jaro} mt-8 text-[64px] leading-[0.9] text-black md:mt-[56px] md:text-[96px]`}>AI PLAYGROUND</h1>
 
           <div className="mt-8 flex flex-col divide-y divide-[#575757] md:mt-[56px]">
             {projects.map((project) => (
