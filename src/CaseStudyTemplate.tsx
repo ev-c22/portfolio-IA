@@ -81,15 +81,15 @@ export default function CaseStudyTemplate({ name }: { name: string }) {
   return (
     <div className="min-h-screen bg-white font-['Inter:Regular'] text-[17px] leading-[1.45] text-[#0e0d0d] md:text-[24px] md:leading-[1.3]">
       <div className="mx-auto max-w-[1440px]">
-        <header className="flex flex-col gap-3 border-b border-[#e6e6e6] px-4 py-3 md:flex-row md:items-end md:justify-between">
+        <header className="grid grid-cols-[1fr_auto] items-end gap-3 border-b border-[#e6e6e6] px-4 py-3 md:grid-cols-[1fr_auto_1fr]">
           <a
             aria-label="Eva Caldas, back to home"
-            className={`${jaro} text-[44px] leading-[1] md:leading-[0.8] md:mb-[-0.0306em] text-black md:text-[52px]`}
+            className={`col-span-2 md:col-span-1 md:col-start-2 md:row-start-1 ${jaro} text-[44px] leading-[1] md:leading-[0.8] md:mb-[-0.0306em] text-black md:text-[52px]`}
             href="/"
           >
             EVA&nbsp;&nbsp;CALDAS
           </a>
-          <nav aria-label="Primary navigation" className="flex flex-wrap gap-1.5 text-[16px] md:text-[21px]">
+          <nav aria-label="Primary navigation" className="md:col-start-1 md:row-start-1 flex flex-wrap gap-1.5 text-[16px] md:text-[21px]">
             <a aria-current="page" className={`${navLink} border-[#121212] bg-[#121212] text-white`} href="/">
               Work
             </a>
@@ -103,6 +103,7 @@ export default function CaseStudyTemplate({ name }: { name: string }) {
               Contact
             </a>
           </nav>
+          <p className="justify-self-end pb-[3px] text-[16px] md:col-start-3 md:row-start-1 md:pb-[5px] md:text-[21px] md:leading-[32px]">Barcelona</p>
         </header>
 
         <main className="flex flex-col gap-14 px-4 pb-16 pt-4 md:gap-20">
