@@ -166,7 +166,7 @@ const imgMemoriaIntro1 = `${assetPathPrefix}/a9532.png`;
 const imgFrame1000003582 = `${assetPathPrefix}/fe872.png`;
 const imgFrame1000003583 = `${assetPathPrefix}/abeda.png`;
 const imgMemoriaIntro2 = `${assetPathPrefix}/8756c.png`;
-const imgUserJourneyYMapaDeEmpatia1 = `${assetPathPrefix}/ca2e4.png`;
+const imgUserJourneyYMapaDeEmpatia1 = `${assetPathPrefix}/user-journey-en.png`;
 const imgSkylineCopia2 = `${assetPathPrefix}/15bee.png`;
 const imgHomeAssna = `${assetPathPrefix}/6fc2f.png`;
 const imgParrilla1 = `${assetPathPrefix}/cbb74.png`;
@@ -728,6 +728,17 @@ export default function CaseStudyMoonrider() {
                     src={imgMemoriaIntro1}
                   />
                 </div>
+                {/* English version of the personas, shown under the Spanish one. */}
+                <div
+                  className="border border-black border-solid h-[792px] relative shrink-0 w-[1265px]"
+                  data-name="personas (English)"
+                >
+                  <img
+                    alt="Personas: Ana Amat (user) and Ruth Sánchez (collaborator)"
+                    className="absolute inset-0 max-w-none object-cover pointer-events-none size-full"
+                    src={`${assetPathPrefix}/personas-en.png`}
+                  />
+                </div>
                 <div
                   className="border border-black border-solid h-[448px] relative shrink-0 w-[623px]"
                   data-node-id="1:266"
@@ -766,19 +777,6 @@ export default function CaseStudyMoonrider() {
                       alt=""
                       className="absolute h-full left-[-2.34%] max-w-none top-0 w-[104.45%]"
                       src={imgUserJourneyYMapaDeEmpatia1}
-                    />
-                  </div>
-                </div>
-                {/* English version of the user journey, shown under the Spanish one. */}
-                <div
-                  className="basis-full border border-black border-solid h-[744px] relative shrink-0"
-                  data-name="user journey and empathy map (English)"
-                >
-                  <div className="absolute inset-0 overflow-hidden pointer-events-none">
-                    <img
-                      alt="User journey and empathy map for Ana and Ruth"
-                      className="absolute h-full left-[-2.34%] max-w-none top-0 w-[104.45%]"
-                      src={`${assetPathPrefix}/user-journey-en.png`}
                     />
                   </div>
                 </div>
