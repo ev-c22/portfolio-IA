@@ -86,15 +86,15 @@ const researchBoards: { file: string; alt: string; intro?: string; title?: strin
     intro:
       "As one of the aims is to integrate people with disabilities with people without them two personas were created: Ana, a user with mobility issues, and Ruth, her friend without mobility issues. Both of them are involved, in different ways, to create a party plan that is fun and safe for both of them.",
   },
+  { file: "personas-en.png", alt: "Personas: Ana Amat (user) and Ruth Sánchez (collaborator), in English" },
   { file: "fe872.png", alt: "Ana's user flow" },
   { file: "abeda.png", alt: "Ruth's user flow" },
   {
-    file: "ca2e4.png",
+    file: "user-journey-en.png",
     alt: "User journey and empathy map for Ana and Ruth",
     intro:
       "In order to understand the personas better we created user flows and user journeys with empathy maps.",
   },
-  { file: "user-journey-en.png", alt: "User journey and empathy map for Ana and Ruth (English)" },
   {
     file: "8756c.png",
     alt: "Moonrider app flow diagram",
