@@ -477,6 +477,17 @@ export default function CaseStudyMoonrider() {
               <p className="leading-[31px] whitespace-pre-wrap">{`          Our app helps young wheelchair users enjoy the nightlife in Barcelona in a comfortable, safe and efficient way, allowing them to integrate with other young people and be free and independent.`}</p>
             </div>
           </div>
+          {/* Presentation video, narrower than the page. */}
+          <div className="flex w-full justify-center px-[16px] pt-[64px]">
+            <video
+              className="block aspect-video w-full max-w-[960px] rounded-[12px] bg-black"
+              controls
+              playsInline
+              poster={`${assetPathPrefix}/presentation-poster.jpg`}
+              preload="metadata"
+              src={`${assetPathPrefix}/presentation.mp4`}
+            />
+          </div>
           <div
             className="content-stretch flex items-start pb-[16px] pt-[64px] px-[16px] relative shrink-0 w-full"
             data-node-id="1:239"
