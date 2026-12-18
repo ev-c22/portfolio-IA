@@ -401,7 +401,7 @@ export default function CaseStudySchoolJam() {
 
       </div>
       {/* Next case study, 60px below the content and 60px above the footer. */}
-      <div className="mx-auto -mt-1 w-full max-w-[1440px] px-4 pb-[60px] text-center md:mt-0 md:px-[14px]">
+      <div className="mx-auto -mt-1 w-full max-w-[1440px] px-4 pb-[60px] text-right md:mt-0 md:px-[14px]">
         <a aria-label="Next case study: La Plata" className="inline-block rounded bg-black px-5 py-2.5 font-['Inter'] text-[16px] text-white md:text-[21px] md:leading-[32px]" href="/la-plata">
           Next Case Study
         </a>
