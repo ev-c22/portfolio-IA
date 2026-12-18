@@ -270,10 +270,10 @@ export default function CaseStudyMojuba() {
         </main>
 
       </div>
-      {/* Next case study, 60px below the content and 60px above the footer. */}
+      {/* Back to work, 60px below the content and 60px above the footer. */}
       <div className="mx-auto -mt-1 md:mt-[15px] w-full max-w-[1440px] px-4 pb-[60px] text-right md:px-[14px]">
-        <a aria-label="Next case study: Moonrider" className="inline-block rounded bg-black px-5 py-2.5 font-['Inter'] text-[16px] text-white md:text-[21px] md:leading-[32px]" href="/moonrider">
-          Next Case Study
+        <a aria-label="Back to work" className="inline-block rounded bg-black px-5 py-2.5 font-['Inter'] text-[16px] text-white md:text-[21px] md:leading-[32px]" href="/">
+          Back to Work
         </a>
       </div>
       <SiteFooter />
