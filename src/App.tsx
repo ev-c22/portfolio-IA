@@ -245,7 +245,7 @@ export default function App() {
           <p>
             <span>Designer and Researcher, </span>
             <span>
-              with a background in graphic,<br className="intro-br" /> UX&nbsp;/&nbsp;UI{" "}
+              with a background in graphic{" "}
             </span>
             <span>
               and a focus<br className="intro-br" /> on ethical design
