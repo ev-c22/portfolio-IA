@@ -235,6 +235,14 @@ function CaseStudyMoonriderMobile() {
           <p className="font-['Inter'] text-[24px] font-bold leading-[1.15]">
             A night-out planning app for young wheelchair users in Barcelona.
           </p>
+          <video
+            className="block aspect-video w-full rounded-[12px] bg-black"
+            controls
+            playsInline
+            poster={asset("presentation-poster.jpg")}
+            preload="metadata"
+            src={asset("presentation.mp4")}
+          />
           <p className="text-[19px] leading-[1.4]">
             Our app helps young wheelchair users enjoy the nightlife in Barcelona in a comfortable, safe and
             efficient way, allowing them to integrate with other young people and be free and independent.
