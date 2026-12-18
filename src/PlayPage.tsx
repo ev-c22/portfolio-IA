@@ -271,7 +271,7 @@ export default function PlayPage() {
 
         <main className="flex flex-col px-4 pb-16 md:px-[14px] md:pb-8">
           {/* Title on a black band as wide as the header line, 12px below it (the same gap as menu to line). */}
-          <h1 className={`${jaro} mt-3 rounded bg-black px-4 py-6 text-center text-[64px] leading-[0.9] text-white md:px-[14px] md:py-10 md:text-[96px]`}>AI PLAYGROUND</h1>
+          <h1 className={`${jaro} mt-3 rounded bg-black px-4 py-6 text-left text-[64px] leading-[0.9] text-white md:px-[14px] md:py-10 md:text-[96px]`}>AI PLAYGROUND</h1>
 
           <div className="mt-8 flex flex-col divide-y divide-[#575757] md:mt-[56px]">
             {projects.map((project) => (
