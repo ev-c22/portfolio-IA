@@ -162,7 +162,7 @@ const imgImage17 = `${assetPathPrefix}/c0374.png`;
 const imgImage10 = `${assetPathPrefix}/aaa9b.png`;
 const imgImage59 = `${assetPathPrefix}/77c3d.png`;
 const imgBenchmark1 = `${assetPathPrefix}/7dc09.png`;
-const imgMemoriaIntro1 = `${assetPathPrefix}/a9532.png`;
+const imgMemoriaIntro1 = `${assetPathPrefix}/personas-en.png`;
 const imgFrame1000003582 = `${assetPathPrefix}/fe872.png`;
 const imgFrame1000003583 = `${assetPathPrefix}/abeda.png`;
 const imgMemoriaIntro2 = `${assetPathPrefix}/8756c.png`;
@@ -726,17 +726,6 @@ export default function CaseStudyMoonrider() {
                     alt=""
                     className="absolute inset-0 max-w-none object-cover pointer-events-none size-full"
                     src={imgMemoriaIntro1}
-                  />
-                </div>
-                {/* English version of the personas, shown under the Spanish one. */}
-                <div
-                  className="border border-black border-solid h-[792px] relative shrink-0 w-[1265px]"
-                  data-name="personas (English)"
-                >
-                  <img
-                    alt="Personas: Ana Amat (user) and Ruth Sánchez (collaborator)"
-                    className="absolute inset-0 max-w-none object-cover pointer-events-none size-full"
-                    src={`${assetPathPrefix}/personas-en.png`}
                   />
                 </div>
                 <div
