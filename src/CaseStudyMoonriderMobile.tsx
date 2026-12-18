@@ -94,6 +94,7 @@ const researchBoards: { file: string; alt: string; intro?: string; title?: strin
     intro:
       "In order to understand the personas better we created user flows and user journeys with empathy maps.",
   },
+  { file: "user-journey-en.png", alt: "User journey and empathy map for Ana and Ruth (English)" },
   {
     file: "8756c.png",
     alt: "Moonrider app flow diagram",
