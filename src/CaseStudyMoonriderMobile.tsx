@@ -53,20 +53,20 @@ const objectives = [
 
 const methods: ReactNode[] = [
   <>
-    <strong className="font-['Inter'] font-bold">Observation</strong> of people with disabilities on
-    public transport, the street and what they have to say on social media.
-  </>,
-  <>
-    <strong className="font-['Inter'] font-bold">Interviews</strong> (x6) with 4 people with permanent or
-    temporary mobility issues and 2 carers, aged 20-55.
-  </>,
-  <>
     <strong className="font-['Inter'] font-bold">Desk research</strong>, reports and talks from
     associations and communities that fight for accessibility
   </>,
   <>
     <strong className="font-['Inter'] font-bold">Benchmarking</strong> of digital services that
     operate in the leisure sector or have accessibility functionalities.
+  </>,
+  <>
+    <strong className="font-['Inter'] font-bold">Observation</strong> of people with disabilities on
+    public transport, the street and what they have to say on social media.
+  </>,
+  <>
+    <strong className="font-['Inter'] font-bold">Interviews</strong> (x6) with 4 people with permanent or
+    temporary mobility issues and 2 carers, aged 20-55.
   </>,
 ];
 
