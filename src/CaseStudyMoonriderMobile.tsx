@@ -80,6 +80,7 @@ const researchBoards: { file: string; alt: string; intro?: string; title?: strin
     intro:
       "There was no similar app on the market so the benchmarking was done against the functionalities of other apps of the leisure sector.",
   },
+  { file: "benchmark-en.png", alt: "Benchmark research comparing Moonrider with other apps (English)" },
   {
     file: "personas-en.png",
     alt: "Personas: Ana Amat (user) and Ruth Sánchez (collaborator)",
