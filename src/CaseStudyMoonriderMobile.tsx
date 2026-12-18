@@ -394,7 +394,7 @@ function CaseStudyMoonriderMobile() {
               experience. <strong className="font-['Inter'] font-bold">Concepts</strong>: rebellion and juvenile spontaneity.
             </p>
 
-            <div className="flex flex-col gap-10 rounded bg-[#e6e6e6] px-5 py-8">
+            <div className="flex flex-col gap-10 rounded border border-[#e6e6e6] bg-white px-5 py-8">
               <div className="flex flex-col gap-3">
                 <BrandingLabel>Tipografía</BrandingLabel>
                 <div>
