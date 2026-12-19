@@ -559,7 +559,7 @@ export default function CaseStudyMoonrider() {
                   <p
                     className="leading-[31px] relative shrink-0 text-[#0e0d0d] w-full"
                     data-node-id="1:247"
-                  >As part of a four-person team, I was actively involved in every stage of the design process and decision-making. I conducted user interviews, advocated for a more focused scope, proposed the “contributor” profile and its role within the app, introduced venue discounts for contributors, and championed the typography and illustration choices.</p>
+                  >As part of a four-person team, I was actively involved in every stage of the design process and decision-making. I conducted user interviews, advocated for a more focused scope, proposed the “contributor” profile and its role within the app, introduced venue discounts for contributors, and championed the typography and illustration choices. The project was completed in three months.</p>
                 </div>
               </div>
               <div
