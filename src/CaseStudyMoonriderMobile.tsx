@@ -261,11 +261,11 @@ function CaseStudyMoonriderMobile() {
             </p>
             <div className="flex flex-col gap-2">
               <p className="text-black/50">Sustainable Development Goals (SDGs)</p>
-              <div className="flex gap-3">
-                {["c0374.png", "aaa9b.png", "77c3d.png"].map((file, index) => (
+              <div className="flex gap-2">
+                {["sdg-10-en.png", "sdg-11-en.png", "sdg-8-en.png"].map((file, index) => (
                   <img
                     alt={`Sustainable Development Goal ${[10, 11, 8][index]}`}
-                    className="size-[72px] object-cover"
+                    className="size-[108px] object-cover"
                     key={file}
                     src={asset(file)}
                   />
