@@ -692,7 +692,8 @@ export default function CaseStudyMoonrider() {
             >
               <p className="font-['Inter:Regular'] leading-[31px] max-w-[900px] pb-[16px] text-[#0e0d0d] text-[24px] tracking-[-0.53px]">
                 There was no similar app on the market so the benchmarking was done against the
-                functionalities of other apps of the leisure sector.
+                functionalities of other apps of the leisure sector like Google Maps, The Fork, Dice
+                and Trip Advisor.
               </p>
               <div
                 className="border border-black border-solid h-[664px] relative shrink-0 w-full"
