@@ -88,6 +88,8 @@ const researchBoards: { file: string; alt: string; intro?: string; title?: strin
   },
   { file: "fe872.png", alt: "Ana's user flow" },
   { file: "abeda.png", alt: "Ruth's user flow" },
+  { file: "ana-en.png", alt: "Ana's user flow (English)" },
+  { file: "ruth-en.png", alt: "Ruth's user flow (English)" },
   {
     file: "user-journey-en.png",
     alt: "User journey and empathy map for Ana and Ruth",
@@ -100,6 +102,7 @@ const researchBoards: { file: string; alt: string; intro?: string; title?: strin
     title: "Árbol de navegación",
     intro: "The navigation tree gives us a clear image of how the users can move in the app.",
   },
+  { file: "navigation-tree-en.png", alt: "Moonrider app flow diagram (English)", title: "Navigation tree" },
 ];
 
 const insights = [
