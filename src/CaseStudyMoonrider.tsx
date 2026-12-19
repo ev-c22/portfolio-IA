@@ -753,6 +753,31 @@ export default function CaseStudyMoonrider() {
                     />
                   </div>
                 </div>
+                {/* English versions of Ana's and Ruth's user flows, shown under the Spanish ones. */}
+                <div
+                  className="border border-black border-solid h-[448px] relative shrink-0 w-[623px]"
+                  data-name="Ana user flow (English)"
+                >
+                  <div className="absolute inset-0 overflow-hidden pointer-events-none">
+                    <img
+                      alt="Ana's user flow"
+                      className="absolute h-[108.26%] left-[0.01%] max-w-none top-0 w-[103.34%]"
+                      src={`${assetPathPrefix}/ana-en.png`}
+                    />
+                  </div>
+                </div>
+                <div
+                  className="border border-black border-solid h-[448px] relative shrink-0 w-[623px]"
+                  data-name="Ruth user flow (English)"
+                >
+                  <div className="absolute inset-0 overflow-hidden pointer-events-none">
+                    <img
+                      alt="Ruth's user flow"
+                      className="absolute h-[108.26%] left-[0.01%] max-w-none top-0 w-[103.01%]"
+                      src={`${assetPathPrefix}/ruth-en.png`}
+                    />
+                  </div>
+                </div>
                 <p className="basis-full font-['Inter:Regular'] leading-[31px] pb-[16px] pr-[362px] pt-[32px] shrink-0 text-[#0e0d0d] text-[24px] tracking-[-0.53px]">
                   In order to understand the personas better we created user flows and user
                   journeys with empathy maps.
@@ -786,6 +811,20 @@ export default function CaseStudyMoonrider() {
                   {/* Title matched to the one drawn into the user journey image above. */}
                   <p className="absolute left-[18.5px] top-[48.8px] font-['Sofia_Sans_Extra_Condensed:ExtraBold'] font-extrabold leading-none pointer-events-none text-[48.7px] text-black uppercase whitespace-nowrap">
                     Árbol de navegación
+                  </p>
+                </div>
+                {/* English version of the navigation tree, shown under the Spanish one. */}
+                <div
+                  className="border border-black border-solid h-[903px] relative shrink-0 w-[1262px]"
+                  data-name="navigation tree (English)"
+                >
+                  <img
+                    alt="Moonrider app flow diagram"
+                    className="absolute inset-0 max-w-none object-contain pointer-events-none size-full"
+                    src={`${assetPathPrefix}/navigation-tree-en.png`}
+                  />
+                  <p className="absolute left-[18.5px] top-[48.8px] font-['Sofia_Sans_Extra_Condensed:ExtraBold'] font-extrabold leading-none pointer-events-none text-[48.7px] text-black uppercase whitespace-nowrap">
+                    Navigation tree
                   </p>
                 </div>
               </div>
