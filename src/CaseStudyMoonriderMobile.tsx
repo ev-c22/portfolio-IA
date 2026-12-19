@@ -86,10 +86,8 @@ const researchBoards: { file: string; alt: string; intro?: string; title?: strin
     intro:
       "As one of the aims is to integrate people with disabilities with people without them two personas were created: Ana, a user with mobility issues, and Ruth, her friend without mobility issues. Both of them are involved, in different ways, to create a party plan that is fun and safe for both of them.",
   },
-  { file: "fe872.png", alt: "Ana's user flow" },
-  { file: "abeda.png", alt: "Ruth's user flow" },
-  { file: "ana-en.png", alt: "Ana's user flow (English)" },
-  { file: "ruth-en.png", alt: "Ruth's user flow (English)" },
+  { file: "ana-en.png", alt: "Ana's user flow" },
+  { file: "ruth-en.png", alt: "Ruth's user flow" },
   {
     file: "user-journey-en.png",
     alt: "User journey and empathy map for Ana and Ruth",
@@ -97,12 +95,11 @@ const researchBoards: { file: string; alt: string; intro?: string; title?: strin
       "In order to understand the personas better we created user flows and user journeys with empathy maps.",
   },
   {
-    file: "8756c.png",
+    file: "navigation-tree-en.png",
     alt: "Moonrider app flow diagram",
-    title: "Árbol de navegación",
+    title: "Navigation tree",
     intro: "The navigation tree gives us a clear image of how the users can move in the app.",
   },
-  { file: "navigation-tree-en.png", alt: "Moonrider app flow diagram (English)", title: "Navigation tree" },
 ];
 
 const insights = [
