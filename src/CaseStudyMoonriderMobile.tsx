@@ -78,7 +78,7 @@ const researchBoards: { file: string; alt: string; intro?: string; title?: strin
     file: "7dc09.png",
     alt: "Benchmark research comparing Moonrider with other apps",
     intro:
-      "There was no similar app on the market so the benchmarking was done against the functionalities of other apps of the leisure sector.",
+      "There was no similar app on the market so the benchmarking was done against the functionalities of other apps of the leisure sector like Google Maps, The Fork, Dice and Trip Advisor.",
   },
   { file: "benchmark-en.png", alt: "Benchmark research comparing Moonrider with other apps (English)" },
   {
