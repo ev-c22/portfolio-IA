@@ -158,9 +158,9 @@ const imgScreenRecording20230911At1316582 = `${assetPathPrefix}/32e3f.png`;
 const imgScreenRecording20230911At1316583 = `${assetPathPrefix}/d64c7.png`;
 const imgScreenRecording20230911At1316584 = `${assetPathPrefix}/6ee1d.png`;
 const imgIPhone14Pro = `${assetPathPrefix}/18349.png`;
-const imgImage17 = `${assetPathPrefix}/c0374.png`;
-const imgImage10 = `${assetPathPrefix}/aaa9b.png`;
-const imgImage59 = `${assetPathPrefix}/77c3d.png`;
+const imgImage17 = `${assetPathPrefix}/sdg-10-en.png`;
+const imgImage10 = `${assetPathPrefix}/sdg-11-en.png`;
+const imgImage59 = `${assetPathPrefix}/sdg-8-en.png`;
 const imgBenchmark1 = `${assetPathPrefix}/benchmark-en.png`;
 const imgMemoriaIntro1 = `${assetPathPrefix}/personas-en.png`;
 const imgFrame1000003582 = `${assetPathPrefix}/fe872.png`;
@@ -514,7 +514,7 @@ export default function CaseStudyMoonrider() {
               <p className="leading-[32px]">Objectives and team</p>
             </div>
             <div
-              className="content-stretch flex gap-[95px] items-start relative shrink-0 w-full"
+              className="content-stretch flex gap-[80px] items-start relative shrink-0 w-full"
               data-node-id="1:243"
             >
               <div
@@ -563,7 +563,7 @@ export default function CaseStudyMoonrider() {
                 </div>
               </div>
               <div
-                className="content-stretch flex flex-col items-start relative shrink-0 w-[350px]"
+                className="content-stretch flex flex-col items-start relative shrink-0 w-[480px]"
                 data-node-id="1:248"
                 data-name="ODS"
               >
@@ -578,11 +578,11 @@ export default function CaseStudyMoonrider() {
                   data-node-id="1:250"
                 >
                   <div
-                    className="content-stretch flex h-[129px] items-center justify-between relative shrink-0 w-full"
+                    className="content-stretch flex h-[180px] items-center justify-between relative shrink-0 w-full"
                     data-node-id="1:251"
                   >
                     <div
-                      className="relative shrink-0 size-[101px]"
+                      className="relative shrink-0 size-[152px]"
                       data-node-id="1:252"
                       data-name="image 17"
                     >
@@ -593,7 +593,7 @@ export default function CaseStudyMoonrider() {
                       />
                     </div>
                     <div
-                      className="relative shrink-0 size-[101px]"
+                      className="relative shrink-0 size-[152px]"
                       data-node-id="1:253"
                       data-name="image 10"
                     >
@@ -604,7 +604,7 @@ export default function CaseStudyMoonrider() {
                       />
                     </div>
                     <div
-                      className="relative shrink-0 size-[101px]"
+                      className="relative shrink-0 size-[152px]"
                       data-node-id="1:254"
                       data-name="image 59"
                     >
