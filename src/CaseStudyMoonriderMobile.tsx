@@ -339,8 +339,7 @@ function CaseStudyMoonriderMobile() {
                 real-time, community-verified information and visual references
               </strong>{" "}
               that provide a more accurate representation of each venue, rather than simply indicating whether it is
-              accessible or not. This allows users to make more informed and confident decisions based on reliable
-              information.
+              accessible or not.
             </p>
             <p>
               Recognising that planning <strong className="font-['Inter'] font-bold">a night out can be overwhelming</strong>,
