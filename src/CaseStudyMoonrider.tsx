@@ -161,7 +161,7 @@ const imgIPhone14Pro = `${assetPathPrefix}/18349.png`;
 const imgImage17 = `${assetPathPrefix}/c0374.png`;
 const imgImage10 = `${assetPathPrefix}/aaa9b.png`;
 const imgImage59 = `${assetPathPrefix}/77c3d.png`;
-const imgBenchmark1 = `${assetPathPrefix}/7dc09.png`;
+const imgBenchmark1 = `${assetPathPrefix}/benchmark-en.png`;
 const imgMemoriaIntro1 = `${assetPathPrefix}/personas-en.png`;
 const imgFrame1000003582 = `${assetPathPrefix}/fe872.png`;
 const imgFrame1000003583 = `${assetPathPrefix}/abeda.png`;
@@ -705,19 +705,6 @@ export default function CaseStudyMoonrider() {
                     alt=""
                     className="absolute h-[113.25%] left-[-2.84%] max-w-none top-[-3.16%] w-[105.68%]"
                     src={imgBenchmark1}
-                  />
-                </div>
-              </div>
-              {/* English version of the benchmark, shown under the Spanish one. */}
-              <div
-                className="border border-black border-solid h-[664px] relative shrink-0 w-full"
-                data-name="benchmark (English)"
-              >
-                <div className="absolute inset-0 overflow-hidden pointer-events-none">
-                  <img
-                    alt="Benchmark research comparing Moonrider with other apps"
-                    className="absolute h-[113.25%] left-[-2.84%] max-w-none top-[-3.16%] w-[105.68%]"
-                    src={`${assetPathPrefix}/benchmark-en.png`}
                   />
                 </div>
               </div>
