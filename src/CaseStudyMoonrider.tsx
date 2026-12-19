@@ -931,8 +931,7 @@ export default function CaseStudyMoonrider() {
                     real-time, community-verified information and visual references
                   </strong>{" "}
                   that provide a more accurate representation of each venue, rather than simply
-                  indicating whether it is accessible or not. This allows users to make more informed
-                  and confident decisions based on reliable information.
+                  indicating whether it is accessible or not.
                 </p>
                 <p>
                   Recognising that planning{" "}
