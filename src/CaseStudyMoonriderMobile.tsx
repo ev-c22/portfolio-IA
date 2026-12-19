@@ -75,12 +75,11 @@ const methods: ReactNode[] = [
 // `title` is drawn over the image's top-left corner, matching the titles baked into the other boards.
 const researchBoards: { file: string; alt: string; intro?: string; title?: string }[] = [
   {
-    file: "7dc09.png",
+    file: "benchmark-en.png",
     alt: "Benchmark research comparing Moonrider with other apps",
     intro:
       "There was no similar app on the market so the benchmarking was done against the functionalities of other apps of the leisure sector like Google Maps, The Fork, Dice and Trip Advisor.",
   },
-  { file: "benchmark-en.png", alt: "Benchmark research comparing Moonrider with other apps (English)" },
   {
     file: "personas-en.png",
     alt: "Personas: Ana Amat (user) and Ruth Sánchez (collaborator)",
