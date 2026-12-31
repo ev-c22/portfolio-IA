@@ -10,33 +10,70 @@ const jaro = "font-['Jaro:Regular'] [font-variation-settings:'opsz'_6]";
 const asset = (file: string) => `/assets/about/${file}`;
 
 type Tile = {
-  // Grid placement on desktop (6 columns x 2 rows, as in the design).
+  // Grid placement on desktop (bento: 6 columns x 3 rows of square cells).
   desktop: string;
   // Grid placement on mobile (2 columns); omitted tiles are hidden there.
   mobile?: string;
-  image?: { file: string; alt: string; style: CSSProperties };
+  image?: { file: string; alt: string; style: CSSProperties; caption?: string };
   // Extra photos shown one after another while the tile is hovered.
-  hoverImages?: { file: string; style: CSSProperties }[];
-  // Text for the black frame that ends the hover sequence; \n starts a new line.
+  // A caption is written along the bottom while its photo is showing.
+  hoverImages?: { file: string; style: CSSProperties; caption?: string }[];
+  // Text for the vintage grape frame that ends the hover sequence; \n starts a new line.
   hoverText?: string;
-  // Fill colour for the plain tiles without a photo.
-  color?: string;
 };
 
 // Crops tuned to match the framing of each photo in the Figma design.
 const tiles: Tile[] = [
   {
-    desktop: "md:col-span-2",
-    mobile: "col-span-2",
-    image: { file: "eva-portrait.jpg", alt: "Portrait of Eva Caldas", style: { objectPosition: "50% 51%" } },
+    desktop: "md:col-start-1 md:row-start-1",
+    mobile: "order-2",
+    image: {
+      file: "painting.jpg",
+      alt: "Painting of a woman with an octopus by the sea",
+      style: { objectPosition: "50% 50%", transform: "scale(2.8)", transformOrigin: "62% 39%" },
+    },
+    hoverImages: [
+      { file: "painting-2.jpg", style: { objectPosition: "40% 50%" } },
+      { file: "painting-4.jpg", style: { objectPosition: "50% 50%" } },
+    ],
+    hoverText: "Traditional acrylic painting",
   },
   {
-    desktop: "md:row-span-2",
-    mobile: "row-span-2",
+    desktop: "md:col-start-2 md:col-span-2 md:row-start-1",
+    mobile: "order-1 col-span-2",
     image: {
-      file: "rabo-de-peixe.jpg",
+      file: "kyoto.jpg",
+      alt: "Temple and red bridge in Kyoto in autumn",
+      style: { objectPosition: "50% 50%", transform: "scale(1.28)", transformOrigin: "38% 80%" },
+    },
+    hoverImages: [
+      { file: "kyoto-2.jpg", style: { objectPosition: "50% 40%" } },
+      { file: "kyoto-3.jpg", style: { objectPosition: "50% 15%" } },
+    ],
+    hoverText: "Country I’d love to visit",
+  },
+  {
+    desktop: "md:col-start-4 md:col-span-2 md:row-start-1 md:row-span-2",
+    mobile: "order-7 col-span-2",
+    image: {
+      file: "paula-scher.jpg",
+      alt: "Graphic designer Paula Scher in front of one of her map paintings",
+      caption: "Paula Scher",
+      style: { objectPosition: "20% 50%", transform: "scale(1.15)", transformOrigin: "50% 35%" },
+    },
+    hoverImages: [
+      { file: "paula-scher-2.jpg", style: { objectPosition: "29% 50%" }, caption: "Annie Atkins" },
+      { file: "paula-scher-3.jpg", style: { objectPosition: "47% 50%" }, caption: "Don Norman" },
+    ],
+    hoverText: "People that inspire me",
+  },
+  {
+    desktop: "md:col-start-6 md:row-start-1",
+    mobile: "order-3",
+    image: {
+      file: "rabo-de-peixe-cut.jpg",
       alt: "Detail of the Rabo de Peixe series poster",
-      style: { objectPosition: "50% 30%", transform: "scale(1.55)", transformOrigin: "50% 25%" },
+      style: { objectPosition: "50% 50%" },
     },
     hoverImages: [
       { file: "rabo-de-peixe-2.jpg", style: { objectPosition: "42% 50%" } },
@@ -44,10 +81,14 @@ const tiles: Tile[] = [
     ],
     hoverText: "A show that stayed in my memory:\nRabo de Peixe",
   },
-  { desktop: "" },
   {
-    desktop: "",
-    mobile: "",
+    desktop: "md:col-start-1 md:col-span-2 md:row-start-2 md:row-span-2",
+    mobile: "order-8 col-span-2 row-span-2",
+    image: { file: "eva-portrait.jpg", alt: "Portrait of Eva Caldas", style: { objectPosition: "50% 51%" } },
+  },
+  {
+    desktop: "md:col-start-3 md:row-start-2",
+    mobile: "order-4",
     image: {
       file: "wednesday.jpg",
       alt: "Wednesday Addams",
@@ -60,61 +101,39 @@ const tiles: Tile[] = [
     hoverText: "My favorite character",
   },
   {
-    desktop: "",
-    mobile: "",
+    desktop: "md:col-start-6 md:row-start-2",
+    mobile: "order-6",
+    image: { file: "painting-3.jpg", alt: "Blue cyanotype print of a lobster", style: { objectPosition: "50% 80%" } },
+    hoverImages: [
+      { file: "craft-1.jpg", style: { objectPosition: "50% 50%" } },
+      { file: "craft-2-pony-bright.jpg", style: { objectPosition: "50% 50%" } },
+      { file: "craft-3.jpg", style: { objectPosition: "50% 45%" } },
+      { file: "craft-4-close.jpg", style: { objectPosition: "50% 50%" } },
+      { file: "craft-6-close.jpg", style: { objectPosition: "50% 50%" } },
+      { file: "craft-9.jpg", style: { objectPosition: "50% 30%" } },
+    ],
+    hoverText: "Other analog crafts\nI do",
+  },
+  {
+    desktop: "md:col-start-3 md:row-start-3",
+    mobile: "order-5",
+    image: { file: "book-politics-grey.jpg", alt: "The Politics of Design, a book by Ruben Pater", style: { objectPosition: "50% 50%" } },
+    hoverImages: [{ file: "book-think-grey.jpg", style: { objectPosition: "50% 50%" } }, { file: "book-krug-grey.jpg", style: { objectPosition: "50% 50%" } }],
+    hoverText: "In my design bookshelf",
+  },
+  {
+    desktop: "md:col-start-4 md:col-span-3 md:row-start-3",
+    mobile: "order-6",
     image: {
       file: "rio-de-janeiro.jpg",
       alt: "Ipanema beach in Rio de Janeiro",
-      style: { objectPosition: "40% 50%", transform: "scale(1.35)", transformOrigin: "7% 30%" },
+      style: { objectPosition: "50% min(0px, calc(60% + 36px))" },
     },
     hoverImages: [
-      { file: "rio-de-janeiro-2.jpg", style: { objectPosition: "64% 50%" } },
-      { file: "rio-de-janeiro-3.jpg", style: { objectPosition: "43% 50%" } },
+      { file: "rio-de-janeiro-2.jpg", style: { objectPosition: "64% min(0px, calc(50% + 20px))" } },
+      { file: "rio-de-janeiro-3.jpg", style: { objectPosition: "43% min(0px, calc(50% + 20px))" } },
     ],
     hoverText: "Now learning Portuguese",
-  },
-  { desktop: "", color: "#121212" },
-  {
-    desktop: "",
-    mobile: "",
-    image: {
-      file: "painting.jpg",
-      alt: "Painting of a woman with an octopus by the sea",
-      style: { objectPosition: "50% 50%", transform: "scale(2.8)", transformOrigin: "62% 39%" },
-    },
-    hoverImages: [
-      { file: "painting-2.jpg", style: { objectPosition: "40% 50%" } },
-      { file: "painting-3.jpg", style: { objectPosition: "50% 80%" } },
-    ],
-    hoverText: "Analog crafts\nI do",
-  },
-  {
-    desktop: "md:col-span-2",
-    mobile: "col-span-2",
-    image: {
-      file: "kyoto.jpg",
-      alt: "Temple and red bridge in Kyoto in autumn",
-      style: { objectPosition: "50% 50%", transform: "scale(1.28)", transformOrigin: "38% 80%" },
-    },
-    hoverImages: [
-      { file: "kyoto-2.jpg", style: { objectPosition: "50% 40%" } },
-      { file: "kyoto-3.jpg", style: { objectPosition: "50% 50%" } },
-    ],
-    hoverText: "Country I’d love to visit",
-  },
-  {
-    desktop: "",
-    mobile: "",
-    image: {
-      file: "paula-scher.jpg",
-      alt: "Graphic designer Paula Scher in front of one of her map paintings",
-      style: { objectPosition: "20% 50%", transform: "scale(1.15)", transformOrigin: "50% 35%" },
-    },
-    hoverImages: [
-      { file: "paula-scher-2.jpg", style: { objectPosition: "29% 50%" } },
-      { file: "paula-scher-3.jpg", style: { objectPosition: "47% 50%" } },
-    ],
-    hoverText: "People that inspire me",
   },
 ];
 
@@ -126,15 +145,19 @@ const paragraphs = [
 ];
 
 // A tile's photo. Tiles with hoverImages step through them while hovered
-// (second state at once, then one every 650ms), end on a black frame for
-// hoverText, and go back on leave.
-function TilePhotos({ tile }: { tile: Tile }) {
+// (second state at once, then one every STEP_MS, cross-fading), end on a black
+// frame for hoverText, and go back on leave.
+// `auto` plays the same sequence without a hover, for the page's autoplay.
+const STEP_MS = 1300;
+
+function TilePhotos({ tile, auto = false }: { tile: Tile; auto?: boolean }) {
   const [state, setState] = useState(0);
   const [hovered, setHovered] = useState(false);
   const extra = tile.hoverImages ?? [];
+  const active = hovered || auto;
 
   useEffect(() => {
-    if (!hovered || extra.length === 0) {
+    if (!active || (extra.length === 0 && !tile.hoverText)) {
       setState(0);
       return;
     }
@@ -142,12 +165,12 @@ function TilePhotos({ tile }: { tile: Tile }) {
     const timer = window.setInterval(() => {
       // The last state, extra.length + 1, is the black frame.
       setState((current) => (current <= extra.length ? current + 1 : current));
-    }, 650);
+    }, STEP_MS);
     return () => window.clearInterval(timer);
-  }, [hovered, extra.length]);
+  }, [active, extra.length, tile.hoverText]);
 
   if (!tile.image) return null;
-  const layers = [{ file: tile.image.file, style: tile.image.style }, ...extra];
+  const layers = [{ file: tile.image.file, style: tile.image.style, caption: tile.image.caption }, ...extra];
 
   return (
     <div
@@ -159,16 +182,28 @@ function TilePhotos({ tile }: { tile: Tile }) {
         <img
           alt={index === 0 ? tile.image!.alt : ""}
           aria-hidden={index === 0 ? undefined : true}
-          className="absolute inset-0 size-full object-cover"
+          className="absolute inset-0 size-full object-cover transition-opacity duration-[600ms] ease-in-out motion-reduce:transition-none"
           key={layer.file}
           src={asset(layer.file)}
-          style={{ ...layer.style, opacity: index === state ? 1 : 0 }}
+          style={{ ...layer.style, opacity: index <= state ? 1 : 0 }}
         />
       ))}
-      {extra.length > 0 ? (
+      {layers.map((layer, index) =>
+        layer.caption ? (
+          <p
+            aria-hidden={index === state ? undefined : true}
+            className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/75 to-transparent px-5 pb-4 pt-10 text-left md:px-3 md:pb-3 lg:px-6 font-['Inter','Inter:Regular',Arial,sans-serif] text-[16px] italic leading-[1.3] text-white lg:pb-5 transition-opacity duration-[600ms] ease-in-out motion-reduce:transition-none"
+            key={layer.file}
+            style={{ opacity: index === state ? 1 : 0 }}
+          >
+            {layer.caption}
+          </p>
+        ) : null,
+      )}
+      {extra.length > 0 || tile.hoverText ? (
         <div
           aria-hidden={tile.hoverText ? undefined : true}
-          className="absolute inset-0 flex items-center justify-start bg-black p-4 text-left whitespace-pre-line font-['Inter','Inter:Regular',Arial,sans-serif] text-[18px] italic leading-[1.3] text-white md:p-6 md:text-[24px]"
+          className="absolute inset-0 flex items-center justify-start bg-[#121212] p-5 text-left whitespace-pre-line font-['Inter','Inter:Regular',Arial,sans-serif] text-[16px] italic leading-[1.3] text-white md:p-3 md:text-[12px] lg:p-6 lg:text-[16px] transition-opacity duration-[600ms] ease-in-out motion-reduce:transition-none"
           style={{ opacity: state === layers.length ? 1 : 0 }}
         >
           {tile.hoverText}
@@ -180,7 +215,43 @@ function TilePhotos({ tile }: { tile: Tile }) {
 
 const navLink ="rounded border px-2 py-0.5 md:px-[11px] md:py-1";
 
+// Tiles that have a hover sequence, in page order, for the autoplay.
+const interactiveTiles = tiles.flatMap((tile, index) => (tile.hoverImages?.length || tile.hoverText ? [index] : []));
+
+// Plays each tile's sequence by itself, one tile after another, in a loop:
+// photos every STEP_MS, then the text frame held for a moment. It pauses while
+// the pointer is over the mosaic, and stays off for people who ask for
+// reduced motion.
+function useAutoplay(paused: boolean) {
+  const [current, setCurrent] = useState<number | null>(null);
+
+  useEffect(() => {
+    const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (paused || reduced || interactiveTiles.length === 0) {
+      setCurrent(null);
+      return;
+    }
+    let step = 0;
+    let timer = 0;
+    const play = () => {
+      setCurrent(interactiveTiles[step % interactiveTiles.length]);
+      timer = window.setTimeout(() => {
+        setCurrent(null);
+        step += 1;
+        timer = window.setTimeout(play, 500);
+      }, (tiles[interactiveTiles[step % interactiveTiles.length]].hoverImages?.length ?? 0) * STEP_MS + 2600);
+    };
+    timer = window.setTimeout(play, 800);
+    return () => window.clearTimeout(timer);
+  }, [paused]);
+
+  return current;
+}
+
 export default function AboutPage() {
+  const [pointerInMosaic, setPointerInMosaic] = useState(false);
+  const autoTile = useAutoplay(pointerInMosaic);
+
   return (
     <div className="min-h-screen bg-white font-['Inter:Regular'] text-[#121212]">
       <div className="mx-auto max-w-[1440px]">
@@ -211,17 +282,20 @@ export default function AboutPage() {
 
         <main>
           {/* Photo mosaic */}
-          <div className="grid grid-flow-dense auto-rows-[44vw] grid-cols-2 gap-2.5 px-4 pt-4 md:auto-rows-[min(21.4vw,308px)] md:grid-cols-6 md:gap-x-[17px] md:gap-y-[18px] md:px-[14px] md:pt-[14px]">
+          <div
+            onMouseEnter={() => setPointerInMosaic(true)}
+            onMouseLeave={() => setPointerInMosaic(false)}
+            className="grid grid-flow-dense auto-rows-[44vw] grid-cols-2 gap-2.5 px-4 pt-4 md:auto-rows-[calc((min(100vw,1440px)-88px)/6)] md:grid-cols-6 md:gap-3 md:px-[14px] md:pt-[14px]">
             {tiles.map((tile, index) => (
               <div
-                className={`relative overflow-hidden rounded ${tile.desktop} ${
+                className={`relative isolate overflow-hidden rounded ${tile.desktop} ${
                   tile.mobile === undefined ? "hidden md:block" : tile.mobile
                 }`}
                 key={index}
-                style={{ backgroundColor: tile.color ?? "#000" }}
+                style={{ backgroundColor: tile.image ? "#000" : "transparent" }}
                 aria-hidden={tile.image ? undefined : true}
               >
-                {tile.image ? <TilePhotos tile={tile} /> : null}
+                {tile.image ? <TilePhotos auto={autoTile === index} tile={tile} /> : null}
               </div>
             ))}
           </div>
